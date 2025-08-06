@@ -1,0 +1,463 @@
+import React, { useState } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+
+const BASE = "/mass_artsandscience2";
+
+const Event = () => {
+  const [selectedEvent, setSelectedEvent] = useState(null);
+
+  const events = [
+    {
+    id: 26,
+    name: "Corporate Walk - 2025",
+    department: "",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-07-18",
+    images: [
+      "/arts_images/events/corporatewalk1.jpg",
+    ],
+    description:
+      ""
+    },
+    {
+    id: 26,
+    name: "Mehanti Compete - 2025",
+    department: "",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-07-18",
+    images: [
+      "/arts_images/events/mehanti1.jpg",
+      "/arts_images/events/mehanti2.jpg",
+      "/arts_images/events/mehanti3.jpg",
+      "/arts_images/events/mehanti4.jpg",
+    ],
+    description:
+      "Our college conducted a mehanti competetion for Arts and science Girls."
+    },
+    {
+    id: 25,
+    name: "NSS - Program",
+    department: "",
+    venue: "Sastra College, Kumbakonam",
+    date: "2025-07-26",
+    images: [
+      "/arts_images/events/nssprogram1.jpg",
+    ],
+    description:
+      "சாஸ்தரா நகர் நிலை பல்கலைக்கழக நாட்டு நலப்பணித் திட்ட குழுமமும், சோழமண்டல விவசாய குழுமமும், இணைந்து பாரம்பரிய உணவு முறைகளின் பயன்பாடுகள் குறித்த கருத்தரங்கம் பயிற்சி பட்டறை இன்று சாஸ்திரா பல்கலைக்கழகத்தில் நடைபெற்றது. இதில் எமது கல்லூரியின் நாட்டு நலப்பணித் திட்ட மாணவ மாணவிகள் மற்றும் உயிர் அறிவியல் துறையைச் சார்ந்த மாணவிகள் பங்கேற்றனர். அனைத்து மாணவ மாணவிகளுக்கும் சான்றிதழ்கள் வழங்கப்பட்டது. இதனை தொடர்ந்து இன்று மதியம் நான்கு மணி அளவில் கார்கில் போரில் உயிரிழந்த ராணுவ வீரர்களுக்கு மரியாதை செலுத்தும் விதமாக அமைதி பேரணி மகாமகம் குளத்தில் இருந்து, சரஸ்வதி பாடசாலை உயர்நிலைப் பள்ளி வரை நடைபெற்றது. இதிலும் எம் கல்லூரி நாட்டு நலப்பணித்திட்ட மாணவ மாணவிகள்  கலந்து கொண்டனர்."
+    },
+    {
+    id: 24,
+    name: "Rajiv Gandhi Centre for Aquaculture",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-03-27",
+    images: [
+      "/arts_images/events/rajiv1.jpg",
+      "/arts_images/events/rajiv2.jpg"
+    ],
+    description:
+      "To provide postgraduate students with field-level exposure and experiential learning in practices, focusing on sustainable technologies and real-time techniques."
+    },
+    {
+    id: 23,
+    name: "Industrial Visit",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-04-26",
+    images: [
+      "/arts_images/events/industrialvisit1.jpg",
+      "/arts_images/events/industrialvisit2.jpg",
+      "/arts_images/events/industrialvisit3.jpg",
+    ],
+    description:
+      "To expose postgraduate students to real-world industrial applications in the field of food science and biotechnology, bridging academic knowledge with practical insight in Indian Institute of Food Science & Technology"
+    },
+    {
+      id: 22,
+      name: "Career Carnival: A Festival of Future",
+      department: "CS",
+      venue: "Periyar Maniammai Institute of Science and Technology, Thanjavur",
+      date: "2024-03-01",
+      images: [
+        "/arts_images/events/careercarnival1.jpg", 
+        "/arts_images/events/careercarnival2.jpg",
+        "/arts_images/events/careercarnival3.jpg"
+      ],
+      description:
+        "17 students from Department of Computer Science participated in the competition and did their best. And we are glad to announce that I. AJAY from II BCA won the First prize in Macro photography.",
+    },
+    {
+    id: 21,
+    name: "One-Day Hands-On Training Workshop",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2023-07-16",
+    images: [
+      "/arts_images/events/oneday1.jpg",
+      "/arts_images/events/oneday2.jpg"
+    ],
+    description:
+      "To provide experiential learning opportunities and skill enhancement in core life science techniques, enabling students to bridge the gap between theoretical knowledge and laboratory application."
+    },
+    {
+    id: 20,
+    name: "Current Trends in Research and Entrepreneurship",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2024-07-18",
+    images: [
+      "/arts_images/events/currenttreends1.jpg",
+      "/arts_images/events/currenttreends2.jpg"
+    ],
+    description:
+      "To enlighten students and young researchers on emerging trends in scientific research and entrepreneurial ventures, and to bridge the gap between academia and industry innovation."
+    },
+    {
+    id: 19,
+    name: "Bioolympiad 2022",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2022-10-10",
+    images: [
+      "/arts_images/events/bioolympiad1.jpg",
+      "/arts_images/events/bioolympiad2.jpg"
+    ],
+    description:
+      "The Bioolympiad, held on 10th October 2022, was an intellectually stimulating event designed to encourage and assess the scientific aptitude and subject knowledge of undergraduate and postgraduate students in the field of Life Sciences."
+    },
+    {
+    id: 18,
+    name: "Farewell Party Celebration",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2024-03-20",
+    images: [
+      "/arts_images/events/farewelllifescience1.jpg",
+      "/arts_images/events/farewelllifescience2.jpg"
+    ],
+    description:
+      "The P.G. Department of Life Science hosted a heartfelt farewell party on 20th March 2024 to bid adieu to the outgoing batch of postgraduate students. The event was filled with emotion, laughter, and memories, as students and faculty came together to celebrate the journey and achievements of the graduating class."
+    },
+    {
+    id: 17,
+    name: "Workshop on Laboratory Experiments",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2024-04-05",
+    images: [
+      "/arts_images/events/workshop1.jpg",
+      "/arts_images/events/workshop2.jpg"
+    ],
+    description:
+      "To enhance practical knowledge and laboratory skills among students by providing hands-on experience with advanced diagnostic techniques and lab procedures commonly used in clinical settings."
+    },
+    {
+    id: 16,
+    name: "State Level Seminar on Entrepreneurship Programme in Life Sciences",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2023-10-06",
+    images: [
+      "/arts_images/events/entrepreneurship1.jpg",
+      "/arts_images/events/entrepreneurship2.jpg",
+    ],
+    description:
+      "To encourage students and young researchers in Life Sciences to explore entrepreneurial opportunities and innovations that contribute to health, agriculture, biotechnology, and sustainable development."
+    },
+    {
+    id: 15,
+    name: "Anti-ragging Awareness Programme",
+    department: "General",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2024-04-08",
+    images: [
+      "/arts_images/events/antiragging1.jpg",
+      "/arts_images/events/antiragging2.jpg",
+    ],
+    description:
+      "Our institution regularly conducts Anti-Ragging Awareness Programmes to sensitize students—especially freshers and seniors—about the ill effects of ragging. These sessions are aimed at fostering a sense of mutual respect, discipline, and empathy."
+    },
+    {
+      id: 14,
+      name: "Management Meet",
+      department: "B.Com CA",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "2025-03-04",
+      images: [
+        "/arts_images/events/meet1.jpg", 
+        "/arts_images/events/meet2.jpg",
+      ],
+      description:
+        "",
+    },
+    {
+      id: 13,
+      name: "Fresher Day",
+      department: "B.Com CA",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "2025-03-04",
+      images: [
+        "/arts_images/events/freshersday1.jpg", 
+        "/arts_images/events/freshersday2.jpg",
+      ],
+      description:
+        "",
+    },
+        {
+      id: 12,
+      name: "M-Explore 2025",
+      department: "Commerce",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "2025-03-04",
+      images: [
+        "/arts_images/events/mexplore1.jpg", 
+        "/arts_images/events/mexplore2.jpg",
+      ],
+      description:
+        "Our Department Students Participated in our College event on ‘National Science Day’ Event.",
+    },
+    {
+      id: 11,
+      name: "Idhaya College For women, Kumbakonam",
+      department: "Commerce",
+      venue: "Idhaya College For women, Kumbakonam",
+      date: "2024-10-09",
+      images: [
+        "/arts_images/events/idhaya1.jpg", 
+      ],
+      description:
+        "Our Department  Students are participated in Inter college competition and received medals and certificate for various event from  Idhaya college.",
+    },
+
+    {
+      id: 10,
+      name: "Senkamalathyar College",
+      department: "Commerce",
+      venue: "Senkamalathyar College, Thanjavur",
+      date: "2025-01-25",
+      images: [
+        "/arts_images/events/senkamalathyar1.jpg", 
+        "/arts_images/events/senkamalathyar2.jpg",
+      ],
+      description:
+        "Our Department  Students are participated in Various Event from Senkamalathyar College Thanjavur.",
+    },
+    {
+      id: 9,
+      name: "Vivekananda College for Women, Sirkali",
+      department: "Commerce",
+      venue: "Vivekananda College for Women, Sirkali",
+      date: "2025-02-26",
+      images: [
+        "/arts_images/events/vivekananda1.jpg", 
+      ],
+      description:
+        "In Vivekananda College for Women Sirkali, Our Department PG students are participated and received certificate in international conference.",
+    },
+    {
+      id: 8,
+      name: "National Science Day",
+      department: "CS",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "2025-02-28",
+      images: [
+        "/arts_images/events/scienceday1.jpg", 
+        "/arts_images/events/scienceday2.jpg",
+        "/arts_images/events/scienceday3.jpg",
+        "/arts_images/events/scienceday4.jpg"
+      ],
+      description:
+        "Our Department Students Participated in our College event on ‘National Science Day’ Event.",
+    },
+    {
+      id: 7,
+      name: "Tamil University",
+      department: "CS",
+      venue: "Tamil University, Thanjavur",
+      date: "2025-02-27",
+      images: [
+        "/arts_images/events/tamil1.jpg", 
+        "/arts_images/events/tamil2.jpg",
+        "/arts_images/events/tamil3.jpg"
+      ],
+      description:
+        "Our Department students are participated and won the medals, received certificate from Inter-College Event.",
+    },
+    {
+      id: 6,
+      name: "4th International Conference",
+      department: "CS",
+      venue: "Idhaya College for Women, Kumbakonam",
+      date: "2025-02-18",
+      images: [
+        "/arts_images/events/conference1.jpg", 
+        "/arts_images/events/conference2.jpg",
+        "/arts_images/events/conference3.jpg"
+      ],
+      description:
+        "Our Department students are participated and won the medals, received certificate from Inter-College Event.",
+    },
+    {
+      id: 5,
+      name: "Inter College Event",
+      department: "CS",
+      venue: "Annai College of Arts & Science, Kumbakonam",
+      date: "2025-02-21",
+      images: [
+        "/arts_images/events/intercollege1.jpg", 
+        "/arts_images/events/intercollege2.jpg",
+        "/arts_images/events/intercollege3.jpg",
+        "/arts_images/events/intercollege4.jpg",
+      ],
+      description:
+        "Our Department students are participated and won the medals, received certificate from Inter-College Event .",
+    },
+    {
+      id: 4,
+      name: "Techno Exhibit 2K24",
+      department: "CS",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "02.09.2024 – 03.09.2024",
+      images: [
+        "/arts_images/events/techno1.jpg", 
+        "/arts_images/events/techno2.jpg",
+        "/arts_images/events/techno3.jpg",
+        "/arts_images/events/techno4.jpg", 
+        "/arts_images/events/techno5.jpg",
+        "/arts_images/events/techno6.jpg",
+        "/arts_images/events/techno7.jpg"
+      ],
+      description:
+        "PG DEPARTMENTNOF COMPUTER APPLICATION organize the programme on the title ‘TECHNO EXHIBITS 2K24’",
+    },
+    {
+    id: 3,
+    name: "Tasty Terrace 2022",
+    department: "Life Science",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2022-03-25",
+    images: [
+      "/arts_images/events/tastyterrace1.jpg"
+    ],
+    description:
+      "The “Tasty Terrace 2022” was a fun-filled food fest organized by students under the guidance of the Department of Life Science. The terrace was transformed into a vibrant food court featuring a variety of stalls offering traditional and innovative dishes."
+    },
+
+    {
+      id: 2,
+      name: "Network Security Seminar",
+      department: "CS",
+      venue: "M.A.S.Subbaiah Auditorium",
+      date: "2024-03-04",
+      images: [
+        "/arts_images/events/networksecurity1.jpg", 
+        "/arts_images/events/networksecurity2.jpg",
+        "/arts_images/events/networksecurity3.jpg"
+      ],
+      description:
+        "Department of Computer Application has organized one day Seminar on Network Security and successfully conducted the event.",
+    },
+    {
+      id: 1,
+      name: "Cultural Meet",
+      department: "BBA, B.Com, B.Com(CA)",
+      venue: "M.A.S.Subbaiah Auditorium",
+      date: "2025-03-04",
+      images: [
+        "/arts_images/events/management1.jpg", 
+        "/arts_images/events/management2.jpg",
+        "/arts_images/events/management3.jpg", 
+        "/arts_images/events/management4.jpg"
+    ],
+      description:
+        "A One Day International Level Cultural Meet.",
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-100 px-4 py-8">
+      <h1 className="text-3xl font-bold text-center text-sky-800 mb-10">
+        Events
+      </h1>
+
+      {/* Responsive Grid */}
+      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {events.map((event) => (
+          <div
+            key={event.id}
+            className="bg-white shadow rounded-lg overflow-hidden cursor-pointer hover:shadow-lg transition-all"
+            onClick={() => setSelectedEvent(event)}
+          >
+            <img
+              src={`${BASE}${event.images[0]}`}
+              alt={event.name}
+              className="w-full h-48 object-cover sm:h-40"
+            />
+            <div className="p-4">
+              <h2 className="text-lg md:text-xl font-bold text-sky-700">
+                {event.name}
+              </h2>
+              <p className="text-sm text-gray-600 mt-1">
+                <strong>Department:</strong> {event.department}
+              </p>
+              <p className="text-sm text-gray-600">
+                <strong>Venue:</strong> {event.venue}
+              </p>
+              <p className="text-sm text-gray-600">
+                <strong>Date:</strong> {event.date}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Modal */}
+      {selectedEvent && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60 px-4">
+          <div className="bg-white w-full max-w-3xl rounded-lg shadow-lg overflow-hidden relative max-h-[90vh] overflow-y-auto">
+            {/* Close Button */}
+            <button
+              onClick={() => setSelectedEvent(null)}
+              className="absolute top-2 right-4 text-black hover:text-red-600 text-3xl font-bold z-50"
+            >
+              &times;
+            </button>
+
+            {/* Image Slider */}
+            <Swiper
+              navigation
+              modules={[Navigation]}
+              className="w-full h-[200px] sm:h-[300px] md:h-[400px]"
+            >
+              {selectedEvent.images.map((src, idx) => (
+                <SwiperSlide key={idx}>
+                  <img
+                    src={`${BASE}${src}`}
+                    alt={`Slide ${idx}`}
+                    className="justify-self-center w-auto h-auto object-cover"
+                  />
+                </SwiperSlide>
+              ))}
+            </Swiper>
+
+            {/* Event Details */}
+            <div className="p-4 md:p-6">
+              <h2 className="text-xl md:text-2xl font-bold text-sky-700 mb-2">
+                {selectedEvent.name}
+              </h2>
+              <p className="text-sm md:text-base text-gray-700 whitespace-pre-line">
+                {selectedEvent.description}
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default Event;

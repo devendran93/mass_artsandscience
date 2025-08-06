@@ -1,0 +1,82 @@
+import { motion as Motion } from "framer-motion";
+import { FaFilePdf } from "react-icons/fa";
+
+const BASE = "/mass_artsandscience2";
+
+const approvalOrders = [
+  { id: 1, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/gvtapproval.pdf" },
+  { id: 2, name: "Affiliation 2005", link: "/arts_images/pdf/Govt Orders/first provisional 2005.pdf" },
+  { id: 3, name: "Permanent Affiliation", link: "/arts_images/pdf/Govt Orders/permanent.pdf" },
+  { id: 4, name: "M.Phil Approval", link: "/arts_images/pdf/Govt Orders/mphil.pdf" },
+  { id: 5, name: "P.hD Approval", link: "/arts_images/pdf/Govt Orders/phd.pdf" },
+  { id: 6, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/extension affiliation 2023-2024.pdf" },
+  { id: 7, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/Affiliation_2024-2025.pdf" },
+  { id: 8, name: "M.Com Affiliation", link: "/arts_images/pdf/Govt Orders/mcom.pdf" },
+  { id: 9, name: "D.M.L.T", link: "/arts_images/pdf/Govt Orders/dmlt.pdf" },
+  { id: 10, name: "UGC 2f and 12B", link: "/arts_images/pdf/Govt Orders/2f12b.pdf" },
+  { id: 11, name: "MCA", isHeading: true },
+  { id: 12, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/mca.pdf" },
+  { id: 13, name: "AICTE EOA - All Years", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
+  { id: 14, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
+  { id: 15, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025 (MCA).pdf" },
+  { id: 16, name: "MBA", isHeading: true },
+  { id: 17, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/mba.pdf" },
+  { id: 18, name: "AICTE EOA - All Years", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
+  { id: 19, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
+  { id: 20, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025(MBA).pdf" },
+];
+
+const ApprovalOrders = () => {
+  let serialNumber = 1;
+
+  return (
+    <div className="w-full p-5 justify-self-center shadow-lg rounded-lg">
+      <h2 className="text-3xl font-bold text-center text-gray-900 mb-6 ">Approval Orders</h2>
+      <div className="overflow-x-auto max-w-5xl mx-auto border-2 border-zinc-950">
+        <Motion.table 
+          className="w-full border-collapse bg-white shadow-md"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
+          <thead>
+            <tr className="bg-blue-900 text-white">
+              <th className="p-3">S.No</th>
+              <th className="p-3">File</th>
+              <th className="p-3">View</th>
+            </tr>
+          </thead>
+          <tbody>
+            {approvalOrders.map((order) => (
+              order.isHeading ? (
+                <tr key={order.id} className="bg-blue-900 font-bold text-white text-lg">
+                  <td colSpan="3" className="p-3 text-center">{order.name}</td>
+                </tr>
+              ) : (
+                <Motion.tr
+                  key={order.id}
+                  className="bg-gray-100 border-b hover:bg-violet-200 transition"
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
+                >
+                  <td className="p-3 text-center">{serialNumber++}</td>
+                  <td className="p-3 flex items-center gap-2">
+                    <FaFilePdf className="text-red-600" /> {order.name}
+                  </td>
+                  <td className="p-3 text-center">
+                    <a href={`${BASE}${order.link}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
+                      View
+                    </a>
+                  </td>
+                </Motion.tr>
+              )
+            ))}
+          </tbody>
+        </Motion.table>
+      </div>
+    </div>
+  );
+};
+
+export default ApprovalOrders;
