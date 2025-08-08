@@ -7,6 +7,8 @@ import { Menu, X, ChevronDown, ChevronRight } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import './Navbar.css'
 
+const BASE = "/mass_artsandscience2";
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [AcademicsOpen, setAcademicsOpen] = useState(false);
@@ -39,7 +41,7 @@ export default function Navbar() {
       <div className="max-w-7xl sm:px-6 lg:px-5 py-3 flex justify-between">
       <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
         <img
-          src="../mass_artsandscience2/arts_images/images/logo.jpg" // Replace with the correct path to your logo image
+          src={`${BASE}/arts_images/images/logo.jpg`} // Replace with the correct path to your logo image
           alt="Mass College Logo"
           className="md:h-14 h-10 hidden sm:block rounded-lg" // Adjust the size of your logo
         />
