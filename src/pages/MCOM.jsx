@@ -205,8 +205,8 @@ const MCOM = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                .................
+              <p className="text-gray-700 font-medium">
+                To become a Centre of Excellence by imparting skill and value based education in Commerce and to make the students and the faculty into competent professional and responsible global citizens.
               </p>
             </div>
 
@@ -214,7 +214,13 @@ const MCOM = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ................
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide conducive environment for the students to cultivate self-learning attitude.</li>
+                  <li>To adopt innovative and outcome-based teaching methods to hone the students’ learning and analytical skills.</li>
+                  <li>To guide and help the students and the faculty to engage in research activities for the better progress of the nation.</li>
+                  <li>To instill moral values and a sense of discipline in the students through co-curricular and extra-curricular activities.</li>
+                  <li>To encourage experiential learning and entrepreneurial skills of the students to excel in global business environment.</li>
+                </ul>
               </p>
             </div>
 
@@ -222,7 +228,13 @@ const MCOM = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
               <p className="text-gray-700">
-                ................
+                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Provide a strong foundation in accounting, finance, marketing, and management principles.</li>
+                  <li>Equip students with skills for careers in corporate, banking, taxation, and entrepreneurship.</li>
+                  <li>Foster research and analytical capabilities for M.Com graduates to contribute to academia and industry.</li>
+                  <li>Integrate technology and modern business practices into the curriculum.</li>
+                  <li>Encourage community engagement and ethical business conduct.</li>
+                </ul>
               </p>
             </div>
           </>
@@ -284,7 +296,7 @@ const MCOM = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Commerce
+          Department of M.Com
         </h1>
 
         <div className="flex flex-col md:flex-row">

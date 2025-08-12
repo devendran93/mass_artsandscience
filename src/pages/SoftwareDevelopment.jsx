@@ -268,7 +268,7 @@ const SoftwareDevelopment = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -278,7 +278,7 @@ const SoftwareDevelopment = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -289,7 +289,7 @@ const SoftwareDevelopment = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.

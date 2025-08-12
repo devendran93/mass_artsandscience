@@ -297,7 +297,14 @@ const MscBiotechnology = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
               <p className="text-gray-700">
-                ...............
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>The Department of Biotechnology aims to be a Centre of Excellence in the field of Biotechnology.</li>
+                  <li>To prepare students for the competitive field of science with a curriculum and syllabi crafted to impart current advancements in biotechnology along with fundamental research knowledge.</li>
+                  <li>To educate, train, and develop cutting-edge bio-specialists capable of discovery, design, and delivery of solutions to improve the quality of human life and the environment.</li>
+                  <li>To nurture young minds to innovate in biotechnology and provide solutions for health, agriculture, and environmental technologies.</li>
+                  <li>To create opportunities for multi-disciplinary education, training, and research in biotechnology.</li>
+                  <li>To mold individuals who will be catalysts in nation-building and advance biotechnology research, education, and industry for the benefit of society.</li>
+                </ul>
               </p>
             </div>
 
@@ -305,15 +312,12 @@ const MscBiotechnology = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ............
-              </p>
-            </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                ..............
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Develop the department as a resource center for biotechnology information and education by providing quality education and updated technical skills.</li>
+                  <li>To instill a spirit of innovation and creativity in young minds with sound research aptitude.</li>
+                  <li>Provide students and staff with an environment to nurture scientific temperament for problem-solving and technological advancement.</li>
+                  <li>Generate a learning ground with impetus to interdisciplinary education and collaboration in various fields of life sciences.</li>
+                </ul>
               </p>
             </div>
           </>
@@ -328,7 +332,7 @@ const MscBiotechnology = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Bio-Technology
+          M.Sc Bio-Technology
         </h1>
 
         <div className="flex flex-col md:flex-row">

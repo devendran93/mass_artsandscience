@@ -145,8 +145,8 @@ const Maths = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                ...
+              <p className="text-gray-700 font-medium">
+                The department strives to create its reputation by offering the students quality education, empowering them with bright knowledge in mathematics, encouraging them to pursue higher education and involve in research activities.
               </p>
             </div>
 
@@ -154,7 +154,12 @@ const Maths = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                .....
+                <ul className="list-disc list-inside text-gray-800 space-y-1 font-medium">
+                  <li>To enhance the quality of mathematical, analytical, and creative skills of the students.</li>
+                  <li>To provide a strong foundation to join higher studies and to serve in leading industries.</li>
+                  <li>To apply mathematical and computational skills in real life.</li>
+                  <li>To enable the students and the faculty to become lifelong learners and practitioners of mathematics.</li>
+                </ul>
               </p>
             </div>
 

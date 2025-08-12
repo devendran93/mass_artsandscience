@@ -297,7 +297,11 @@ const MscMicroBiology = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
               <p className="text-gray-700">
-                ...............
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide transformative education through fundamental knowledge in various disciplines of Microbiology.</li>
+                  <li>To nurture students by providing a conducive learning environment.</li>
+                  <li>To make students responsible citizens.</li>
+                </ul>
               </p>
             </div>
 
@@ -305,15 +309,12 @@ const MscMicroBiology = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ............
-              </p>
-            </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                ..............
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To create a favourable learning atmosphere for students to ensure an effective teaching-learning process.</li>
+                  <li>To enhance opportunities in Research and Development for students and faculty.</li>
+                  <li>To motivate and train students to excel in practical skills to compete in a complex and dynamic technological world.</li>
+                  <li>To uphold truth, integrity, honesty, tolerance, and accountability as guiding principles.</li>
+                </ul>
               </p>
             </div>
           </>
@@ -328,7 +329,7 @@ const MscMicroBiology = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Microbiology
+          M.Sc Microbiology
         </h1>
 
         <div className="flex flex-col md:flex-row">

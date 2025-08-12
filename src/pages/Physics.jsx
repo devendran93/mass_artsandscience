@@ -14,7 +14,6 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
@@ -154,8 +153,8 @@ const Physics = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                .....
+              <p className="text-gray-700 font-medium">
+                Envisions training students for quality physics education and equip them with such skills for higher studies in national higher educational institutions.
               </p>
             </div>
 
@@ -163,15 +162,12 @@ const Physics = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                .....
-              </p>
-            </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                ....
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide high-quality physics education and equip students for higher education.</li>
+                  <li>To provide students with state-of-the-art knowledge in Physics to enable them to compete globally.</li>
+                  <li>To create infrastructure in the department for meeting the above mission.</li>
+                  <li>To develop among students a sensitivity to contribute to the betterment of society through knowledge in Physics.</li>
+                </ul>
               </p>
             </div>
           </>

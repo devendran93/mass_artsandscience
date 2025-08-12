@@ -177,7 +177,10 @@ const BCOMCA = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
               <p className="text-gray-700">
-                .................
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To develop the personality and communication skills of the students and to make them excel in corporate knowledge, fulfilling the expectations of the IT sector, Banking, and Insurance sectors.</li>
+                  <li>To create young leaders with a global outlook in consonance with the liberalized economic scenario.</li>
+                </ul>
               </p>
             </div>
 
@@ -185,7 +188,11 @@ const BCOMCA = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ................
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide a platform for wider institution–industry interaction.</li>
+                  <li>To explore and develop the entrepreneurial and leadership potential of the students.</li>
+                  <li>To motivate and nurture co-operation, tolerance, and mutual respect in our nation of diversity.</li>
+                </ul>
               </p>
             </div>
 
@@ -193,7 +200,12 @@ const BCOMCA = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
               <p className="text-gray-700">
-                ................
+                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide basic understanding about Commerce and Computer Applications.</li>
+                  <li>The specialization subjects are Accounting, Banking, Insurance, Computer Language, Software, and Software application in Commerce.</li>
+                  <li>To provide a sound intellectual base from which an advanced career in Computer Applications can be developed.</li>
+                  <li>To make the student familiar with the mechanism of conducting business dealings through electronic media.</li>
+                </ul>
               </p>
             </div>
           </>

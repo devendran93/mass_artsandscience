@@ -202,7 +202,7 @@ const teachingStaff = [
     qualification: "M.Sc (CS)",
   },
   {
-    name: "Mrs. Surya G",
+    name: "Mrs. Suriya G",
     image: "Surya_G.jpg",
     designation: "Asst. Prof & Computer Science",
     qualification: "MCA., M.Phil.,",

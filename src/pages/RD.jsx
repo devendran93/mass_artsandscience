@@ -1,9 +1,9 @@
 import { motion as Motion } from "framer-motion";
 
 const convenors = [
-  { name: "Dr. S. Saravanan", role: "Convenor" },
-  { name: "Dr. R. Mathialagan", role: "Co-Convenor" },
-  { name: "Dr. G. Sattanathan", role: "Co-Convenor" },
+  { name: "Dr. R. Mathialagan", role: "Convenor" },
+  { name: "Dr. V. Mathangi", role: "Co-Convenor" },
+  { name: "Mrs. G. Suriya", role: "Co-Convenor" },
 ];
 
 const RD = () => {

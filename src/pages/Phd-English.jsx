@@ -13,8 +13,6 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
@@ -172,21 +170,14 @@ const PhdEnglish = () => {
           </>
         );
 
-      case "events":
-        return (
-          <>
-          ........
-          </>
-        );
-
       case "mission":
         return (
           <>
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                ...............
+              <p className="text-gray-700 font-medium">
+                To foster knowledge, social responsibility and a love of Language and Literature for the students to have intellectual courage and be Successful in their life.
               </p>
             </div>
 
@@ -194,7 +185,14 @@ const PhdEnglish = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ............
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                    <li>To encourage and enhance continual learning of the students.</li>
+                    <li>To stimulate the students’ mind to solve social, cultural, economic, and educational issues of the country.</li>
+                    <li>To felicitate the students’ interest towards learning and mastering the English language.</li>
+                    <li>To motivate the learners to study literary works that expose them to new ideas and experiences.</li>
+                    <li>To emphasize and guide the students to have academic and professional competence to achieve what they aspire.</li>
+                    <li>To give the students creative freedom to expose their talents in writing.</li>
+                </ul>
               </p>
             </div>
 
@@ -202,7 +200,13 @@ const PhdEnglish = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
               <p className="text-gray-700">
-                ..............
+                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Equip students with a broad understanding of literary genres, theories, and critical approaches.</li>
+                  <li>Enhance proficiency in written and spoken English for academic, creative, and professional contexts.</li>
+                  <li>Foster research aptitude and scholarly contributions through M.A. and Ph.D. programs.</li>
+                  <li>Promote cross-cultural understanding through the study of global literature.</li>
+                  <li>Prepare graduates for careers in education, media, publishing, creative writing, and research.</li>
+                </ul>                
               </p>
             </div>
           </>
@@ -217,7 +221,7 @@ const PhdEnglish = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of English Literature
+          Ph.d., English Literature
         </h1>
 
         <div className="flex flex-col md:flex-row">

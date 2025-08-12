@@ -13,8 +13,6 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
@@ -136,7 +134,7 @@ const PhdManagement = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 Students are expected to conduct original research and write a dissertation on a specific topic within management.
               </p>
             </div>
@@ -144,7 +142,7 @@ const PhdManagement = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The MPhil in Management is a taught master's programme, which offers new and recent graduates of any subject except business and management a thorough grounding in management. The normal expectation is that graduates of the MPhil in Management will seek a career in management.
               </p>
             </div>
@@ -152,7 +150,7 @@ const PhdManagement = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Motto</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 Common areas of study include strategic management, organizational behavior, human resource management, marketing management, operations management, and financial management.
               </p>
             </div>

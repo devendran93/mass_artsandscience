@@ -223,7 +223,7 @@ const BioChemistry = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/currenttreends.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/currenttrends1.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Current Trends in Research and Entrepreneurship</h3>
                   <p className="text-gray-600 text-sm mt-1">18 July 2024</p>
@@ -296,8 +296,8 @@ const BioChemistry = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                ...............
+              <p className="font-semibold text-gray-700">
+                To create a vibrant academic and research environment that advances the frontiers of chemistry and interdisciplinary sciences, equipping learners with knowledge and innovation for a better future.
               </p>
             </div>
 
@@ -305,15 +305,12 @@ const BioChemistry = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                ............
-              </p>
-            </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                ..............
+                <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
+                  <li>Deliver transformative education in chemical sciences.</li>
+                  <li>Strengthen partnerships with industry and global research institutions.</li>
+                  <li>Foster a culture of innovation and lifelong learning through alumni and expert engagement.</li>
+                  <li>Empower faculty and students to collaboratively address the scientific and technological needs of society.</li>
+                </ul>
               </p>
             </div>
           </>

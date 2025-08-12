@@ -167,16 +167,56 @@ const Chemistry = () => {
               
               <Link to="/events">
                 <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                  <img src={`${BASE}/arts_images/events/.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
+                  <img src={`${BASE}/arts_images/events/chemexpo1.jpg`} alt="CHEM EXPO 2K24" className="w-full h-48 object-cover" />
                   <div className="p-4">
-                    <h3 className="text-lg font-semibold text-gray-800">Guest Lectures & Invited Talks</h3>
-                    <p className="text-gray-600 text-sm mt-1">28 February 2025</p>
+                    <h3 className="text-lg font-semibold text-gray-800">CHEM EXPO 2K24</h3>
+                    <p className="text-gray-600 text-sm mt-1">16 July 2024</p>
                     <p className="text-gray-700 mt-2">
-                      Eminent scientists, researchers, or industrial experts share insights on trending topics.
+                      CHEM EXPO 2K24 is a flagship event of the Chemistry Department showcasing innovative experiments, creative projects, and scientific demonstrations. The expo aims to spark curiosity, promote practical learning, and highlight the real-world applications of chemistry through interactive displays, workshops, and student-led innovations.
                     </p>
                   </div>
                 </div>
               </Link>
+
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/phyto1.jpg`} alt="Phyto-Chemical Studies and Their Applications" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">Phyto-Chemical Studies and Their Applications</h3>
+                    <p className="text-gray-600 text-sm mt-1">02 February 2024</p>
+                    <p className="text-gray-700 mt-2">
+                      This event highlights the study of naturally occurring chemical compounds in plants and their wide range of applications in medicine, agriculture, and industry. It will cover extraction methods, analytical techniques, and real-world uses of phytochemicals in developing sustainable and health-promoting solutions.
+                    </p>
+                  </div>
+                </div>
+              </Link>
+                  
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/female1.jpg`} alt="Female Empowerment Movement of India – by Femi Healthcare" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">Female Empowerment Movement of India – by Femi Healthcare</h3>
+                    <p className="text-gray-600 text-sm mt-1">11 August 2023</p>
+                    <p className="text-gray-700 mt-2">
+                      This event focuses on promoting women’s health, education, and leadership opportunities across India. Organized by Femi Healthcare, the program will feature inspiring talks, awareness sessions, and interactive discussions aimed at empowering women to achieve their fullest potential, both personally and professionally.
+                    </p>
+                  </div>
+                </div>
+              </Link>
+                  
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/emerging1.jpg`} alt="Emerging Trends in Crystal Growth and Chemi-Informatics" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">Emerging Trends in Crystal Growth and Chemi-Informatics</h3>
+                    <p className="text-gray-600 text-sm mt-1">11 August 2017</p>
+                    <p className="text-gray-700 mt-2">
+                      This session will explore the latest advancements in crystal growth techniques and the rapidly evolving field of chemi-informatics. Participants will gain insights into cutting-edge research, practical applications in material science, and the role of data-driven approaches in chemical analysis and innovation.
+                    </p>  
+                  </div>
+                </div>
+              </Link>
+
             </div>
           </>
         );

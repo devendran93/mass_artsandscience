@@ -7,8 +7,9 @@ const files = [
     { name: 'UG Application', path: '/arts_images/pdf/application/arts&science ug.pdf' },
     { name: 'PG Application', path: '/arts_images/pdf/application/arts&science pg.pdf' },
     { name: 'Transport Application', path: '/arts_images/pdf/application/transport.pdf' },
-    { name: 'Academic Calendar', path: '/arts_images/pdf/application/calendar.pdf' },
+    { name: 'Academic Calendar', path: '/arts_images/pdf/application/academic_calendar.pdf' },
     { name: 'Scholarship Form', path: '/arts_images/pdf/application/scholarship.pdf' },
+    { name: 'Scholarship Renewal Form', path: '/arts_images/pdf/application/scholarship_renewal.pdf' },
     { name: 'UG Regulation', path: '/arts_images/pdf/application/syllabusug.pdf' },
     { name: 'PG Regulation', path: '/arts_images/pdf/application/syllabuspg.pdf' }
 ];

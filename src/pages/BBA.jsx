@@ -155,10 +155,40 @@ const BBA = () => {
       case "mission":
         return (
           <>
-            <h2 className="text-2xl font-semibold mb-4 text-black">Mission</h2>
-            <p className="text-gray-700">
-              To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy.
-            </p>
+          
+            <div className="mb-6">
+              <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
+              <p className="text-gray-700 font-medium">
+                To develop dynamic business leaders equipped with managerial excellence, entrepreneurial mindset, and a commitment to ethical and sustainable practices in the global business environment.
+              </p>  
+            </div>
+
+            {/* Mission */}
+            <div className="mb-6">
+              <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
+              <p className="text-gray-700">
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>To provide comprehensive knowledge of business administration, management, and organizational practices.</li>
+                  <li>To cultivate leadership, teamwork, and problem-solving skills.</li>
+                  <li>To encourage innovation, creativity, and entrepreneurship.</li>
+                  <li>To integrate technology, analytics, and modern business tools into learning.</li>
+                </ul>
+              </p>
+            </div>
+
+            {/* Objective */}
+            <div className="mb-6">
+              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
+              <p className="text-gray-700">
+                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Build a strong foundation in management, finance, marketing, human resources, and operations.</li>
+                  <li>Equip students with skills for corporate, entrepreneurial, and leadership roles.</li>
+                  <li>Foster analytical and decision-making abilities through case studies and projects.</li>
+                  <li>Promote industry exposure through internships, workshops, and seminars.</li>
+                  <li>Prepare graduates for higher studies, competitive exams, and global career opportunities.</li>
+                </ul>
+              </p>
+            </div>
           </>
         );
 

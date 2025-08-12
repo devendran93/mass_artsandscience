@@ -14,7 +14,6 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
@@ -162,105 +161,6 @@ const PHDCS = () => {
           </>
         );
 
-      case "events":
-        return (
-          <>
-            <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/networksecurity1.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Network Security</h3>
-                  <p className="text-gray-600 text-sm mt-1">4 March 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    Department of Computer Application has organized one day Seminar on "Network Security" and successfully conducted the event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/careercarnival1.jpg`} alt="Event 2" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Career Carnival: A Festival of Future</h3>
-                  <p className="text-gray-600 text-sm mt-1">01 March 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    17 students from Department of Computer Science participated in the competition and did their best. And we are glad to announce that I. AJAY from II BCA won the First prize in Macro photography.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/techno1.jpg`} alt="Event 3" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Techno Exhibit 2K24</h3>
-                  <p className="text-gray-600 text-sm mt-1">02 September 2024 - 03 September 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    PG DEPARTMENTNOF COMPUTER APPLICATION organize the programme on the title ‘TECHNO EXHIBITS 2K24’.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/intercollege1.jpg`} alt="Event 4" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Intercollege Event</h3>
-                  <p className="text-gray-600 text-sm mt-1">21 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event .
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/conference1.jpg`} alt="Event 5" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">4th International Conference</h3>
-                  <p className="text-gray-600 text-sm mt-1">18 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/tamil1.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Tamil University</h3>
-                  <p className="text-gray-600 text-sm mt-1">27 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/scienceday1.jpg`} alt="Event 7" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">National Science Day</h3>
-                  <p className="text-gray-600 text-sm mt-1">28 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department Students Participated in our College event on ‘National Science Day’ Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-          </div>
-          </>
-        );
 
       case "mission":
         return (
@@ -268,7 +168,7 @@ const PHDCS = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -278,7 +178,7 @@ const PHDCS = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -289,7 +189,7 @@ const PHDCS = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.

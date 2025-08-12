@@ -19,11 +19,13 @@ const approvalOrders = [
   { id: 13, name: "AICTE EOA - All Years", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
   { id: 14, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
   { id: 15, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025 (MCA).pdf" },
-  { id: 16, name: "MBA", isHeading: true },
-  { id: 17, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/mba.pdf" },
-  { id: 18, name: "AICTE EOA - All Years", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
-  { id: 19, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
-  { id: 20, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025(MBA).pdf" },
+  { id: 16, name: "Affiliation 2025-26", link: "/arts_images/pdf/Govt Orders/EOA Report 2025-2026-MCA.pdf" },
+  { id: 17, name: "MBA", isHeading: true },
+  { id: 18, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/mba.pdf" },
+  { id: 19, name: "AICTE EOA - All Years", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
+  { id: 20, name: "Affiliation 2023-24", link: "/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
+  { id: 21, name: "Affiliation 2024-25", link: "/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025(MBA).pdf" },
+  { id: 22, name: "Affiliation 2025-26", link: "/arts_images/pdf/Govt Orders/EOA Report 2025-2026-MBA.pdf" },
 ];
 
 const ApprovalOrders = () => {
@@ -60,11 +62,11 @@ const ApprovalOrders = () => {
                   animate={{ opacity: 1, x: 0 }}
                   whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
                 >
-                  <td className="p-3 text-center">{serialNumber++}</td>
-                  <td className="p-3 flex items-center gap-2">
+                  <td className="p-3 text-center font-semibold">{serialNumber++}</td>
+                  <td className="p-3 flex items-center gap-2 font-semibold">
                     <FaFilePdf className="text-red-600" /> {order.name}
                   </td>
-                  <td className="p-3 text-center">
+                  <td className="p-3 text-center font-semibold">
                     <a href={`${BASE}${order.link}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
                       View
                     </a>

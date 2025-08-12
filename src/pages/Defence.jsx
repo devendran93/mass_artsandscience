@@ -14,7 +14,6 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
@@ -134,20 +133,13 @@ const Defence = () => {
           </>
         );
 
-      case "events":
-        return (
-          <>
-          ........
-          </>
-        );
-
       case "mission":
         return (
           <>
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 The department coming under the umbrella of MASS Educational institutions share the same vision Motivating students to acquire academic excellence and competitive examinations mods and create skills and personality development, physical development,mental ability with a seance of social responsibility development. So that they can face global level competition.
               </p>
             </div>
@@ -155,7 +147,7 @@ const Defence = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 To professionally train the students by molding their personality helping them to build managerial skills, leadership skills, Administrative skills physical and mental skills and facilitate them to acquire knowledge to transform them competent commanders.
               </p>
             </div>
@@ -163,7 +155,7 @@ const Defence = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Motto</h3>
-              <p className="text-gray-700">
+              <p className="text-gray-700 font-medium">
                 Molding personality buildings skills acquiring knowledge towards top level.
               </p>
             </div>
