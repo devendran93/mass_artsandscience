@@ -39,12 +39,12 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 w-full h-auto bg-[#0B2E33] text-dark z-40">
       <div className="max-w-7xl sm:px-6 lg:px-5 py-3 flex justify-between">
-      <Link to="/" className="mx-4 flex items-center gap-2">
+      <Link to="https://masscollege.in" className="mx-4 flex items-center gap-2">
       {/* Home Icon */}
       <FaHome className="text-white text-xl md:text-2xl" />
       </Link>
 
-      <Link to="https://masscollege.in" className="mx-4 md:flex-shrink-0 md:self-center">
+      <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
         <img
           src={`${BASE}/arts_images/images/logo.jpg`} // Replace with the correct path to your logo image
           alt="Mass College Logo"
