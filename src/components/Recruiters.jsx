@@ -20,12 +20,12 @@ const Recruiters = () => {
 
       {/* Scrolling container */}
       <div
-        className="relative border-y-4 border-gray-900 flex w-full bormax-w-5xl mx-auto overflow-hidden"
+        className="relative flex w-full bormax-w-5xl mx-auto overflow-hidden"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
         <Motion.div
-          className="flex gap-8 whitespace-nowrap"
+          className="flex gap-12 whitespace-nowrap"
           animate={{
             x: isPaused ? 0 : ["0%", "-20%"],
           }}
@@ -38,7 +38,7 @@ const Recruiters = () => {
           {[...recruiters, ...recruiters].map((company, index) => (
             <div
               key={index}
-              className="bg-white p-1  rounded-lg shadow-lg cursor-pointer flex items-center justify-center w-40"
+              className="bg-white p-1 cursor-pointer flex items-center justify-center w-40"
             >
               <img
                 src={company.logo}

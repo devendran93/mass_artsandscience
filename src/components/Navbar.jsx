@@ -4,8 +4,8 @@
 import { useState, useEffect } from 'react'
 import { motion as Motion,AnimatePresence } from 'framer-motion';
 import { Menu, X, ChevronDown, ChevronRight } from 'lucide-react';
+import { FaHome } from "react-icons/fa";
 import { Link, useLocation } from 'react-router-dom';
-import './Navbar.css'
 
 const BASE = "/mass_artsandscience2";
 
@@ -37,9 +37,14 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <nav className="sticky w-full h-auto top-0 z-50 bg-[#0B2E33] text-dark">
+    <nav className="sticky top-0 w-full h-auto bg-[#0B2E33] text-dark z-40">
       <div className="max-w-7xl sm:px-6 lg:px-5 py-3 flex justify-between">
-      <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
+      <Link to="/" className="mx-4 flex items-center gap-2">
+      {/* Home Icon */}
+      <FaHome className="text-white text-xl md:text-2xl" />
+      </Link>
+
+      <Link to="https://masscollege.in" className="mx-4 md:flex-shrink-0 md:self-center">
         <img
           src={`${BASE}/arts_images/images/logo.jpg`} // Replace with the correct path to your logo image
           alt="Mass College Logo"
@@ -49,7 +54,7 @@ export default function Navbar() {
 
       <div className="hidden md:flex flex-1 flex-wrap gap-2 ml-8 font-semibold">
           <Link to="/" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="bg-[#0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
             Home
           </Link>
 
@@ -235,24 +240,6 @@ export default function Navbar() {
               <Link to="#" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
             </div>
           </div>
-
-          <Motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-          >
-            <Link to="/contactus">
-              <Motion.button
-                whileHover={{ scale: 1.05, boxShadow: "0 0 15px #B8E3E9" }}
-                whileTap={{ scale: 0.9 }}
-                className="relative flex items-center gap-2 md:h-8 md:px-3 px-4 py-2 rounded-lg shadow-md hover:shadow-lg text-[#0B2E33] font-semibold transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-[#B8E3E9] 
-                  bg-gradient-to-r from-[#57C785] to-[#EDDD53] hover:from-[#EDDD53] hover:to-[#57C785]"
-              >
-                <span className="relative z-10">Contact</span>
-                <span className="absolute inset-0 bg-white opacity-10 blur-sm rounded-lg pointer-events-none"></span>
-              </Motion.button>
-            </Link>
-          </Motion.div>
 
           {/* <Motion.div
             initial={{ opacity: 0, y: 20 }}

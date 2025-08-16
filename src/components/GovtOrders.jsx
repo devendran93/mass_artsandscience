@@ -51,7 +51,7 @@ export default function GovernmentOrders() {
 
   return (
     <section className="relative w-full py-12">
-      <div className="max-w-6xl mx-auto px-4">
+      <div className="mx-auto px-4">
         <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
           Government Orders
         </h2>

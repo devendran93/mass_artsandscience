@@ -4,13 +4,15 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Topbar from "./components/Topbar";
 import NewsMarquee from "./components/NewsMarquee";
 import Navbar from "./components/Navbar";
-import Banner from "./components/Banner"
+import WhatsappIcon from "./components/WhatsappIcon";
+import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import ScrollToTopButton from "./components/ScrollToTopButton";
 import Home from "./pages/Home";
 import ContactUs from "./pages/ContactUs";
 import PrincipalMsg from "./pages/PrincipalMsg";
+import Offered from './pages/Offered';
 import Faculty from "./pages/Faculty";
 import Courselist from "./pages/Courselist";
 import FeesStructure from "./pages/FeesStructure";
@@ -61,12 +63,11 @@ import Grievances from "./pages/Grievances";
 import Placement from "./pages/Placement";
 import Gallery from "./pages/Gallery";
 import RD from "./pages/RD";
+import Journals from './pages/Journals';
 import GovOrders from "./pages/GovOrders";
 import Committee from "./pages/Committee";
 import SocialWelfare from "./pages/SocialWelfare";
 import Event from './pages/Event';
-
-
 
 const App = () => {
   const [loading, setLoading] = useState(true);
@@ -87,6 +88,7 @@ const App = () => {
       <Banner />
       <NewsMarquee />
       <Navbar />
+      <WhatsappIcon/>
       <Routes>
         {/* Home Page */}
         <Route path="/" index element={<Home />}/>
@@ -96,6 +98,7 @@ const App = () => {
         <Route path="/contactus" element={<ContactUs />} />
         <Route path="/principal" element={<PrincipalMsg />} />
         <Route path="/faculty" element={<Faculty />}/>
+        <Route path="/offered" element={<Offered/>}  />
         <Route path="/academics/courselist" element={<Courselist />} />
         <Route path="/academics/fees-structure" element={<FeesStructure />} />
         <Route path="/academics/admission-procedure" element={<AdmissionProcedure />} />
@@ -149,6 +152,7 @@ const App = () => {
         <Route path="/govt-orders" element={<GovOrders />}/>
         <Route path="/gallery" element={<Gallery />}/>
         <Route path="/rd" element={<RD />}/>
+        <Route path="/journals" index element={<Journals />}/>
         <Route path="/events" element={<Event />}/>
         
       </Routes>
