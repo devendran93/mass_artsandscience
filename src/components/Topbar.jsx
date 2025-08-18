@@ -84,7 +84,7 @@ export default function TopBar() {
 
           {/* Journals */}
           <div>
-            <Link to="/offered" className="hover:text-yellow-400">
+            <Link to="/journals" className="hover:text-yellow-400">
               Journals
             </Link>
           </div>
