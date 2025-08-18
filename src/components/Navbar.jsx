@@ -496,6 +496,7 @@ export default function Navbar() {
               <Link to="/placement" className="py-2 border-b border-white">Placements</Link>
               <Link to="/govt-orders" className="py-2 border-b border-white">Govt Orders</Link>
               <Link to="/gallery" className="py-2 border-b border-white">Gallery</Link>
+              <Link to="/journals" className="py-2 border-b border-white">Journals</Link>
               <Link to="/rd" className="py-2 border-b border-white">R & D</Link>
               {/* Staffs Dropdown */}
                 <div className="border-b border-white">
