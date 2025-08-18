@@ -11,6 +11,30 @@ const Event = () => {
 
   const events = [
     {
+    id: 41,
+    name: "Independence Day - Flag Hoisting",
+    department: "",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-08-15",
+    images: [
+      "/arts_images/events/2025independenceday1.jpg",
+    ],
+    description:
+      "மாஸ் கலை மற்றும் அறிவியல் கல்லூரியின் சார்பாக எனது கல்லூரியில் இன்று காலை ஏழு முப்பது மணி அளவில் சுதந்திர தினத்தை முன்னிட்டு கொடியேற்றம் நடைபெற்றது.நமது தேசியக் கொடியை லயன்ஸ் கிளப் தலைவர் அவர்கள் சிறப்பு விருந்தினராக கலந்து கொண்டு கொடியை ஏற்றினார்.எமது கல்லூரியின் முதல்வர். முனைவர். க. சரவணன் அய்யா அவர்கள், சிறப்புரை  ஆற்றினார். அதனை தொடர்ந்து எமது கல்லூரியில் பணிபுரியும் துப்புரவு தொழிலாளர்களுக்குபுத்தாடை வழங்கினார்கள். அதனை தொடர்ந்து மாணவ மாணவிகளுக்கு சாலை விதிகளின்  வழிமுறைகள் பற்றிய விழிப்புணர்வும் மேலும் தலைக்கவசம் அணிதல் வேண்டும்  விழிப்புணர்வையும் வழங்கினார். அதனை தொடர்ந்து எமது கல்லூரி நாட்டு நலப்பணித் திட்ட  மாணவர்களுக்கு தலைக்கவசம் வழங்கினார்கள்.",
+    },
+    {
+    id: 40,
+    name: "Red Ribbon Club (RRC) - Quiz Competition",
+    department: "",
+    venue: "Mass College of Arts & Science, Kumbakonam",
+    date: "2025-08-12",
+    images: [
+      "/arts_images/events/rrcquiz1.jpg",
+    ],
+    description:
+      "The Red Ribbon Club (RRC) of our institution conducted a State Level Quiz Competition on 12 August 2025, from *12:00 pm to 1:00 pm. The event saw enthusiastic student participation and was conducted successfully with great cooperation and support. We thank all the Heads of Departments, staff members, and students for their involvement, and extend our gratitude to our respected Principal for granting permission and encouragement. We were also honoured by the visit of Mr. Deivanesan from Pateeshwaram Hospital and Mr. Baskar from Kumbakonam Municipality, whose presence motivated the participants.",
+    },
+    {
     id: 39,
     name: "போதைப் பழக்கத்திற்கு எதிரான உறுதிமொழி",
     department: "",
