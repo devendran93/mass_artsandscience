@@ -25,8 +25,8 @@ const staffData = [
 { name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },
 { name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof & Computer Science", qualification: "MCA" },
 { name: "Ms. Kaviya S", position: "Asst. Prof & Computer Science", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SD)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SD)" },
+{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
+{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
 { name: "Ms. Kaviya K", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
 ];
 

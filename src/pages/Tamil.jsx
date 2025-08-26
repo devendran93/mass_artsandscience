@@ -4,7 +4,6 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -14,16 +13,13 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
 const staffData = [
-  { name: "-", position: "Head of the Department", qualification: "-" },
-  { name: "Mr. K. Ayyappan", position: "Assistant Professor", qualification: "-" },
-  { name: " Mr. S. Santhoshkumar", position: "Assistant Professor", qualification: "-" },
-  { name: " Mrs. M. Keerthana", position: "Assistant Professor", qualification: "-" },
-  { name: " Mrs. M. Kalaivani", position: "Assistant Professor", qualification: "-" },
+  { name: "Mr. K. Murugan", position: "Asst. Prof. of Tamil", qualification: " M.A.,M.Ed.,M.Phil.,(Edu) Ph.D., NET" },
+  { name: "Dr. S. Sathish ", position: "Asst. Prof. of Tamil", qualification: "M.A., T.P.T., B.Ed., Ph.D.," },
+  { name: "Mr. G. Boovananathan", position: "Asst. Prof. of Tamil", qualification: "M.A., M.Phil., B.Ed.," },
 ];
 
 const Tamil = () => {
@@ -168,13 +164,6 @@ const Tamil = () => {
                 </tbody>
               </table>
             </div>
-          </>
-        );
-
-      case "events":
-        return (
-          <>
-          ........
           </>
         );
 

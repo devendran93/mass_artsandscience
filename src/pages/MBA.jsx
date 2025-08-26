@@ -210,9 +210,9 @@ const MBA = () => {
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
                 <img src={`${BASE}/arts_images/events/motivation1.jpg`} alt="Motivational Speech by Ms. Ramaya Ragavan" className="w-full h-48 object-cover" />
                 <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Motivational Speech by Ms. Ramaya Ragavan</h3>
+                  <h3 className="text-lg font-semibold text-gray-800">Motivational Speech by Ms. Ramya Ragavan</h3>
                   <p className="text-gray-600 text-sm mt-1">20 July 2024</p>
-                  <p className="text-gray-700 mt-2">The Marketing Club proudly presents an inspiring session with Ms. Ramaya Ragavan, renowned for her impactful talks on personal growth, leadership, and success mindset.</p>
+                  <p className="text-gray-700 mt-2">The Marketing Club proudly presents an inspiring session with Ms. Ramya Ragavan, renowned for her impactful talks on personal growth, leadership, and success mindset.</p>
                 </div>
               </div>
             </Link>

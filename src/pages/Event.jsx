@@ -294,7 +294,7 @@ const Event = () => {
     },
     {
       id: 20,
-      name: "Motivational Speech by Ms. Ramaya Ragavan",
+      name: "Motivational Speech by Ms. Ramya Ragavan",
       department: "MBA",
       venue: "Mass College of Arts & Science, Kumbakonam",
       date: "2024-07-20",
@@ -302,7 +302,7 @@ const Event = () => {
         "/arts_images/events/motivation1.jpg", 
       ],
       description:
-        "The Marketing Club proudly presents an inspiring session with Ms. Ramaya Ragavan, renowned for her impactful talks on personal growth, leadership, and success mindset.",
+        "The Marketing Club proudly presents an inspiring session with Ms. Ramya Ragavan, renowned for her impactful talks on personal growth, leadership, and success mindset.",
     },
     {
       id: 19,

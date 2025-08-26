@@ -25,7 +25,7 @@ const teachingStaff = [
     name: "Dr. Murugan K",
     image: "Murugan_K.jpg",
     designation: "Asst. Prof. of Tamil",
-    qualification: "M.A., M.Ed., M.Phil.,(Edu) Ph.D.,",
+    qualification: "M.A., M.Ed., M.Phil.,(Edu) Ph.D., NET.,",
   },
   {
     name: "Dr. Sathish S",
@@ -156,7 +156,7 @@ const teachingStaff = [
   {
     name: "Dr. Manjula V",
     image: "Manjula.jpg",
-    designation: "Asst. Prof of MBA",
+    designation: "Director of MBA",
     qualification: "M.B.A., M.Phil., PGDCA., Ph.D.,",
   },
   {
@@ -223,13 +223,13 @@ const teachingStaff = [
     name: "Mrs. Sowmiya B",
     image: "Sowmiya_B.jpg",
     designation: "Asst. Prof & Computer Science",
-    qualification: "M.Sc., (SD)",
+    qualification: "M.Sc., (SE)",
   },
   {
     name: "Mr. Rajasenan D",
     image: "Rajasenan.jpg",
     designation: "Asst. Prof & Computer Science",
-    qualification: "M.Sc., (SD)",
+    qualification: "M.Sc., (SE)",
   },
   {
     name: "Ms. Kaviya K",

@@ -1,10 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
 import {
-  UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -13,7 +11,6 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 
