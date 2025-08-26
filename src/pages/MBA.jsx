@@ -20,7 +20,7 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Dr. Manjula V", position: "Asst. Prof of Director", qualification: "M.B.A., M.Phil., PGDCA., Ph.D." },
+{ name: "Dr. Manjula V", position: "Director of MBA", qualification: "M.B.A., M.Phil., PGDCA., Ph.D." },
 { name: "Mr. Vimalanathan. K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil." },
 { name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed." },
 ];
@@ -186,7 +186,7 @@ const MBA = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/motivation1.jpg`} alt="Quiz Competition – Organized by the Marketing Club" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/quiz1.jpg`} alt="Quiz Competition – Organized by the Marketing Club" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Quiz Competition – Organized by the Marketing Club</h3>
                   <p className="text-gray-600 text-sm mt-1">02 August 2024</p>
@@ -208,7 +208,7 @@ const MBA = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/quiz1.jpg`} alt="Motivational Speech by Ms. Ramaya Ragavan" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/motivation1.jpg`} alt="Motivational Speech by Ms. Ramaya Ragavan" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Motivational Speech by Ms. Ramaya Ragavan</h3>
                   <p className="text-gray-600 text-sm mt-1">20 July 2024</p>

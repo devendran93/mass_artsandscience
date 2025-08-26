@@ -78,7 +78,7 @@ const teachingStaff = [
   {
     name: "Ms. Anitha. M",
     image: "Anitha_M.jpg",
-    designation: "Asst. Prof. of Commerce",
+    designation: "Asst. Prof. of BBA",
     qualification: "M.Com., M.Phil.,",
   },
   {
@@ -253,7 +253,7 @@ const teachingStaff = [
     name: "Mrs. Deepa. B",
     image: "Deepa.jpg",
     designation: "Asst. Prof. of Life Science",
-    qualification: "M.Sc., M.Phil.,",
+    qualification: "M.Sc., M.Phil., Ph.D.,",
   },
   {
     name: "Dr. Indra. R",
@@ -282,7 +282,7 @@ const teachingStaff = [
   {
     name: "Mrs. Bathmapriya. L",
     image: "Bathmapriya_L.jpg",
-    designation: "DMLT",
+    designation: "Asst. Prof. of DMLT",
     qualification: "M.Sc., M.Phil., Ph.D.,",
   },
   {
