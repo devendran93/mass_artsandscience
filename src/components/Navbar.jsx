@@ -125,7 +125,6 @@ export default function Navbar() {
                 <Link to="/department/pg/mca" className="block px-4 py-2 hover:bg-[#B8E3E9]">MCA</Link>
                 <Link to="/department/pg/mba" className="block px-4 py-2 hover:bg-[#B8E3E9]">MBA</Link>
                 <Link to="/department/pg/mcom" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Com</Link>
-                <Link to="/department/pg/mcom-ca" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Com CA</Link>
                 <Link to="/department/pg/msc-computer-science" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Computer Science</Link>
                 <Link to="/department/pg/msc-biotech" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Bio-Technology</Link>
                 <Link to="/department/pg/msc-micro" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Micro Biology</Link>
@@ -390,7 +389,6 @@ export default function Navbar() {
                             <Link to="/department/pg/mca" className="block bg-black px-2 py-1">MCA</Link>
                             <Link to="/department/pg/mba" className="block bg-black px-2 py-1">MBA</Link>
                             <Link to="/department/pg/mcom" className="block bg-black px-2 py-1">M.Com</Link>
-                            <Link to="/department/pg/mcom-ca" className="block bg-black px-2 py-1">M.Com CA</Link>
                             <Link to="/department/pg/msc-computer-science" className="block bg-black px-2 py-1">M.Sc. Computer Science</Link>
                             <Link to="/department/pg/msc-biotech" className="block bg-black px-2 py-1">M.Sc. Bio-Technology</Link>
                             <Link to="/department/pg/msc-micro" className="block bg-black px-2 py-1">M.Sc. Micro Biology</Link>

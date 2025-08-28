@@ -41,6 +41,35 @@ const Placement = () => {
           </p>
         </Motion.section>
 
+        
+        {/* Placement In-charge & Additional Convenor Section */}
+        <Motion.section
+          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-800">Placement Incharge</h2>
+          <div className="grid md:grid-cols-2 gap-6 mt-6">
+            <div className="bg-gray-50 p-6 rounded-lg shadow-lg text-center">
+              <h3 className="text-xl font-semibold text-black">Placement Convenor</h3>
+              <p className="mt-2 text-lg font-medium text-gray-700">Mr. R. Vithish Kumar</p>
+            </div>
+            <div className="bg-gray-50 p-6 rounded-lg shadow-lg text-center">
+              <h3 className="text-xl font-semibold text-black">Additional Convenor</h3>
+              <p className="mt-2 text-lg font-medium text-gray-700">Mr. K. Vimalanathan</p>
+            </div>
+            <div className="bg-gray-50 p-6 rounded-lg shadow-lg text-center">
+              <h3 className="text-xl font-semibold text-black">Additional Convenor</h3>
+              <p className="mt-2 text-lg font-medium text-gray-700">Mrs. S. Geetha</p>
+            </div>
+            <div className="bg-gray-50 p-6 rounded-lg shadow-lg text-center">
+              <h3 className="text-xl font-semibold text-black">Additional Convenor</h3>
+              <p className="mt-2 text-lg font-medium text-gray-700">Mr. D. Sivanandam</p>
+            </div>
+          </div>
+        </Motion.section>
+
         {/* Placement Procedure Section */}
         <Motion.section
           className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"

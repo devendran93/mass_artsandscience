@@ -142,12 +142,6 @@ const teachingStaff = [
     qualification: "M.Com., M.Phil., Ph.D.,",
   },
   {
-    name: "Mrs. Mahalakshmi C",
-    image: "Mahalakshmi_C.jpg",
-    designation: "Asst. Prof. of Commerce CA",
-    qualification: "M.Com., M.Phil.,",
-  },
-  {
     name: "Ms. Vijayakamashi V",
     image: "Vijayakamashi.jpg",
     designation: "Asst. Prof. of Commerce CA",
@@ -250,7 +244,7 @@ const teachingStaff = [
     qualification: "B.Ed., M.Sc., M.Phil., Ph.D.,",
   },
   {
-    name: "Mrs. Deepa. B",
+    name: "Dr. Deepa. B",
     image: "Deepa.jpg",
     designation: "Asst. Prof. of Life Science",
     qualification: "M.Sc., M.Phil., Ph.D.,",
@@ -280,7 +274,7 @@ const teachingStaff = [
     qualification: "M.Sc., B.Ed., PGDCA",
   },
   {
-    name: "Mrs. Bathmapriya. L",
+    name: "Dr. Bathmapriya. L",
     image: "Bathmapriya_L.jpg",
     designation: "Asst. Prof. of DMLT",
     qualification: "M.Sc., M.Phil., Ph.D.,",
@@ -302,6 +296,12 @@ const teachingStaff = [
     image: "Vedanayagi_P.jpg",
     designation: "HOD Incharge / Physics",
     qualification: "M.Sc., M.Phil., B.Ed.,",
+  },
+  {
+    name: "Ms. N. Ishwarya",
+    image: "Ishwarya_N.jpg",
+    designation: "Asst. Prof. of BBA",
+    qualification: "B.A (English)., MBA.,",
   },
   {
     name: "Mr. Pakkirisamy. M",

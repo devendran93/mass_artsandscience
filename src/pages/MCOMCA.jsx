@@ -21,8 +21,8 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Dr. Dhiviavalli B", position: "Asst. Prof. of Commerce", qualification: "M.Com., M.Phil., Ph.D" },
-{ name: "Mrs. Mahalakshmi C", position: "Asst. Prof. of Commerce CA", qualification: "M.Com., M.Phil." },
+{ name: "Dr. Dhiviavalli B", position: "HOD OF Commerce CA", qualification: "M.Com., M.Phil., Ph.D" },
+{ name: "Mrs. Nilavu R", position: "Asst. Prof. of Commerce CA", qualification: "M.Com., M.Phil" },
 { name: "Ms. Vijayakamashi V", position: "Asst. Prof. of Commerce CA", qualification: "M.Com., CMA Inter" },
 ];
 

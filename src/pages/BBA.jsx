@@ -20,8 +20,9 @@ const tabs = [
 
 const staffData = [
 { name: "Mrs. Pathmapriya D", position: "HOD Incharge / BBA", qualification: "M.Com., M.Phil., B.Ed., MBA" },
-{ name: "Ms. Anitha. M", position: "Asst. Prof. of Commerce", qualification: "M.Com., M.Phil" },
+{ name: "Ms. Anitha. M", position: "Asst. Prof. of BBA", qualification: "M.Com., M.Phil" },
 { name: "Mrs. Vijayalakshmi R", position: "Asst. Prof. of BBA", qualification: "M.B.A., M.Com." },
+{ name: "Ms. Ishwarya N", position: "Asst. Prof. of BBA", qualification: "B.A (English)., MBA.," },
 ];
 
 const BBA = () => {

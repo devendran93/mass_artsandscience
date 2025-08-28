@@ -20,13 +20,14 @@ const tabs = [
 
 const staffData = [
 { name: "Dr. Mathialagan. R", position: "Asst. Prof. & HOD-i/c", qualification: "B.Ed., M.Sc., M.Phil., Ph.D." },
-{ name: "Mrs. Deepa. B", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil." },
+{ name: "Dr. Deepa. B", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil., Ph.D.," },
 { name: "Dr. Indra. R", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil., Ph.D." },
 { name: "Mrs. Keerthiga R", position: "Asst. Prof. of Life Science", qualification: "M.Sc., SET" },
 { name: "Mrs. Geetha S", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil." },
 { name: "Mrs. Vinithra. G", position: "Asst. Prof. of Life Science", qualification: "M.Sc." },
-{ name: "Mrs. Bathmapriya. L", position: "DMLT", qualification: "M.Sc., M.Phil." },
+{ name: "Dr. Bathmapriya. L", position: "DMLT", qualification: "M.Sc., M.Phil., Ph.D.," },
 ];
+
 
 const MscMicroBiology = () => {
   const [activeTab, setActiveTab] = useState("about");

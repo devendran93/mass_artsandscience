@@ -26,7 +26,6 @@ const staffData = [
 { name: "Ms. Arockia Mary J", position: "Asst. Prof. of Commerce", qualification: "M.Com., M.Phil" },
 { name: "Ms. Bharkavi M", position: "Asst. Prof. of Commerce", qualification: "M.Com." },
 { name: "Mr. Abul Faish A", position: "Asst. Prof. of Commerce", qualification: "M.Com." },
-{ name: "Mrs. Nilavu R", position: "Asst. Prof. of Commerce", qualification: "M.Com., M.Phil" },
 { name: "Dr. Devi A", position: "Asst. Prof. of Commerce", qualification: "M.Com., M.Phil., Ph.D" },
 ];
 

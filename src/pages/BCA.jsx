@@ -19,7 +19,7 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "MCA., M.Phil." },
+{ name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
 { name: "Ms. Brathiusha K", position: "Asst. Prof & Computer Science", qualification: "B.E." },
 { name: "Mrs. Nandhini A", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
 { name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },

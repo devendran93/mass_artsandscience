@@ -39,7 +39,6 @@ import AI from "./pages/AI";
 import MCA from "./pages/MCA";
 import MBA from "./pages/MBA";
 import MCOM from "./pages/MCOM";
-import MCOMCA from "./pages/MCOMCA";
 import MSCCS from "./pages/MSCCS";
 import MscBioTechnology from "./pages/Msc-Bio-Technology";
 import MscMicroBiology from "./pages/Msc-MicroBiology";
@@ -124,8 +123,7 @@ const App = () => {
         <Route path="/department/ug/bsc-ai" element={<AI />} />  
         <Route path="/department/pg/mca" element={<MCA />} />  
         <Route path="/department/pg/mba" element={<MBA />} />    
-        <Route path="/department/pg/mcom" element={<MCOM />} />    
-        <Route path="/department/pg/mcom-ca" element={<MCOMCA />} />    
+        <Route path="/department/pg/mcom" element={<MCOM />} />       
         <Route path="/department/pg/msc-computer-science" element={<MSCCS />} /> 
         <Route path="/department/pg/msc-biotech" element={<MscBioTechnology />} /> 
         <Route path="/department/pg/msc-micro" element={<MscMicroBiology />} /> 
