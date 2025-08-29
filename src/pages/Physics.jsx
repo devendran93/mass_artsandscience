@@ -81,6 +81,18 @@ const Physics = () => {
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.Sc. Physics</li>
+                  <li>M.B.A</li>
+                  <li>Ph.D</li>
+                </ul>
+              </div>
+
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Radar Project Manager</li>
                   <li>Particle Physicist</li>
                   <li>Solar Energy Physicist</li>
@@ -91,19 +103,6 @@ const Physics = () => {
                   <li>Science Journalist</li>
                   <li>Weather Forecaster</li>
                   <li>Science Communicator</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Sc. Physics</li>
-                  <li>M.C.A.</li>
-                  <li>M.B.A.</li>
-                  <li>Ph.D.</li>
                 </ul>
               </div>
             </>

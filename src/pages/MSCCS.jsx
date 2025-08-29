@@ -20,14 +20,7 @@ const tabs = [
 
 const staffData = [
 { name: "Mrs. Revathi. R", position: "HOD Incharge / Computer Science", qualification: "MCA., M.Phil., M.E., NET" },
-{ name: "Ms. Brathiusha K", position: "Asst. Prof & Computer Science", qualification: "B.E." },
-{ name: "Mrs. Nandhini A", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
-{ name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },
-{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof & Computer Science", qualification: "MCA" },
-{ name: "Ms. Kaviya S", position: "Asst. Prof & Computer Science", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Nandhini A", position: "Asst. Prof. of Computer Science", qualification: "M.Sc (CS)" },
 ];
 
 const MSCCS = () => {
@@ -39,15 +32,22 @@ const MSCCS = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department, a unit of <strong>MASS College of Arts & Science</strong>, was established in 2005. Computer Science is a vast and dynamic field encompassing hardware and software design, development, and application. Career opportunities span across computer design, development, testing, transportation, communications, research, education, and management.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              A three-year Postgraduate program in M.C.A. was introduced in 2008. In 2014, the department earned recognition as a <strong>Research Centre by Bharathidasan University</strong> for Ph.D. programs in Computer Studies. The aim is to promote ethical and impactful research in the field.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department features state-of-the-art labs including Programming, Communication, and Research laboratories, a modern seminar hall with LCD projector, and a Wi-Fi-enabled campus to support digital learning.
-            </p>
+              <p className="text-gray-700 mb-3 font-medium">
+                The <strong>Bachelor of Science in Computer Science (M.Sc. CS)</strong>{" "}
+                Department of <strong>MASS College of Arts & Science</strong> was
+                established in <strong>2008–2009 with an intake of 30</strong>. The
+                department offers a three-year undergraduate program designed to provide
+                students with a strong foundation in algorithms, programming, database
+                management, operating systems, computer networks, and emerging
+                technologies.
+              </p>
+              <p className="text-gray-700 mb-3 font-medium">
+                Computer Science is a rapidly growing discipline that combines theory
+                and practical applications of computing. Graduates of the{" "}
+                <strong>B.Sc. Computer Science</strong> program are well-prepared for
+                careers in <strong>software development, system analysis, data science,
+                networking, artificial intelligence, research, and IT management</strong>.
+              </p>
 
             <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
             <p className="text-gray-700 mb-3 font-medium">
@@ -76,10 +76,7 @@ const MSCCS = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>BCA (Computer Application)</li>
                     <li>B.Sc (Computer Science)</li>
-                    <li>B.Sc (Software Development)</li>
-                    <li>B.Sc (Information Technology)</li>
                   </ul>
                 </div>
 
@@ -89,7 +86,6 @@ const MSCCS = () => {
                     <i className="fas fa-user-tie"></i> PG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>MCA (Computer Application)</li>
                     <li>M.Sc (Computer Science)</li>
                   </ul>
                 </div>
@@ -105,9 +101,22 @@ const MSCCS = () => {
                 </div>
               </div>
 
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.E. / M.Tech in Computer Science / IT</li>
+                  <li>MBA in Systems / Analytics</li>
+                  <li>Ph.D in Advanced Computing</li>
+                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
+                </ul>
+              </div>
+
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -117,19 +126,6 @@ const MSCCS = () => {
                   <li>IT Support Specialist</li>
                   <li>Database Administrator</li>
                   <li>Project Manager</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.E. / M.Tech in Computer Science / IT</li>
-                  <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
-                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
             </>

@@ -20,14 +20,8 @@ const tabs = [
 
 const staffData = [
 { name: "Mr. Thamaraiselvan. A", position: "HOD Incharge / AI and IT", qualification: "MCA., M.Phil." },,
-{ name: "Ms. Brathiusha K", position: "Asst. Prof & Computer Science", qualification: "B.E." },
-{ name: "Mrs. Nandhini A", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
-{ name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },
-{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof & Computer Science", qualification: "MCA" },
-{ name: "Ms. Kaviya S", position: "Asst. Prof & Computer Science", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Surya G", position: "Asst. Prof. of AI and IT", qualification: "MCA., M.Phil." },
+{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof. of AI and IT", qualification: "MCA" },
 ];
 
 const InformationTechnology = () => {
@@ -40,13 +34,24 @@ const InformationTechnology = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium">
-              The department, a unit of <strong>MASS College of Arts & Science</strong>, was established in 2005. Computer Science is a vast and dynamic field encompassing hardware and software design, development, and application. Career opportunities span across computer design, development, testing, transportation, communications, research, education, and management.
+              The <strong>Bachelor of Science in Information Technology (B.Sc. IT)</strong>{" "}
+              Department of <strong>MASS College of Arts & Science</strong> was
+              established in <strong>2005–2006 with an intake of 60</strong>. This
+              undergraduate program is designed to prepare students for careers in IT
+              services, system administration, software development, and digital
+              innovation. The curriculum combines theory with practical exposure to
+              meet industry standards.
             </p>
+
             <p className="text-gray-700 mb-3 font-medium">
-              A three-year Postgraduate program in M.C.A. was introduced in 2008. In 2014, the department earned recognition as a <strong>Research Centre by Bharathidasan University</strong> for Ph.D. programs in Computer Studies. The aim is to promote ethical and impactful research in the field.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department features state-of-the-art labs including Programming, Communication, and Research laboratories, a modern seminar hall with LCD projector, and a Wi-Fi-enabled campus to support digital learning.
+              Information Technology is one of the most in-demand fields today,
+              covering areas such as{" "}
+              <strong>
+                networking, cloud computing, cybersecurity, database management, web
+                development, and IT-enabled services
+              </strong>
+              . Graduates of the B.Sc. IT program are highly sought after in both
+              public and private sectors.
             </p>
 
             <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
@@ -76,38 +81,29 @@ const InformationTechnology = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>BCA (Computer Application)</li>
-                    <li>B.Sc (Computer Science)</li>
-                    <li>B.Sc (Software Development)</li>
                     <li>B.Sc (Information Technology)</li>
+                    <li>B.Sc (Artificial Intelligence and Machine Learning)</li>
                   </ul>
                 </div>
 
-                {/* PG Courses */}
-                <div className="bg-white border-l-4 border-emerald-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-emerald-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-tie"></i> PG Courses
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>MCA (Computer Application)</li>
-                    <li>M.Sc (Computer Science)</li>
-                  </ul>
-                </div>
+              </div>
 
-                {/* Research Courses */}
-                <div className="bg-white border-l-4 border-purple-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-purple-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-microscope"></i> Research
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>Ph.D – Computer Science</li>
-                  </ul>
-                </div>
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.E. / M.Tech in Computer Science / IT</li>
+                  <li>MBA in Systems / Analytics</li>
+                  <li>Ph.D in Advanced Computing</li>
+                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
+                </ul>
               </div>
 
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -117,19 +113,6 @@ const InformationTechnology = () => {
                   <li>IT Support Specialist</li>
                   <li>Database Administrator</li>
                   <li>Project Manager</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.E. / M.Tech in Computer Science / IT</li>
-                  <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
-                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
             </>

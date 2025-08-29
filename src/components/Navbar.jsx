@@ -95,7 +95,7 @@ export default function Navbar() {
                 </button>
 
                 <div className="absolute left-full top-0 ml-1 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover/ug:opacity-100 group-hover/ug:visible transition-all duration-300 min-w-[290px] z-30">
-                <Link to="/department/ug/ba-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.A English Literature</Link>
+                <Link to="/department/ug/ba-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.A English</Link>
                 <Link to="/department/ug/ba-defence" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.A Defence and Strategic Studies</Link>
                 <Link to="/department/ug/bcom" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Com</Link>        
                 <Link to="/department/ug/bba" className="block px-4 py-2 hover:bg-[#B8E3E9]">BBA</Link>
@@ -142,7 +142,6 @@ export default function Navbar() {
 
 
                 <div className="absolute left-full top-0 ml-1 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover/pg:opacity-100 group-hover/pg:visible transition-all duration-300 min-w-[250px] z-30">
-                <Link to="/research/mphil-management" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Phil., Management</Link>
                 <Link to="/research/phd-computer-science" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., Computer Science</Link>
                 <Link to="/research/phd-management" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., Management</Link>
                 <Link to="/research/phd-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., English</Link>
@@ -417,7 +416,6 @@ export default function Navbar() {
                               transition={{ duration: 0.1 }}
                               className="overflow-hidden pl-4"
                             >
-                            <Link to="/research/mphil-management" className="block bg-black px-2 py-1">M.Phil., Management</Link>
                             <Link to="/research/phd-computer-science" className="block bg-black px-2 py-1">Ph.D., Computer Science</Link>
                             <Link to="/research/phd-management" className="block bg-black px-2 py-1">Ph.D., Management</Link>
                             <Link to="/research/phd-english" className="block bg-black px-2 py-1">Ph.D., English</Link>

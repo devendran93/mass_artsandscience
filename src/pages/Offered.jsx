@@ -30,7 +30,6 @@ const courses = [
       { name: "MCA", path: "/department/pg/mca" },
       { name: "MBA", path: "/department/pg/mba" },
       { name: "M.Com", path: "/department/pg/mcom" },
-      { name: "M.Com CA", path: "/department/pg/mcom-ca" },
       { name: "M.Sc. Computer Science", path: "/department/pg/msc-computer-science" },
       { name: "M.Sc. Bio-Technology", path: "/department/pg/msc-biotech" },
       { name: "M.Sc. Micro Biology", path: "/department/pg/msc-micro" },
@@ -42,7 +41,6 @@ const courses = [
   {
     category: "Research Programmes",
     list: [
-      { name: "M.Phil., Management", path: "/research/mphil-management" },
       { name: "Ph.D., Computer Science", path: "/research/phd-computer-science" },
       { name: "Ph.D., Management", path: "/research/phd-management" },
       { name: "Ph.D., English", path: "/research/phd-english" },

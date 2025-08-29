@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 const coursesData = {
   Undergraduate: [
-    { degree: 'B.A', category: 'English Literature', intake: 120},
+    { degree: 'B.A', category: 'English', intake: 120},
     { degree: 'B.A', category: 'Defence & Strategic Studies', intake: 60},
     { degree: 'B.B.A', category: 'Business Administration', intake: 60},
     { degree: 'B.Com', category: 'Commerce', intake: 120},
@@ -31,10 +31,9 @@ const coursesData = {
     { degree: 'M.C.A', category: 'Computer Application', intake: 60},
   ],
   Research: [
-    { degree: 'M.Phil', category: 'Management', intake: 1},
-    { degree: 'Ph.D', category: 'English', intake: 4 },
-    { degree: 'Ph.D', category: 'Computer Science', intake: 4},
-    { degree: 'Ph.D', category: 'Management', intake: 4},
+    { degree: 'Ph.D', category: 'English', intake: '-' },
+    { degree: 'Ph.D', category: 'Computer Science', intake: '-'},
+    { degree: 'Ph.D', category: 'Management', intake: '-'},
   ],
 };
 

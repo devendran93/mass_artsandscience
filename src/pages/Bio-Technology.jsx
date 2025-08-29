@@ -98,7 +98,20 @@ const BioTechnology = () => {
               {/* Job Opportunities */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.Tech in Biotechnology</li>
+                  <li>PG Diploma in Clinical Research / Bioinformatics / Lab Technology</li>
+                  <li>Ph.D. in Biotechnology / Life Sciences</li>
+                  <li>MBA in Biotechnology / Healthcare Management / Pharma Management</li>
+                </ul>
+              </div>
+
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Genetic Engineer</li>
@@ -106,19 +119,6 @@ const BioTechnology = () => {
                   <li>Pharma Quality Analyst</li>
                   <li>Lab Technician in Hospitals or Diagnostic Labs</li>
                   <li>Research Associate / Scientist in R&D Labs</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Tech in Biotechnology</li>
-                  <li>PG Diploma in Clinical Research / Bioinformatics / Lab Technology</li>
-                  <li>Ph.D. in Biotechnology / Life Sciences</li>
-                  <li>MBA in Biotechnology / Healthcare Management / Pharma Management</li>
                 </ul>
               </div>
             </>

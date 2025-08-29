@@ -84,21 +84,25 @@ const BioChemistry = () => {
                   </ul>
                 </div>
 
-                {/* PG Courses */}
-                <div className="bg-white border-l-4 border-emerald-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-emerald-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-tie"></i> PG Courses
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>M.Sc., (Bio-Chemistry)</li>
-                  </ul>
-                </div>
               </div>
 
               {/* Job Opportunities */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.Sc. in Clinical Biochemistry / Forensic Science / Genetics</li>
+                  <li>M.Tech in Biotechnology or Bioinformatics</li>
+                  <li>MBA in Healthcare / Hospital / Pharma Management</li>
+                  <li>Ph.D. in Biochemistry / Biomedical / Life Sciences</li>
+                </ul>
+              </div>
+
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i>Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Biochemist in Pharma or Food Industry</li>
@@ -106,19 +110,6 @@ const BioChemistry = () => {
                   <li>Research Assistant in Biomedical or Agricultural Research</li>
                   <li>Quality Control / Quality Assurance Officer</li>
                   <li>Biomedical Data Analyst</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                   <li>M.Sc. in Clinical Biochemistry / Forensic Science / Genetics</li>
-                  <li>M.Tech in Biotechnology or Bioinformatics</li>
-                  <li>MBA in Healthcare / Hospital / Pharma Management</li>
-                  <li>Ph.D. in Biochemistry / Biomedical / Life Sciences</li>
                 </ul>
               </div>
             </>

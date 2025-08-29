@@ -20,14 +20,11 @@ const tabs = [
 
 const staffData = [
 { name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
-{ name: "Ms. Brathiusha K", position: "Asst. Prof & Computer Science", qualification: "B.E." },
-{ name: "Mrs. Nandhini A", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
-{ name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },
-{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof & Computer Science", qualification: "MCA" },
-{ name: "Ms. Kaviya S", position: "Asst. Prof & Computer Science", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SE)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Ms. Brathiusha K", position: "Asst. Prof. of BCA", qualification: "B.E." },
+{ name: "Ms. Kaviya S", position: "Asst. Prof. of BCA", qualification: "M.Sc., (CS)" },
+{ name: "Mrs. Sowmiya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
+{ name: "Mr. Rajasenan D", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
+{ name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
 ];
 
 const MCA = () => {
@@ -77,9 +74,6 @@ const MCA = () => {
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
                     <li>BCA (Computer Application)</li>
-                    <li>B.Sc (Computer Science)</li>
-                    <li>B.Sc (Software Development)</li>
-                    <li>B.Sc (Information Technology)</li>
                   </ul>
                 </div>
 
@@ -90,24 +84,26 @@ const MCA = () => {
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
                     <li>MCA (Computer Application)</li>
-                    <li>M.Sc (Computer Science)</li>
-                  </ul>
-                </div>
-
-                {/* Research Courses */}
-                <div className="bg-white border-l-4 border-purple-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-purple-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-microscope"></i> Research
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>Ph.D – Computer Science</li>
                   </ul>
                 </div>
               </div>
 
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.E. / M.Tech in Computer Science / IT</li>
+                  <li>MBA in Systems / Analytics</li>
+                  <li>Ph.D in Advanced Computing</li>
+                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
+                </ul>
+              </div>
+
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -117,19 +113,6 @@ const MCA = () => {
                   <li>IT Support Specialist</li>
                   <li>Database Administrator</li>
                   <li>Project Manager</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.E. / M.Tech in Computer Science / IT</li>
-                  <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
-                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
             </>

@@ -19,7 +19,6 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Mrs. Pathmapriya D", position: "HOD Incharge / BBA", qualification: "M.Com., M.Phil., B.Ed., MBA" },
 { name: "Ms. Anitha. M", position: "Asst. Prof. of BBA", qualification: "M.Com., M.Phil" },
 { name: "Mrs. Vijayalakshmi R", position: "Asst. Prof. of BBA", qualification: "M.B.A., M.Com." },
 { name: "Ms. Ishwarya N", position: "Asst. Prof. of BBA", qualification: "B.A (English)., MBA.," },
@@ -33,7 +32,7 @@ const BBA = () => {
       case "about":
         return (
           <>
-            <h2 className="text-3xl font-bold mb-4 text-sky-700">About</h2>
+            <h2 className="text-3xl font-semibold mb-4 text-sky-700">About the Departments</h2>
             <p className="font-medium text-gray-700 mb-3">
               Sharp minds are at work at the Business Administration, where students learn the latest trends in business, commerce and entrepreneurship. The faculty's enthusiasm to impart quality education is reflected in the student's inclination for perfection.
             </p>
@@ -75,9 +74,22 @@ const BBA = () => {
                 </div>
               </div>
 
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-700 mb-4 flex items-center gap-2 ">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>MBA in Finance / HR / Marketing</li>
+                  <li>M.Com / MIB / MHRM</li>
+                  <li>PG Diploma in Business Analytics / Digital Marketing</li>
+                  <li>International Certifications (CFA, CPA, etc.)</li>
+                </ul>
+              </div>
+
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -86,19 +98,6 @@ const BBA = () => {
                   <li>Marketing Manager</li>
                   <li>Banking & Finance Officer</li>
                   <li>Entrepreneur</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-purple-700 mb-4 flex items-center gap-2 ">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>MBA in Finance / HR / Marketing</li>
-                  <li>M.Com / MIB / MHRM</li>
-                  <li>PG Diploma in Business Analytics / Digital Marketing</li>
-                  <li>International Certifications (CFA, CPA, etc.)</li>
                 </ul>
               </div>
             </>

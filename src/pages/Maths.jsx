@@ -14,7 +14,6 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
 ];
 

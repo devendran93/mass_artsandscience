@@ -51,16 +51,6 @@ const PhdManagement = () => {
                     <i className="fas fa-user-tie"></i> Research
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>M.Phil., (Management)</li>
-                  </ul>
-                </div>
-
-                {/* Research */}
-                <div className="bg-white border-l-4 border-violet-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-violet-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-tie"></i> Research
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
                     <li>Ph.D., (Management)</li>
                   </ul>
                 </div>

@@ -31,7 +31,7 @@ const Defence = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium">
-              Department of Defence and Strategic studies was started in the year 2020-21 under MASS College of Arts and Science and is recognized by AICTE New Delhi. It was established view to catieres to the executives in Tamil Nadu Government Administrative services and Union Public services and Defence services of youth in the above areas. The Defense semester papers are covered only competitive examination mode and civil service examination mo
+              Department of Defence and Strategic studies was started in the year 2020-21 under MASS College of Arts and Science. It was established view to catieres to the executives in Tamil Nadu Government Administrative services and Union Public services and Defence services of youth in the above areas. The Defense semester papers are covered only competitive examination mode and civil service examination mo
             </p>
 
             <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Activities</h3>

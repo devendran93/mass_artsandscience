@@ -33,7 +33,7 @@ const MBA = () => {
       case "about":
         return (
           <>
-            <h2 className="text-3xl font-bold mb-4 text-sky-700">About</h2>
+            <h2 className="text-3xl font-semibold mb-4 text-sky-700">About the Department</h2>
             <p className="font-medium text-gray-700 mb-3">
               The Department of Management Studies  is a distinguished academic unit within the institution that offers comprehensive education and research opportunities in the field of management and business administration. It is committed to developing future-ready professionals by combining academic excellence, innovation, and industry relevance.
             </p>
@@ -43,7 +43,7 @@ const MBA = () => {
             <p className="font-medium text-gray-700">
               Learning Methods: Case studies, group projects, simulations, live industry assignments, capstone projects.
             </p>
-            <h2 className="text-3xl font-bold mb-4 mt-4 text-sky-700">Faculty</h2>
+            <h2 className="text-3xl font-semibold mb-4 mt-4 text-sky-700">Faculty</h2>
             <p className="font-medium text-gray-700 mb-3">
               The faculty team includes experienced academicians, researchers, and industry professionals. Faculty members regularly publish in reputed journals, present at international conferences, and serve as consultants to businesses.
             </p>
@@ -86,9 +86,22 @@ const MBA = () => {
                 </div>
               </div>
 
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2 ">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Ph.D.,</li>
+                  <li>MHRM</li>
+                  <li>PG Diploma in Business Analytics</li>
+                  <li>International Certifications (CFA, CPA, etc.)</li>
+                </ul>
+              </div>
+
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -97,19 +110,6 @@ const MBA = () => {
                   <li>Marketing Manager</li>
                   <li>Banking & Finance Officer</li>
                   <li>Entrepreneur</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-purple-700 mb-4 flex items-center gap-2 ">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Ph.D.,</li>
-                  <li>MHRM</li>
-                  <li>PG Diploma in Business Analytics</li>
-                  <li>International Certifications (CFA, CPA, etc.)</li>
                 </ul>
               </div>
             </>
@@ -234,7 +234,11 @@ const MBA = () => {
       case "mission":
         return (
           <>
-            <h2 className="text-2xl font-semibold mb-4 text-black">Mission</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-black">Vision</h2>
+            <p className="text-gray-700 font-semibold">
+              To be the best management department aimed at developing competent and socially sensitive professionals striving for excellence.
+            </p>
+            <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Mission</h2>
             <p className="text-gray-700 font-semibold">
               To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy.
             </p>

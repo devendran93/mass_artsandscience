@@ -40,26 +40,15 @@ export default function TopBar() {
           </div>
         </div>
         
+
         {/* Dropdowns - Hidden on Mobile */}
         <div className="hidden sm:flex items-end gap-6 justify-end flex-1">
-          {/* AICTE Dropdown */}
-          <div className="relative">
-            <button
-              onClick={() => toggleMenu("aicte")}
-              className="hover:text-yellow-400 flex items-center gap-1"
-            >
+
+          {/* AICTE */}
+          <div>
+            <Link to="/govt-orders" className="hover:text-yellow-400">
               AICTE
-            </button>
-            {openMenu === "aicte" && (
-              <div className="absolute left-1/2 transform -translate-x-1/2 mt-2 w-56 bg-white text-black rounded-lg shadow-lg py-2 z-[999] min-w-max">
-                <Link to="/govt-orders" className="block px-4 py-2 hover:bg-gray-100">
-                  AICTE Approval
-                </Link>
-                <Link to="/mandatory-disclosure" className="block px-4 py-2 hover:bg-gray-100">
-                  Mandatory Disclosure
-                </Link>
-              </div>
-            )}
+            </Link>
           </div>
 
           {/* Admission  */}

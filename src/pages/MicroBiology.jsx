@@ -98,7 +98,20 @@ const MicroBiology = () => {
               {/* Job Opportunities */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.Sc. in Microbiology / Virology / Immunology</li>
+                  <li>M.Sc. in Medical Microbiology</li>
+                  <li>M.Sc. in Medical Microbiology</li>
+                  <li>Ph.D. in Applied Microbiology</li>
+                </ul>
+              </div>
+
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Microbiologist</li>
@@ -106,19 +119,6 @@ const MicroBiology = () => {
                   <li>Pharma Quality Analyst</li>
                   <li>Food Safety Officer</li>
                   <li>Research Assistant</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Sc. in Microbiology / Virology / Immunology</li>
-                  <li>M.Sc. in Medical Microbiology</li>
-                  <li>M.Sc. in Medical Microbiology</li>
-                  <li>Ph.D. in Applied Microbiology</li>
                 </ul>
               </div>
             </>

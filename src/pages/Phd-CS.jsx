@@ -36,13 +36,17 @@ const PHDCS = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium">
-              The department, a unit of <strong>MASS College of Arts & Science</strong>, was established in 2005. Computer Science is a vast and dynamic field encompassing hardware and software design, development, and application. Career opportunities span across computer design, development, testing, transportation, communications, research, education, and management.
+              The Ph.D. Research Program in Computer Science at MASS College of Arts & Science was established in 
+              <span className="font-semibold"> 2012 – 2013 </span> with the vision of advancing knowledge and innovation in 
+              the field of computing. The program is designed to nurture research scholars with expertise in 
+              <span className="font-semibold"> advanced computing, data science, artificial intelligence, networking, 
+              and software engineering </span>.
             </p>
+
             <p className="text-gray-700 mb-3 font-medium">
-              A three-year Postgraduate program in M.C.A. was introduced in 2008. In 2014, the department earned recognition as a <strong>Research Centre by Bharathidasan University</strong> for Ph.D. programs in Computer Studies. The aim is to promote ethical and impactful research in the field.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department features state-of-the-art labs including Programming, Communication, and Research laboratories, a modern seminar hall with LCD projector, and a Wi-Fi-enabled campus to support digital learning.
+              The department provides a dynamic research environment with access to high-end computing facilities, 
+              experienced supervisors, and collaborative projects. Scholars are encouraged to publish in reputed journals, 
+              present at international conferences, and contribute to cutting-edge technologies. 
             </p>
 
             <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
@@ -72,10 +76,7 @@ const PHDCS = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>BCA (Computer Application)</li>
                     <li>B.Sc (Computer Science)</li>
-                    <li>B.Sc (Software Development)</li>
-                    <li>B.Sc (Information Technology)</li>
                   </ul>
                 </div>
 
@@ -85,7 +86,6 @@ const PHDCS = () => {
                     <i className="fas fa-user-tie"></i> PG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>MCA (Computer Application)</li>
                     <li>M.Sc (Computer Science)</li>
                   </ul>
                 </div>
@@ -101,9 +101,22 @@ const PHDCS = () => {
                 </div>
               </div>
 
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.E. / M.Tech in Computer Science / IT</li>
+                  <li>MBA in Systems / Analytics</li>
+                  <li>Ph.D in Advanced Computing</li>
+                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
+                </ul>
+              </div>
+
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -113,19 +126,6 @@ const PHDCS = () => {
                   <li>IT Support Specialist</li>
                   <li>Database Administrator</li>
                   <li>Project Manager</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.E. / M.Tech in Computer Science / IT</li>
-                  <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
-                  <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
             </>

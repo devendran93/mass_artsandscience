@@ -20,7 +20,7 @@ const tabs = [
 const staffData = [
   {name: "Mr. K. Ayyappan", position: "HOD Incharge / English", qualification: "M.A., B.Ed., M.Phil."},
   {name: "Mr. S. Santhoshkumar", position: "Asst. Prof. of English", qualification: "M.A., M.Phil"},
-  {name: "Mrs. M. Kalaivani", position: "Asst. Prof. of English", qualification: "M.A."},
+  {name: "Mrs. M. Kalaivani", position: "Asst. Prof. of English", qualification: "M.A., B.Ed., D.Ted.,"},
   {name: "Mrs. M. Keerthana", position: "Asst. Prof. of English", qualification: "M.A., B.Ed."},
   {name: "Mrs. A. Pavithra", position: "Asst. Prof. of English", qualification: "M.A., M.Ed."},
   { name: "Mr. D. Sivanandam", position: "Asst. Prof. of English", qualification: "M.A., M.Phil., B.Ed."},
@@ -105,7 +105,7 @@ const MaEnglish = () => {
                 </div>
               </div>
 
-              {/* Job Opportunities */}
+              {/* Higher Studies */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-briefcase"></i> Higher Studies
@@ -127,7 +127,7 @@ const MaEnglish = () => {
                 </ul>
               </div>
 
-              {/* Higher Studies */}
+              {/* Job Opportunities */}
               <div className="mt-8">
                 <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-graduation-cap"></i> Job Opportunities
@@ -222,7 +222,7 @@ const MaEnglish = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of English Literature
+          M.A English 
         </h1>
 
         <div className="flex flex-col md:flex-row">

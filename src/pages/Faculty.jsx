@@ -49,7 +49,7 @@ const teachingStaff = [
     name: "Mrs. Kalaivani M",
     image: "Kalaivani.jpg",
     designation: "Asst. Prof. of English",
-    qualification: "M.A.,",
+    qualification: "M.A., B.Ed., D.Ted.,",
   },
   {
     name: "Mrs. Keerthana M",
