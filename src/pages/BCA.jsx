@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -15,14 +16,15 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
 { name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
 { name: "Ms. Brathiusha K", position: "Asst. Prof. of BCA", qualification: "B.E." },
 { name: "Ms. Kaviya S", position: "Asst. Prof. of BCA", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
+{ name: "Mrs. Sowmya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
 { name: "Mr. Rajasenan D", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
 { name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
 ];
@@ -38,7 +40,7 @@ const BCA = () => {
           <h2 className="text-3xl font-semibold mb-4 text-sky-700">
             About the Department
           </h2>
-          <p className="text-gray-700 mb-3 font-medium">
+          <p className="text-gray-700 mb-3 font-medium text-justify">
             The <strong>Bachelor of Computer Applications (B.C.A.)</strong> Department of{" "}
             <strong>MASS College of Arts & Science</strong> was established in{" "}
             <strong>2016–2017 with an intake of 60</strong>. The department offers a three-year
@@ -46,23 +48,12 @@ const BCA = () => {
             computing, programming, database management, networking, and software development.
           </p>
 
-          <p className="text-gray-700 mb-3 font-medium">
+          <p className="text-gray-700 mb-3 font-medium text-justify">
             Computer Applications is a fast-growing field that integrates both theoretical and
             practical aspects of technology. Graduates of the B.C.A. program are equipped for
             careers in <strong>software development, web design, testing, IT support, data analysis,
             communication technology, research, and management</strong>.
           </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
-            <p className="text-gray-700 mb-3 font-medium">
-              The Department has spacious class rooms, well furnished Laboratories with good ventilation and lighting facilities.
-            </p>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>All Laboratories such as Programming, Communication, Research laboratories are equipped with vital equipments to congregate the requirements of the curriculum.</li>
-              <li>It has computing lab with 100 workstations, 2 servers and 2 printers with all the required software and peripherals as per Bharathidasan University syllabus.</li>
-              <li>The department offers free high-speed Internet facility through BSNL – 10Mbps RF connectivity.</li>
-              <li>The labs also have a Portable Projector facility to demonstrate the lab exercises easily.</li>
-            </ul>
           </>
         );
 
@@ -259,7 +250,7 @@ const BCA = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -269,7 +260,7 @@ const BCA = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -280,11 +271,65 @@ const BCA = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.
               </p>
+            </div>
+          </>
+        );
+
+        case "infrastructure":
+        return (
+          <>
+            {/* Infrastructure */}
+            <div className="mt-10">
+              <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                <i className="fas fa-university text-sky-500"></i> Infrastructure
+              </h3>
+
+              <div className="grid md:grid-cols-2 gap-8">
+                {[
+                  {
+                    title: "Computer Lab",
+                    desc: "Our computer lab provides state-of-the-art systems with internet connectivity. It helps students learn programming, software tools, and research skills. The lab is spacious, fully air-conditioned, and designed for interactive learning."
+                  },
+                  {
+                    title: "Multipurpose Hall",
+                    desc: "The multipurpose hall is used for seminars, workshops, cultural activities, and guest lectures. It is spacious, equipped with audiovisual facilities, and can accommodate large gatherings, creating a vibrant learning atmosphere."
+                  },
+                  {
+                    title: "Classrooms",
+                    desc: "Classrooms are well-ventilated, comfortable, and furnished with modern teaching aids. Smart boards and projectors are provided to support effective learning and teacher-student interaction."
+                  },
+                ].map((infra, idx) => (
+                  <div
+                    key={idx}
+                    className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
+                  >
+                    <div className="flex items-center gap-3 mb-3">
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <h4 className="text-lg font-semibold text-sky-700">
+                        {infra.title}
+                      </h4>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed font-medium text-justify">{infra.desc}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </>
         );

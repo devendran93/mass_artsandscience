@@ -16,7 +16,7 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
@@ -38,10 +38,10 @@ const Commerce = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               Sharp minds are at work at the School of Commerce, where students learn the latest trends in business, commerce and entrepreneurship. The faculty's enthusiasm to impart quality education is reflected in the student's inclination for perfection. The scholarly faculty team guides students at every step, motivating them to become worthy managers and administrators in the field. They engage in various forums to constantly upgrade their own skills and to ensure the students are well prepared to succeed.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               The three year UG degree program and the two year PG degree program lay stress on vital subjects like accounting, taxation, computer application, banking, managerial economics, business law, e - commerce, e - banking, statistics and tally. Aside from the general three year B.Com degree, the department also offers the degree in specialized areas such as Corporate Secretaryship, Bank Management, Marketing Management and Accounting and Finance.
             </p>
           </>

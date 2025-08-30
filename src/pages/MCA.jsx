@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -15,14 +16,15 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
 { name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
 { name: "Ms. Brathiusha K", position: "Asst. Prof. of BCA", qualification: "B.E." },
 { name: "Ms. Kaviya S", position: "Asst. Prof. of BCA", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
+{ name: "Mrs. Sowmya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
 { name: "Mr. Rajasenan D", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
 { name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
 ];
@@ -36,26 +38,19 @@ const MCA = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department, a unit of <strong>MASS College of Arts & Science</strong>, was established in 2005. Computer Science is a vast and dynamic field encompassing hardware and software design, development, and application. Career opportunities span across computer design, development, testing, transportation, communications, research, education, and management.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              A three-year Postgraduate program in M.C.A. was introduced in 2008. In 2014, the department earned recognition as a <strong>Research Centre by Bharathidasan University</strong> for Ph.D. programs in Computer Studies. The aim is to promote ethical and impactful research in the field.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
-              The department features state-of-the-art labs including Programming, Communication, and Research laboratories, a modern seminar hall with LCD projector, and a Wi-Fi-enabled campus to support digital learning.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              The Department of Computer Science, a prominent unit of <strong>MASS College of Arts & Science</strong>, was established in <strong>2005</strong> with a mission to provide quality education and cutting-edge research opportunities in the fast-evolving domain of computing. Recognized and approved by <strong>AICTE</strong>, the department has grown into a center of academic excellence, blending theoretical knowledge with practical exposure.
+              In <strong>2008</strong>, the Department introduced a three-year <strong>Postgraduate Program in Computer Applications (M.C.A.)</strong>, designed to equip students with advanced skills in software design, development, and management. Further strengthening its academic profile, the Department was elevated as a <strong>Research Centre by Bharathidasan University in 2014</strong>, enabling scholars to pursue <strong>Ph.D. programs in Computer Studies</strong>. The emphasis is on fostering ethical, impactful, and innovative research aligned with global standards.
             </p>
 
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
-            <p className="text-gray-700 mb-3 font-medium">
-              The Department has spacious class rooms, well furnished Laboratories with good ventilation and lighting facilities.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              The field of Computer Science remains vast and dynamic, spanning hardware and software design, artificial intelligence, data science, networking, cybersecurity, cloud computing, and application development. Graduates and researchers from the Department are well-prepared for careers in software industries, research organizations, education, finance, communication, transportation, and managerial roles in the IT sector.
+              The Department is equipped with <strong>state-of-the-art laboratories</strong> for Programming, Communication, and Research activities. A modern <strong>Seminar Hall with LCD projector</strong>, high-speed internet, and a <strong>Wi-Fi-enabled digital campus</strong> provide students with a conducive environment for collaborative learning and innovation. Continuous workshops, guest lectures, hackathons, and industry collaborations enrich the academic ecosystem, ensuring students are industry-ready.
             </p>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>All Laboratories such as Programming, Communication, Research laboratories are equipped with vital equipments to congregate the requirements of the curriculum.</li>
-              <li>It has computing lab with 100 workstations, 2 servers and 2 printers with all the required software and peripherals as per Bharathidasan University syllabus.</li>
-              <li>The department offers free high-speed Internet facility through BSNL – 10Mbps RF connectivity.</li>
-              <li>The labs also have a Portable Projector facility to demonstrate the lab exercises easily.</li>
-            </ul>
+
+            <p className="font-medium text-gray-700 text-justify">
+              With a vision to develop technically skilled, research-oriented, and socially responsible professionals, the Department of Computer Science continues to be a strong pillar of MASS College of Arts & Science, shaping the future of technology and innovation.
+            </p>
           </>
         );
 
@@ -251,7 +246,7 @@ const MCA = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -261,7 +256,7 @@ const MCA = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -272,11 +267,65 @@ const MCA = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.
               </p>
+            </div>
+          </>
+        );
+
+        case "infrastructure":
+        return (
+          <>
+            {/* Infrastructure */}
+            <div className="mt-10">
+              <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                <i className="fas fa-university text-sky-500"></i> Infrastructure
+              </h3>
+
+              <div className="grid md:grid-cols-2 gap-8">
+                {[
+                  {
+                    title: "Computer Lab",
+                    desc: "Our computer lab provides state-of-the-art systems with internet connectivity. It helps students learn programming, software tools, and research skills. The lab is spacious, fully air-conditioned, and designed for interactive learning."
+                  },
+                  {
+                    title: "Multipurpose Hall",
+                    desc: "The multipurpose hall is used for seminars, workshops, cultural activities, and guest lectures. It is spacious, equipped with audiovisual facilities, and can accommodate large gatherings, creating a vibrant learning atmosphere."
+                  },
+                  {
+                    title: "Classrooms",
+                    desc: "Classrooms are well-ventilated, comfortable, and furnished with modern teaching aids. Smart boards and projectors are provided to support effective learning and teacher-student interaction."
+                  },
+                ].map((infra, idx) => (
+                  <div
+                    key={idx}
+                    className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
+                  >
+                    <div className="flex items-center gap-3 mb-3">
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <h4 className="text-lg font-semibold text-sky-700">
+                        {infra.title}
+                      </h4>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed font-medium text-justify">{infra.desc}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </>
         );
@@ -290,7 +339,7 @@ const MCA = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of MCA
+          PG Department of MCA
         </h1>
 
         <div className="flex flex-col md:flex-row">

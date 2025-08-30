@@ -4,8 +4,8 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
   LightBulbIcon,
+  BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
 const BASE = "/mass_artsandscience2";
@@ -14,7 +14,8 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -31,13 +32,11 @@ const Maths = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The department strives to create an atmosphere of learning to enable the students to develop sound cognitive and problem solving skills. The goal is to promote perseverance to achieve strong numerical maturity geared to meet the career prospects available due to ICT revolution. To sensitise the students to discharge the duties in real life with honesty and social integrity.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               To inculcate quantitative and analytical skills so as to develop strong logical reasoning by stimulating human curiosity and to empower rural women with sound analytical and reasoning to face head on the highly competitive world. the department organizes workshops, State / National / International Conferences as well as a Scholar in Residence Programme to update and share knowledge on recent advances in Mathematics.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
               The Department also has a varied collection of Text books and Reference books which are lent to the students for their reference. The Department has a LCD projector which is used for class room teaching and Mathematics Association activities.
             </p>
           </>
@@ -144,7 +143,7 @@ const Maths = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The department strives to create its reputation by offering the students quality education, empowering them with bright knowledge in mathematics, encouraging them to pursue higher education and involve in research activities.
               </p>
             </div>
@@ -185,6 +184,52 @@ const Maths = () => {
             </div>
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "Soft Skill Development Class.",
+                    "Spoken English Class.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Online Scholarship Application Facility via Institution.",
+                    "Natural Environment & Purified Drinking Water.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

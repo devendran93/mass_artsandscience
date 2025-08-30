@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -15,7 +16,8 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -31,28 +33,14 @@ const Chemistry = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
              The Department of Chemistry was established with a vision to provide high-quality education and foster innovative research in the field of chemical sciences.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
              The department is committed to nurturing a passion for chemistry among students through a curriculum that balances theoretical knowledge with practical skills.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
               With well-qualified faculty members and modern laboratory facilities, the department offers both Undergraduate (B.Sc. Chemistry) and Postgraduate (M.Sc. Chemistry) programs that are regularly updated to align with current scientific advancements and industry demands. The department also supports research activities and provides guidance for students aspiring to pursue Ph.D. studies and careers in academia, research, or industry.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               Our faculty members are actively engaged in research across various branches of chemistry including organic, inorganic, physical, analytical, environmental, and industrial chemistry. The department emphasizes interdisciplinary learning and encourages collaborations with other institutions and industries.
             </p>
-            <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">Key Features</h2>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>Strong academic foundation in core and applied chemistry.</li>
-              <li>Experienced and dedicated faculty members.</li>
-              <li>Well-equipped laboratories for practical training and research.</li>
-              <li>Seminars, workshops, and industrial visits to enhance learning.</li>
-              <li>Opportunities for student research projects and publications.</li>
-              <li>Focus on employability and higher education opportunities.</li>
-              <li>The department strives to instill scientific curiosity, analytical thinking, and ethical responsibility in students, preparing them for impactful roles in academia, research institutions, chemical industries, and public services.</li>
-            </ul>
           </>
         );
 
@@ -227,7 +215,7 @@ const Chemistry = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="font-semibold text-gray-700">
+              <p className="font-semibold text-gray-700 text-justify">
                 To create a vibrant academic and research environment that advances the frontiers of chemistry and interdisciplinary sciences, equipping learners with knowledge and innovation for a better future.
               </p>
             </div>
@@ -246,6 +234,61 @@ const Chemistry = () => {
             </div>
           </>
         );
+
+        case "infrastructure":
+        return (
+          <>
+            {/* Infrastructure */}
+            <div className="mt-10">
+              <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                <i className="fas fa-university text-sky-500"></i> Infrastructure
+              </h3>
+
+              <div className="grid md:grid-cols-2 gap-8">
+                {[
+                  {
+                    title: "Laboratory",
+                    desc: "The Chemistry Laboratory is fully equipped with modern apparatus, chemicals, and safety equipment to conduct a wide range of experiments in Organic, Inorganic, and Physical Chemistry. Spacious working tables with individual burners, exhaust facilities, and well-ventilated surroundings ensure a safe and effective learning environment. Students are trained in handling titrations, qualitative analysis, preparation of chemical compounds, and other practicals that reinforce theoretical concepts. The lab strictly follows safety measures and provides fire extinguishers, first-aid kits, and protective gear for students. It helps in developing analytical skills, precision, and a scientific approach among learners."
+                  },
+                  {
+                    title: "Multipurpose Hall",
+                    desc: "The multipurpose hall is used for seminars, workshops, cultural activities, and guest lectures. It is spacious, equipped with audiovisual facilities, and can accommodate large gatherings, creating a vibrant learning atmosphere."
+                  },
+                  {
+                    title: "Classrooms",
+                    desc: "Classrooms are well-ventilated, comfortable, and furnished with modern teaching aids. Smart boards and projectors are provided to support effective learning and teacher-student interaction."
+                  },
+                ].map((infra, idx) => (
+                  <div
+                    key={idx}
+                    className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
+                  >
+                    <div className="flex items-center gap-3 mb-3">
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <h4 className="text-lg font-semibold text-sky-700">
+                        {infra.title}
+                      </h4>
+                    </div>
+                    <p className="text-gray-700 font-medium leading-relaxed text-justify">{infra.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </>
+        );
+
 
       default:
         return null;

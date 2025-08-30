@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -16,12 +17,12 @@ const tabs = [
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
 { name: "Mr. Thamaraiselvan. A", position: "HOD Incharge / AI and IT", qualification: "MCA., M.Phil." },,
 { name: "Mrs. Surya G", position: "Asst. Prof. of AI and IT", qualification: "MCA., M.Phil." },
-{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof. of AI and IT", qualification: "MCA" },
 ];
 
 
@@ -34,34 +35,20 @@ const AI = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The Artificial Intelligence and Machine Learning (AI & ML) Department of MASS College of Arts & Science was 
               established in <span className="font-semibold">2024 – 2025 with an intake of 60</span>. The department offers an 
               undergraduate program that equips students with a strong foundation in artificial intelligence, data science, 
               machine learning, and intelligent system development.
-            </p>
-
-            <p className="text-gray-700 mb-3 font-medium">
               AI & ML is one of the fastest-growing fields, driving innovations across industries such as healthcare, 
               finance, robotics, communication, and automation. The program emphasizes both theoretical concepts and 
               practical skills, enabling students to design and implement intelligent solutions for real-world challenges.
             </p>
 
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               Graduates of the AI & ML program are prepared for careers in data analysis, machine learning engineering, 
               natural language processing, computer vision, deep learning, research, and AI-driven product development.
             </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
-            <p className="text-gray-700 mb-3 font-medium">
-              The Department has spacious class rooms, well furnished Laboratories with good ventilation and lighting facilities.
-            </p>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>All Laboratories such as Programming, Communication, Research laboratories are equipped with vital equipments to congregate the requirements of the curriculum.</li>
-              <li>It has computing lab with 100 workstations, 2 servers and 2 printers with all the required software and peripherals as per Bharathidasan University syllabus.</li>
-              <li>The department offers free high-speed Internet facility through BSNL – 10Mbps RF connectivity.</li>
-              <li>The labs also have a Portable Projector facility to demonstrate the lab exercises easily.</li>
-            </ul>
           </>
         );
 
@@ -257,7 +244,7 @@ const AI = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -267,7 +254,7 @@ const AI = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -278,7 +265,7 @@ const AI = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.
@@ -286,6 +273,64 @@ const AI = () => {
             </div>
           </>
         );
+
+        case "infrastructure":
+          return (
+            <>
+              {/* Infrastructure */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-university text-sky-500"></i> Infrastructure
+                </h3>
+
+                <div className="grid md:grid-cols-2 gap-8">
+                  {[
+                    {
+                      title: "Well-Furnished Laboratories",
+                      desc: "All laboratories such as Programming, Communication, and Research Labs are equipped with essential instruments and tools that meet the requirements of the Bharathidasan University curriculum."
+                    },
+                    {
+                      title: "Computer Lab",
+                      desc: "The Computer Lab is equipped with 100 modern workstations, 2 servers, and 2 printers along with all necessary software and peripherals as prescribed by Bharathidasan University, ensuring students get hands-on technical exposure."
+                    },
+                    {
+                      title: "High-Speed Internet",
+                      desc: "The department offers free high-speed internet facility with BSNL 10 Mbps RF connectivity. This supports research, online learning, and project development for both students and faculty."
+                    },
+                    {
+                      title: "Portable Projector Facility",
+                      desc: "The laboratories are also equipped with portable projectors to make lab sessions more interactive and effective by demonstrating exercises and presentations seamlessly."
+                    },
+                  ].map((infra, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <div className="flex items-center gap-3 mb-3">
+                        <svg
+                          className="w-6 h-6 text-sky-600 flex-shrink-0"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth={2}
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="M5 13l4 4L19 7"
+                          />
+                        </svg>
+                        <h4 className="text-lg font-semibold text-sky-700">
+                          {infra.title}
+                        </h4>
+                      </div>
+                      <p className="text-gray-700 font-medium leading-relaxed text-justify">{infra.desc}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

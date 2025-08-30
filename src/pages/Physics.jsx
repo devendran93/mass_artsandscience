@@ -4,7 +4,7 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -14,7 +14,8 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -30,18 +31,10 @@ const Physics = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The objective of the Department is the holistic development of the student’s personality, knowledge, skills, abilities and values by promoting study and research in Physics.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
               The Department possesses spacious and airy lecture galleries, preparation rooms and laboratories in the Science Building of the College. It also has a well-equipped workshop manned by a trained mechanic and state–of-art Electronics Lab, Computer Lab and a Photographic Dark Room.
             </p>
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Activities</h3>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>Students are given opportunities to take seminars from time to time; and also to attend workshops, symposia, etc in related subjects organized in the College and elsewhere.</li>
-              <li>The areas of research interest in which the faculty have publications include Materials Science, Spectroscopy, Medical Physics, Fourier Optics, Electronics and Nuclear Physics.</li>
-              <li>To inculcate positive personality traits through classroom experiences.</li>
-            </ul>
           </>
         );
 
@@ -171,6 +164,53 @@ const Physics = () => {
             </div>
           </>
         );
+        
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "Soft Skill Development Class.",
+                    "Spoken English Class.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Online Scholarship Application Facility via Institution.",
+                    "Natural Environment & Purified Drinking Water.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
+
 
       default:
         return null;

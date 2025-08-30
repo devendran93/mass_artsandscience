@@ -4,7 +4,7 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -14,7 +14,8 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -35,33 +36,19 @@ const English = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               To facilitate students enrich their communication skills in the English language and inculcate in them a love for reading and interpreting literature.The teaching methodology followed in the Department focuses on the following aspects of teaching and learning. 
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
               The pedagogical theory for the student-centred curriculum is based on Lev Vygotsky’s seminal principle that “meaning should constitute the central aspect of any unit of study.” Hence there will be a strong emphasis throughout the entire course to teach English as a means of communication rather than as an end in itself. 
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               However, attention will be given to language development, grammar and vocabulary and pronunciation by leveraging Task Based Learning to mesh classroom language learning with language use in real life situations outside the classroom. Classroom lectures, seminars, pair and group work based not only on the prescribed texts but, from time to time, also on supplementary authentic materials like advertisements, newspaper and magazine articles, audio and video files, movie clips. However, our general English courses and our many writing courses address more directly these core skills.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               The department believes students should understand the "meaning" of literature in terms of social, cultural, aesthetic, and intellectual movements that are also the provinces of the social sciences. In addition, we have several courses devoted to studying theories of literature. Several others discuss literature as a realm of experience that reflects aspects of the social and cultural contexts in which it is embedded.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               Student-centred formative assessment which assesses linguistic and communicative competencies is integrated into the curriculum in the form of Continuous Assessment tests, seminars and short paper presentations, in order to promote commitment to the learning objectives and thus enhance learner motivation.
             </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Activities</h3>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>To excel academically and professionally in communication skills</li>
-              <li>To develop a critical appreciation of literature</li>
-              <li>To comprehend the universality of human concerns</li>
-              <li>Collaborative programmes with external agencies</li>
-              <li>Good interpersonal relationship between faculty and students</li>
-              <li>Well-equipped Language Lab with modern tools</li>
-              <li>Team of dedicated and experienced faculty</li>
-              <li>Periodic Parent-Teacher Meetings for student progress</li>
-            </ul>
 
           </>
         );
@@ -212,6 +199,52 @@ const English = () => {
             </div>
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "Soft Skill Development Class.",
+                    "Spoken English Class.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Online Scholarship Application Facility via Institution.",
+                    "Natural Environment & Purified Drinking Water.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

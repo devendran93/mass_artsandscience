@@ -11,7 +11,7 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
 ];
 
 const staffData = [
@@ -35,7 +35,7 @@ const PHDCS = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The Ph.D. Research Program in Computer Science at MASS College of Arts & Science was established in 
               <span className="font-semibold"> 2012 – 2013 </span> with the vision of advancing knowledge and innovation in 
               the field of computing. The program is designed to nurture research scholars with expertise in 
@@ -43,22 +43,11 @@ const PHDCS = () => {
               and software engineering </span>.
             </p>
 
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The department provides a dynamic research environment with access to high-end computing facilities, 
               experienced supervisors, and collaborative projects. Scholars are encouraged to publish in reputed journals, 
               present at international conferences, and contribute to cutting-edge technologies. 
             </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Infrastructure</h3>
-            <p className="text-gray-700 mb-3 font-medium">
-              The Department has spacious class rooms, well furnished Laboratories with good ventilation and lighting facilities.
-            </p>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>All Laboratories such as Programming, Communication, Research laboratories are equipped with vital equipments to congregate the requirements of the curriculum.</li>
-              <li>It has computing lab with 100 workstations, 2 servers and 2 printers with all the required software and peripherals as per Bharathidasan University syllabus.</li>
-              <li>The department offers free high-speed Internet facility through BSNL – 10Mbps RF connectivity.</li>
-              <li>The labs also have a Portable Projector facility to demonstrate the lab exercises easily.</li>
-            </ul>
           </>
         );
 
@@ -165,7 +154,7 @@ const PHDCS = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 To fabricate world-class professionals who have outstanding analytical skills, communication skills,
                 team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
                 professionals who can autonomously design, develop, and realize computer applications.
@@ -175,7 +164,7 @@ const PHDCS = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The Department of Computer Science hunts for functioning through compassion with competence and
                 novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
                 technologies and build manpower of international standards with potential of accepting innovative
@@ -186,7 +175,7 @@ const PHDCS = () => {
             {/* Objective */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 The programs offered by the department disclose eminence education for the students especially the poor,
                 rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
                 educational institutions, banking, and government services.

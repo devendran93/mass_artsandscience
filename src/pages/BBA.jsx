@@ -4,6 +4,7 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
+  BuildingOfficeIcon,
   CalendarDaysIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
@@ -15,7 +16,8 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -33,13 +35,11 @@ const BBA = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700">About the Departments</h2>
-            <p className="font-medium text-gray-700 mb-3">
+            <p className="font-medium text-gray-700 mb-3 text-justify">
               Sharp minds are at work at the Business Administration, where students learn the latest trends in business, commerce and entrepreneurship. The faculty's enthusiasm to impart quality education is reflected in the student's inclination for perfection.
-            </p>
-            <p className="font-medium text-gray-700 mb-3">
               The scholarly faculty team guides students at every step, motivating them to become worthy managers and administrators in the field. They engage in various forums to constantly upgrade their own skills and to ensure the students are well prepared to succeed.
             </p>
-            <p className="font-medium text-gray-700">
+            <p className="font-medium text-gray-700 text-justify">
               The three year UG degree program and the two year PG degree program lay stress on vital subjects like accounting, taxation, computer application, banking, managerial economics, business law, e-commerce, e-banking, and statistics.
             </p>
           </>
@@ -76,7 +76,7 @@ const BBA = () => {
 
               {/* Higher Studies */}
               <div className="mt-8">
-                <h3 className="text-2xl font-bold text-amber-700 mb-4 flex items-center gap-2 ">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2 ">
                   <i className="fas fa-graduation-cap"></i> Higher Studies
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -191,6 +191,52 @@ const BBA = () => {
             </div>
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "Soft Skill Development Class.",
+                    "Spoken English Class.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Online Scholarship Application Facility via Institution.",
+                    "Natural Environment & Purified Drinking Water.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

@@ -174,7 +174,7 @@ const teachingStaff = [
   {
     name: "Ms. Brathiusha K",
     image: "Brathiusha.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "B.E.,",
   },
   {
@@ -192,44 +192,56 @@ const teachingStaff = [
   {
     name: "Mrs. Nandhini A",
     image: "Nandhini_A.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "M.Sc (CS)",
   },
   {
     name: "Mrs. Suriya G",
     image: "Surya_G.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "MCA., M.Phil.,",
   },
   {
     name: "Mrs. Nisha Jerlin Robert",
     image: "Nishajerlin.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "MCA",
   },
   {
     name: "Ms. Kaviya S",
     image: "Kaviya_S.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "M.Sc., (CS)",
   },
   {
-    name: "Mrs. Sowmiya B",
+    name: "Mrs. Sowmya B",
     image: "Sowmiya_B.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "M.Sc., (SE)",
   },
   {
     name: "Mr. Rajasenan D",
     image: "Rajasenan.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "M.Sc., (SE)",
   },
   {
     name: "Ms. Kaviya K",
     image: "Kaviya_K.jpg",
-    designation: "Asst. Prof & Computer Science",
+    designation: "Asst. Prof of Computer Science",
     qualification: "M.Sc., (CS)",
+  },
+  {
+    name: "Dr. Ganesh Babu. M",
+    image: "Ganeshbabu_M.jpg",
+    designation: "Assr. Prof. of MBA",
+    qualification: "M.B.A., M.Phil., Ph.D.,",
+  },
+  {
+    name: "Dr. Vani. G",
+    image: "Vani_G.jpg",
+    designation: "Assr. Prof. of MBA",
+    qualification: "M.B.A., M.Phil., Ph.D.,",
   },
   {
     name: "Mrs. Devika. K",

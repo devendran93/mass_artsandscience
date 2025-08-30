@@ -13,7 +13,7 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
 ];
 
 const staffData = [
@@ -30,8 +30,8 @@ const PhdManagement = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
-              Providing a thorough grounding in all the essential elements of business and management based on world-leading research, our MPhil in Management is your graduate conversion course, key to your future career. You will develop essential skills ranging from the mathematical to the interpersonal and you will be challenged to excel across a wide range of theoretical and practical disciplines.
+            <p className="text-gray-700 mb-3 font-medium text-justify">
+              Providing a thorough grounding in all the essential elements of business and management based on world-leading research, our Ph.D. in Management is your graduate conversion course, key to your future career. You will develop essential skills ranging from the mathematical to the interpersonal and you will be challenged to excel across a wide range of theoretical and practical disciplines.
             </p>
           </>
         );
@@ -62,10 +62,8 @@ const PhdManagement = () => {
                   <i className="fas fa-briefcase"></i> Higher Studies
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Ph.D., in Management</li>
-                  <li>Fellow Programme in Management (FPM)</li>
-                  <li>DBA (Doctor of Business Administration)</li>
-                  <li>PMP (Project Management Professional)</li>
+                  <li>Post Doctoral Fellowship</li>
+                  <li>DBA (Executive Doctorate Business Administration)</li>
                 </ul>
               </div>
 
@@ -124,7 +122,7 @@ const PhdManagement = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 font-medium text-justify">
                 Students are expected to conduct original research and write a dissertation on a specific topic within management.
               </p>
             </div>
@@ -132,16 +130,8 @@ const PhdManagement = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
-                The MPhil in Management is a taught master's programme, which offers new and recent graduates of any subject except business and management a thorough grounding in management. The normal expectation is that graduates of the MPhil in Management will seek a career in management.
-              </p>
-            </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Motto</h3>
-              <p className="text-gray-700 font-medium">
-                Common areas of study include strategic management, organizational behavior, human resource management, marketing management, operations management, and financial management.
+              <p className="text-gray-700 font-medium text-justify">
+                To provide a high quality, values - based management education and research training to mature business leaders and scholars. To foster a spirit of inquiring , enabling original research that addresses Complex management issues and contribute new knowledge. To cultivate individuals with Global perspective and  specialised knowledge in their chosen  area of Management
               </p>
             </div>
           </>

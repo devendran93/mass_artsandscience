@@ -6,6 +6,7 @@ import {
   AcademicCapIcon,
   CalendarDaysIcon,
   LightBulbIcon,
+  BuildingOffice2Icon,
 } from "@heroicons/react/24/outline";
 
 const BASE = "/mass_artsandscience2";
@@ -14,14 +15,16 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "industry", label: "Industry Interface", icon: LightBulbIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "industry", label: "Industry Interface", icon: BuildingOffice2Icon },
 ];
 
 const staffData = [
 { name: "Dr. Manjula V", position: "Director of MBA", qualification: "M.B.A., M.Phil., PGDCA., Ph.D." },
-{ name: "Mr. Vimalanathan. K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil." },
+{ name: "Dr. Ganesh Babu M", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
+{ name: "Mrs. Vani G", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
+{ name: "Mr. Vimalanathan K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil." },
 { name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed." },
 ];
 
@@ -34,18 +37,23 @@ const MBA = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700">About the Department</h2>
-            <p className="font-medium text-gray-700 mb-3">
-              The Department of Management Studies  is a distinguished academic unit within the institution that offers comprehensive education and research opportunities in the field of management and business administration. It is committed to developing future-ready professionals by combining academic excellence, innovation, and industry relevance.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              The Department of Management Studies is a hub of excellence, fostering intellectual growth and professional development. It emphasizes holistic education by integrating core management principles with emerging trends in business and technology. The department aims to create leaders who are not only skilled managers but also socially responsible and ethically driven individuals.
             </p>
-            <p className="font-medium text-gray-700 mb-3">
-              Our department offers a vibrant academic environment where students are exposed to cutting-edge management theories and real-world applications. Through a balanced curriculum and hands-on learning, the department strives to produce graduates who are competent, ethical, and capable of leading organizations in a dynamic global business environment.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              Our curriculum is carefully designed to meet the demands of the ever-evolving corporate world. It blends classroom learning with experiential exposure through seminars, workshops, case discussions, and internships. Students gain insights into areas such as marketing, finance, human resource management, operations, entrepreneurship, and business analytics, equipping them to handle complex business challenges with confidence.
             </p>
-            <p className="font-medium text-gray-700">
-              Learning Methods: Case studies, group projects, simulations, live industry assignments, capstone projects.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              The department actively collaborates with reputed industries, corporate leaders, and academic institutions to ensure that students are industry-ready. Guest lectures by eminent professionals, industry visits, and internship opportunities form an integral part of the learning process, bridging the gap between theory and practice.
             </p>
-            <h2 className="text-3xl font-semibold mb-4 mt-4 text-sky-700">Faculty</h2>
-            <p className="font-medium text-gray-700 mb-3">
-              The faculty team includes experienced academicians, researchers, and industry professionals. Faculty members regularly publish in reputed journals, present at international conferences, and serve as consultants to businesses.
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              In addition to academics, the Department nurtures entrepreneurial skills and innovative thinking. With initiatives such as entrepreneurship cells, business clubs, and research forums, students are encouraged to ideate, innovate, and implement business solutions for real-world problems.
+            </p>
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              The Department also emphasizes personality development, communication skills, leadership qualities, and ethical decision-making. Training in soft skills, aptitude, and corporate etiquette ensures that graduates are well-prepared for placements in leading organizations worldwide.
+            </p>
+            <p className="font-medium text-gray-700 text-justify">
+              Career Opportunities: Graduates can pursue careers in consulting, banking and finance, corporate management, human resources, marketing, international business, or embark on entrepreneurial ventures. Many also choose to continue their studies through MBA and doctoral programs at reputed institutions in India and abroad.
             </p>
           </>
         );
@@ -235,12 +243,12 @@ const MBA = () => {
         return (
           <>
             <h2 className="text-2xl font-semibold mb-4 text-black">Vision</h2>
-            <p className="text-gray-700 font-semibold">
+            <p className="text-gray-700 font-semibold text-justify">
               To be the best management department aimed at developing competent and socially sensitive professionals striving for excellence.
             </p>
             <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Mission</h2>
-            <p className="text-gray-700 font-semibold">
-              To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy.
+            <p className="text-gray-700 font-semibold text-justify">
+              To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy. Preparing Students for successful career through a blend of contemporary knowledge, transformation skills and an enabling learning enviroment.
             </p>
             <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Motto</h2>
             <p className="text-gray-700 font-semibold">

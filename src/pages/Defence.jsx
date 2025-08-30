@@ -4,7 +4,7 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -14,7 +14,8 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -30,22 +31,9 @@ const Defence = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 text-justify font-medium">
               Department of Defence and Strategic studies was started in the year 2020-21 under MASS College of Arts and Science. It was established view to catieres to the executives in Tamil Nadu Government Administrative services and Union Public services and Defence services of youth in the above areas. The Defense semester papers are covered only competitive examination mode and civil service examination mo
             </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Activities</h3>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>To excel academically and professionally in communication skills</li>
-              <li>To develop a critical appreciation of literature</li>
-              <li>To comprehend the universality of human concerns</li>
-              <li>Collaborative programmes with external agencies</li>
-              <li>Good interpersonal relationship between faculty and students</li>
-              <li>Well-equipped Language Lab with modern tools</li>
-              <li>Team of dedicated and experienced faculty</li>
-              <li>Periodic Parent-Teacher Meetings for student progress</li>
-            </ul>
-
           </>
         );
 
@@ -139,7 +127,7 @@ const Defence = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 text-justify font-medium">
                 The department coming under the umbrella of MASS Educational institutions share the same vision Motivating students to acquire academic excellence and competitive examinations mods and create skills and personality development, physical development,mental ability with a seance of social responsibility development. So that they can face global level competition.
               </p>
             </div>
@@ -147,7 +135,7 @@ const Defence = () => {
             {/* Mission */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700 font-medium">
+              <p className="text-gray-700 text-justify font-medium">
                 To professionally train the students by molding their personality helping them to build managerial skills, leadership skills, Administrative skills physical and mental skills and facilitate them to acquire knowledge to transform them competent commanders.
               </p>
             </div>
@@ -161,6 +149,52 @@ const Defence = () => {
             </div>
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "Soft Skill Development Class.",
+                    "Spoken English Class.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Online Scholarship Application Facility via Institution.",
+                    "Natural Environment & Purified Drinking Water.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

@@ -13,7 +13,7 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
 ];
 
 const staffData = [
@@ -34,34 +34,19 @@ const PhdEnglish = () => {
         return (
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               To facilitate students enrich their communication skills in the English language and inculcate in them a love for reading and interpreting literature.The teaching methodology followed in the Department focuses on the following aspects of teaching and learning. 
-            </p>
-            <p className="text-gray-700 mb-3 font-medium">
               The pedagogical theory for the student-centred curriculum is based on Lev Vygotsky’s seminal principle that “meaning should constitute the central aspect of any unit of study.” Hence there will be a strong emphasis throughout the entire course to teach English as a means of communication rather than as an end in itself. 
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               However, attention will be given to language development, grammar and vocabulary and pronunciation by leveraging Task Based Learning to mesh classroom language learning with language use in real life situations outside the classroom. Classroom lectures, seminars, pair and group work based not only on the prescribed texts but, from time to time, also on supplementary authentic materials like advertisements, newspaper and magazine articles, audio and video files, movie clips. However, our general English courses and our many writing courses address more directly these core skills.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               The department believes students should understand the "meaning" of literature in terms of social, cultural, aesthetic, and intellectual movements that are also the provinces of the social sciences. In addition, we have several courses devoted to studying theories of literature. Several others discuss literature as a realm of experience that reflects aspects of the social and cultural contexts in which it is embedded.
             </p>
-            <p className="text-gray-700 mb-3 font-medium">
+            <p className="text-gray-700 mb-3 font-medium text-justify">
               Student-centred formative assessment which assesses linguistic and communicative competencies is integrated into the curriculum in the form of Continuous Assessment tests, seminars and short paper presentations, in order to promote commitment to the learning objectives and thus enhance learner motivation.
             </p>
-
-            <h3 className="text-2xl font-semibold mb-2 mt-6 text-sky-700">Activities</h3>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>To excel academically and professionally in communication skills</li>
-              <li>To develop a critical appreciation of literature</li>
-              <li>To comprehend the universality of human concerns</li>
-              <li>Collaborative programmes with external agencies</li>
-              <li>Good interpersonal relationship between faculty and students</li>
-              <li>Well-equipped Language Lab with modern tools</li>
-              <li>Team of dedicated and experienced faculty</li>
-              <li>Periodic Parent-Teacher Meetings for student progress</li>
-            </ul>
-
           </>
         );
 
