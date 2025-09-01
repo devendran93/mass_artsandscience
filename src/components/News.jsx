@@ -63,8 +63,8 @@ const News = () => {
                 className="w-full h-full md:h-64 object-contain"
               />
               <div className="text-[#0B2E33] max-w-xl">
-                <h2 className="text-xl md:text-2xl font-bold mb-2">{news.title}</h2>
-                <p className="text-sm md:text-base">{news.content}</p>
+                <h2 className="text-xl md:text-2xl font-bold mb-2 text-justify">{news.title}</h2>
+                <p className="text-sm md:text-base text-justify">{news.content}</p>
                 <button
                   className="bg-[#0B2E33] text-white px-4 py-2 mt-4 rounded-md shadow hover:bg-[#4F7C82] transition"
                   onClick={() => setSelectedNews(news)}
@@ -106,7 +106,7 @@ const News = () => {
                 }`}
               >
                 <h3 className="font-bold text-blue-700 mb-5">{news.title}</h3>
-                <p className="text-sm text-gray-600">{news.fullContent}</p>
+                <p className="text-sm text-gray-600 text-justify">{news.fullContent}</p>
               </Motion.div>
             ))}
           </div>
@@ -139,7 +139,7 @@ const News = () => {
               alt={selectedNews.title}
               className="w-full h-full object-cover rounded-lg mb-4"
             />
-            <p className="text-gray-700 text-sm">{selectedNews.fullContent}</p>
+            <p className="text-gray-700 text-sm text-justify">{selectedNews.fullContent}</p>
             <div className="mt-4 text-right">
               <button
                 onClick={() => setSelectedNews(null)}

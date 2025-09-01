@@ -21,7 +21,7 @@ const Scholarship = () => {
         </h1>
 
         {/* Scholarship Information Section */}
-        <div className="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-lg shadow-md mb-6">
+        <div className="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-lg shadow-md mb-6 text-justify">
           <p className="text-lg text-gray-700 mb-4">
             The College makes it possible for deserving students to avail of
             different scholarships. On a merit-cum-need basis, students may apply

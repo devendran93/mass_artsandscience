@@ -23,7 +23,7 @@ const Footer = () => {
           <h3 className="text-xl font-bold">Useful Links</h3>
           <ul className="text-gray-400 space-y-2">
             <li><a href="/" className="hover:text-white">Home</a></li>
-            <li><Link to="/payment" className="hover:text-white">Fees Payment</Link></li>
+            <li><Link to="/offered" className="hover:text-white">Courses</Link></li>
             <li><Link to="/gallery" className="hover:text-white">Gallery</Link></li>
             <li><Link to="/placement" className="hover:text-white">Placements</Link></li>
             <li><Link to="/contactus" className="hover:text-white">Contact Us</Link></li>

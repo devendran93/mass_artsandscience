@@ -4,7 +4,7 @@ const Library = () => {
   const [showModal, setShowModal] = useState(false);
 
   return (
-    <div className=" text-white max-w-7xl justify-self-center">
+    <div className=" text-white max-w-7xl justify-self-center text-justify">
       <div className=" mx-auto bg-white text-gray-900 p-8">
         <h1 className="text-4xl font-bold text-center text-black-800 animate__animated animate__fadeIn">
           📚 MASS Library

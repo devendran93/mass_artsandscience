@@ -4,7 +4,7 @@ const BASE = "/mass_artsandscience2"
 
 const SocialWelfare = () => {
   return (
-    <div className="p-6 sm:p-8  bg-white">
+    <div className="p-6 sm:p-8  bg-white text-justify">
       {/* Page Title */}
       <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-center text-[#0B2E33]">SOCIAL WELFARE</h1>
 

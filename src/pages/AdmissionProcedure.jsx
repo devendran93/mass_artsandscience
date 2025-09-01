@@ -1,7 +1,7 @@
 
 const AdmissionProcedure = () => {
   return (
-    <main className="max-w-5xl mx-auto my-4 p-6 bg-white shadow-lg rounded-lg border-x-4 border-[#0B2E33]">
+    <main className="max-w-5xl mx-auto my-4 p-6 bg-white text-justify shadow-lg rounded-lg border-x-4 border-[#0B2E33]">
       <h1 className="text-4xl font-bold text-center text-[#0B2E33] mb-6">
         Admission Procedure
       </h1>

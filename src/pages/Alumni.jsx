@@ -2,7 +2,7 @@ import { motion as Motion } from "framer-motion";
 
 const Alumni = () => {
   return (
-    <div className=" max-w-7xl bg-white justify-self-center">
+    <div className=" max-w-7xl bg-white justify-self-center text-justify">
       {/* Container with max width and a white background */}
       <div className="mx-auto p-8 rounded-3xl  relative z-10">
         <h1 className="text-4xl font-bold text-center text-[#0B2E33] mb-6">ALUMNI ASSOCIATION</h1>

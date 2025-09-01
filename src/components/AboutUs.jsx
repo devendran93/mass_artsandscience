@@ -30,10 +30,10 @@ export default function AboutUs() {
           className="text-[#0B2E33] space-y-4"
         >
           <h2 className="text-3xl font-bold">MASS College of Arts and Science</h2>
-          <p className="text-md text-justify font-medium leading-relaxed">
+          <p className="text-lg text-justify font-semibold italic">
             MASS College of Arts and Science is situated on the Chennai National Highway, 11km from Kumbakonam in a serene environment. Run by the M.A.S. Subbaiah Chettiar Educational and Charitable Trust, this co-educational institution spans 42,000 sq.ft., providing a state-of-the-art learning environment with spacious classrooms and well-equipped laboratories.
           </p>
-          <p className="text-md text-justify font-medium leading-relaxed">
+          <p className="text-lg text-justify font-semibold italic">
             The college is led by an academically qualified and experienced principal, supported by a team of dedicated professors. A well-equipped digitalized library with a knowledge resource center serves both students and faculty, enhancing intellectual development.
           </p>
         </Motion.div>

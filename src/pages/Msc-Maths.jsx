@@ -242,7 +242,7 @@ const MscMaths = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          M.Sc Mathematics
+          PG Department of Mathematics
         </h1>
 
         <div className="flex flex-col md:flex-row">
