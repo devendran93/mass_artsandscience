@@ -38,21 +38,21 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 w-full h-auto bg-[#0B2E33] text-dark z-40">
-      <div className="max-w-7xl sm:px-6 lg:px-5 py-3 flex justify-between">
+      <div className="max-w-8xl sm:px-6 lg:px-5 py-3 flex justify-between">
       <Link to="https://masscollege.in" className="mx-4 flex items-center gap-2">
       {/* Home Icon */}
       <FaHome className="text-white text-xl md:text-2xl" />
       </Link>
 
-      <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
+{/*      <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
         <img
           src={`${BASE}/arts_images/images/logo.jpg`} // Replace with the correct path to your logo image
           alt="Mass College Logo"
           className="md:h-14 h-10 hidden sm:block rounded-lg" // Adjust the size of your logo
         />
-      </Link>
-
-      <div className="hidden md:flex flex-1 flex-wrap gap-2 ml-8 font-semibold">
+      </Link>  */}
+ 
+      <div className="hidden md:flex flex-1 flex-wrap gap-1 ml-8 font-semibold">
           <Link to="/" 
             className="bg-[#0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
             Home

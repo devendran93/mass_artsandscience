@@ -5,6 +5,7 @@ import Topbar from "./components/Topbar";
 import NewsMarquee from "./components/NewsMarquee";
 import Navbar from "./components/Navbar";
 import WhatsappIcon from "./components/WhatsappIcon";
+import BannerMobile from "./components/BannerMobile";
 import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
@@ -85,6 +86,7 @@ const App = () => {
       <ScrollToTopButton />
       <Topbar />
       <Banner />
+      <BannerMobile />
       <NewsMarquee />
       <Navbar />
       <WhatsappIcon/>
