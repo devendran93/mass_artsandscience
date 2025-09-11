@@ -17,13 +17,13 @@ const tabs = [
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "industry", label: "Industry Interface", icon: BuildingOffice2Icon },
+  { id: "facilities", label: "Facilities", icon: BuildingOffice2Icon },
 ];
 
 const staffData = [
 { name: "Dr. Manjula V", position: "Director of MBA", qualification: "M.B.A., M.Phil., PGDCA., Ph.D." },
 { name: "Dr. Ganesh Babu M", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
-{ name: "Mrs. Vani G", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
+{ name: "Dr. Vani G", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
 { name: "Mr. Vimalanathan K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil." },
 { name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed." },
 ];
@@ -150,20 +150,6 @@ const MBA = () => {
           </>
         );
 
-        case "industry":
-        return (
-          <>
-          <h2 className="text-2xl font-semibold mb-4 text-black">🏢 Industry Interface</h2>
-            <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-              <li>Regular guest lectures, industry talks, and webinars by senior executives.</li>
-              <li>Mandatory summer internships and live projects with reputed organizations.</li>
-              <li>Memorandums of Understanding (MoUs) with corporate partners and international institutions.</li>
-              <li>Placement support through pre-placement training, resume workshops, and campus recruitment drives.</li>
-              <li>Placement support is enhanced by strong alumni connections and active industry engagement.</li>
-            </ul>
-          </>
-        );
-
       case "events":
         return (
           <>
@@ -249,22 +235,51 @@ const MBA = () => {
             <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Mission</h2>
             <p className="text-gray-700 font-semibold text-justify">
               To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy. Preparing Students for successful career through a blend of contemporary knowledge, transformation skills and an enabling learning enviroment.
-            </p>
-            <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Motto</h2>
-            <p className="text-gray-700 font-semibold">
-              MBA - MBA toward Height.
-            </p>
-            <p className="text-gray-700 font-semibold">
-              - <span className="text-red-500">M</span> stands for moulding personality.
-            </p>
-            <p className="text-gray-700 font-semibold">
-              - <span className="text-red-500">B</span> stands for building skills.
-            </p>
-            <p className="text-gray-700 font-semibold">
-              - <span className="text-red-500">A</span> stands for acquiring skills.
             </p> 
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

@@ -78,8 +78,8 @@ const AdmissionProcedure = () => {
       <section className="mb-6 p-4 bg-red-50 border-l-4 border-red-500 rounded">
         <h2 className="text-2xl font-semibold text-red-600 mb-2">Application Fees & Submission</h2>
         <p>
-          ➤ UG Degree: ₹30 (In person) / ₹45 (By post) <br />
-          ➤ PG Degree: ₹50 (In person) / ₹65 (By post)
+          ➤ UG Degree: ₹50<br />
+          ➤ PG Degree: ₹100
         </p>
         <p className="mt-2">
           Pay via DD in favour of: <br />

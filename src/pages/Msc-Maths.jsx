@@ -162,31 +162,8 @@ const MscMaths = () => {
                 </ul>
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                <ul className="list-disc list-inside text-gray-800 space-y-1 font-medium text-justify">
-                  <li>To develop logical thinking, analytical reasoning and problem-solving skills in students</li>
-                  <li>To meet the growing demand in the Industrial, Marketing, Communication Sectors, etc</li>
-                  <li>To widen their knowledge horizons through research</li>
-                  <li>To prepare students to have a sound foundation in Mathematics</li>
-                  <li>To enable the students to appreciate the intrinsic aspects of Mathematics</li>
-                  <li>To introduce realistic applications of Mathematics in related Sciences</li>
-                  <li>To cultivate the skills which will enable the students to continue in self-education</li>
-                  <li>To pass on the passion for Mathematics to the younger generation</li>
-                  <li>To familiarize students with the universal language of Mathematics precise in symbolic vocabulary, abstractions, generalizations and conventions</li>
-                  <li>To enhance the Mathematical maturity in them with in-depth knowledge in pure and applied branches of Mathematics</li>
-                  <li>To make them competent, resourceful, employable and empowered to adapt to changes</li>
-                  <li>To keep students abreast of the current and conversant in the recent development in the field</li>
-                  <li>To encourage students to become techno savvy with a perception widened by Mathematics</li>
-                </ul>
-              </p>
-            </div>
           </>
         );
-
         case "facilities":
           return (
             <>
@@ -200,12 +177,8 @@ const MscMaths = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
@@ -232,7 +205,6 @@ const MscMaths = () => {
               </div>
             </>
           );
-
       default:
         return null;
     }

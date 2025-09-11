@@ -244,10 +244,10 @@ const teachingStaff = [
     qualification: "M.B.A., M.Phil., Ph.D.,",
   },
   {
-    name: "Mrs. K. Devika",
+    name: "Dr. K. Devika",
     image: "Devika.jpg",
     designation: "Asst. Prof. & HOD-i/c",
-    qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education)",
+    qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education), Ph.D,",
   },
   {
     name: "Dr. R. Mathialagan",

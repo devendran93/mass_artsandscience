@@ -307,12 +307,8 @@ const BioChemistry = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div

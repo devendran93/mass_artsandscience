@@ -17,7 +17,7 @@ const tabs = [
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 
@@ -323,12 +323,8 @@ const BioTechnology = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
@@ -355,60 +351,6 @@ const BioTechnology = () => {
               </div>
             </>
           );
-
-        case "infrastructure":
-        return (
-          <>
-            {/* Infrastructure */}
-            <div className="mt-10">
-              <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
-                <i className="fas fa-university text-sky-500"></i> Infrastructure
-              </h3>
-
-              <div className="grid md:grid-cols-2 gap-8">
-                {[
-                  {
-                    title: "Laboratory",
-                    desc: "The Biotechnology Laboratory is designed to provide students with hands-on training in advanced biological techniques. It is equipped with modern instruments such as microscopes, centrifuges, incubators, autoclaves, and electrophoresis units to carry out experiments in microbiology, molecular biology, and genetic engineering. Students are trained in cell culture, DNA extraction, protein analysis, and microbial studies. The lab fosters research-oriented learning and innovation while maintaining strict safety and hygiene standards. It encourages students to apply biotechnology concepts in healthcare, agriculture, and environmental sciences, thereby bridging the gap between theory and practical application."
-                  },
-                  {
-                    title: "Multipurpose Hall",
-                    desc: "The multipurpose hall is used for seminars, workshops, cultural activities, and guest lectures. It is spacious, equipped with audiovisual facilities, and can accommodate large gatherings, creating a vibrant learning atmosphere."
-                  },
-                  {
-                    title: "Classrooms",
-                    desc: "Classrooms are well-ventilated, comfortable, and furnished with modern teaching aids. Smart boards and projectors are provided to support effective learning and teacher-student interaction."
-                  },
-                ].map((infra, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
-                  >
-                    <div className="flex items-center gap-3 mb-3">
-                      <svg
-                        className="w-6 h-6 text-sky-600 flex-shrink-0"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth={2}
-                        viewBox="0 0 24 24"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M5 13l4 4L19 7"
-                        />
-                      </svg>
-                      <h4 className="text-lg font-semibold text-sky-700">
-                        {infra.title}
-                      </h4>
-                    </div>
-                    <p className="text-gray-700 font-medium leading-relaxed text-justify">{infra.desc}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </>
-        );
 
 
       default:

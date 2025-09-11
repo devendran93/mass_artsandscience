@@ -56,22 +56,12 @@ const Physics = () => {
                   </ul>
                 </div>
 
-                {/* PG Courses */}
-                <div className="bg-white border-l-4 border-emerald-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-emerald-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-tie"></i> PG Courses
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>M.Sc (Physics)</li>
-                  </ul>
-                </div>
-
               </div>
 
               {/* Job Opportunities */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Higher Studies
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.Sc. Physics</li>
@@ -83,7 +73,7 @@ const Physics = () => {
               {/* Higher Studies */}
               <div className="mt-8">
                 <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                  <i className="fas fa-graduation-cap"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Radar Project Manager</li>
@@ -178,12 +168,8 @@ const Physics = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
@@ -210,7 +196,6 @@ const Physics = () => {
               </div>
             </>
           );
-
 
       default:
         return null;

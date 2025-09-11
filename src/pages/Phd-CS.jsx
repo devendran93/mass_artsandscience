@@ -1,8 +1,11 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
 import {
+  UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
+  CalendarDaysIcon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -11,19 +14,15 @@ const BASE = "/mass_artsandscience2";
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
+  { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
-{ name: "Mrs. Revathi. R", position: "HOD Incharge / Computer Science", qualification: "MCA., M.Phil., M.E" },
-{ name: "Ms. Brathiusha K", position: "Asst. Prof & Computer Science", qualification: "B.E." },
-{ name: "Mrs. Nandhini A", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
-{ name: "Mrs. Surya G", position: "Asst. Prof & Computer Science", qualification: "MCA., M.Phil." },
-{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof & Computer Science", qualification: "MCA" },
-{ name: "Ms. Kaviya S", position: "Asst. Prof & Computer Science", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmiya B", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SD)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof & Computer Science", qualification: "M.Sc (SD)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof & Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Revathi. R", position: "HOD Incharge / Computer Science", qualification: "MCA., M.Phil., M.E., NET" },
+{ name: "Mrs. Nandhini A", position: "Asst. Prof. of Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof. of Computer Science", qualification: "MCA" },
 ];
 
 const PHDCS = () => {
@@ -171,18 +170,50 @@ const PHDCS = () => {
                 challenges.
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium text-justify">
-                The programs offered by the department disclose eminence education for the students especially the poor,
-                rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
-                educational institutions, banking, and government services.
-              </p>
-            </div>
           </>
         );
+
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
+
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          );
 
       default:
         return null;

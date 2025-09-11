@@ -175,20 +175,6 @@ const BBA = () => {
                 </ul>
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Build a strong foundation in management, finance, marketing, human resources, and operations.</li>
-                  <li>Equip students with skills for corporate, entrepreneurial, and leadership roles.</li>
-                  <li>Foster analytical and decision-making abilities through case studies and projects.</li>
-                  <li>Promote industry exposure through internships, workshops, and seminars.</li>
-                  <li>Prepare graduates for higher studies, competitive exams, and global career opportunities.</li>
-                </ul>
-              </p>
-            </div>
           </>
         );
 
@@ -205,12 +191,8 @@ const BBA = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div

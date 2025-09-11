@@ -17,7 +17,7 @@ const tabs = [
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -308,35 +308,27 @@ const MicroBiology = () => {
           </>
         );
 
-        case "infrastructure":
-        return (
-          <>
-            {/* Infrastructure */}
-            <div className="mt-10">
-              <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
-                <i className="fas fa-university text-sky-500"></i> Infrastructure
-              </h3>
+        case "facilities":
+          return (
+            <>
+              {/* Facilities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
+                  <i className="fas fa-building text-sky-500"></i> Facilities
+                </h3>
 
-              <div className="grid md:grid-cols-2 gap-8">
-                {[
-                  {
-                    title: "Laboratory",
-                    desc: "The Microbiology Laboratory is fully equipped to conduct experiments related to the study of microorganisms such as bacteria, fungi, and algae. It has modern facilities including incubators, laminar airflow chambers, microscopes, autoclaves, and sterilization units. Students gain practical exposure in microbial culture techniques, staining methods, identification, and biochemical testing of microbes. The lab ensures a sterile and safe environment with proper waste disposal systems and biosafety measures. It helps students develop skills in research, healthcare, food technology, and environmental studies where microbiology plays a vital role."
-                  },
-                  {
-                    title: "Multipurpose Hall",
-                    desc: "The multipurpose hall is used for seminars, workshops, cultural activities, and guest lectures. It is spacious, equipped with audiovisual facilities, and can accommodate large gatherings, creating a vibrant learning atmosphere."
-                  },
-                  {
-                    title: "Classrooms",
-                    desc: "Classrooms are well-ventilated, comfortable, and furnished with modern teaching aids. Smart boards and projectors are provided to support effective learning and teacher-student interaction."
-                  },
-                ].map((infra, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
-                  >
-                    <div className="flex items-center gap-3 mb-3">
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                  {[
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
+                    >
                       <svg
                         className="w-6 h-6 text-sky-600 flex-shrink-0"
                         fill="none"
@@ -350,17 +342,13 @@ const MicroBiology = () => {
                           d="M5 13l4 4L19 7"
                         />
                       </svg>
-                      <h4 className="text-lg font-semibold text-sky-700">
-                        {infra.title}
-                      </h4>
+                      <p className="text-gray-700 font-medium">{item}</p>
                     </div>
-                    <p className="text-gray-700 font-medium leading-relaxed text-justify">{infra.desc}</p>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
-            </div>
-          </>
-        );
+            </>
+          );
 
       default:
         return null;

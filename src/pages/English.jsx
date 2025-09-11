@@ -183,20 +183,6 @@ const English = () => {
                 </ul>
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700">
-                <ul className="list-decimal list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Equip students with a broad understanding of literary genres, theories, and critical approaches.</li>
-                  <li>Enhance proficiency in written and spoken English for academic, creative, and professional contexts.</li>
-                  <li>Foster research aptitude and scholarly contributions through M.A. and Ph.D. programs.</li>
-                  <li>Promote cross-cultural understanding through the study of global literature.</li>
-                  <li>Prepare graduates for careers in education, media, publishing, creative writing, and research.</li>
-                </ul>                
-              </p>
-            </div>
           </>
         );
 
@@ -213,12 +199,8 @@ const English = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div

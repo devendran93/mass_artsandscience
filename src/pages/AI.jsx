@@ -16,8 +16,8 @@ const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Mission", icon: LightBulbIcon },
-  { id: "infrastructure", label: "Infrastructure", icon: BuildingOfficeIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -66,15 +66,33 @@ const AI = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>B.Sc (Information Technology)</li>
                     <li>B.Sc (Artificial Intelligence and Machine Learning)</li>
                   </ul>
                 </div>
               </div>
 
               {/* Higher Studies */}
-              <div className="mt-8">
+              <div className="mt-10">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-briefcase"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>M.Sc. in Artificial Intelligence</li>
+                  <li>M.Sc. in Data Science</li>
+                  <li>M.Sc. in Machine Learning</li>
+                  <li>M.Sc. in Computer Science</li>
+                  <li>M.Tech in AI / Robotics / Big Data Analytics</li>
+                  <li>Post Graduate Diploma in AI / Deep Learning</li>
+                  <li>MBA in Business Analytics / Information Systems</li>
+                  <li>Ph.D. in Artificial Intelligence or Cognitive Science</li>
+                  <li>International Certifications (AWS, Azure AI, TensorFlow, etc.)</li>
+                </ul>
+              </div>
+
+
+              {/* Job Opportunities */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
                   <i className="fas fa-graduation-cap"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
@@ -88,24 +106,6 @@ const AI = () => {
                   <li>Business Intelligence Analyst</li>
                   <li>Software Developer in AI-based applications</li>
                   <li>Opportunities in Tech Giants (Google, Microsoft, Amazon, etc.)</li>
-                </ul>
-              </div>
-
-              {/* Job Opportunities */}
-              <div className="mt-10">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Sc. in Artificial Intelligence</li>
-                  <li>M.Sc. in Data Science</li>
-                  <li>M.Sc. in Machine Learning</li>
-                  <li>M.Sc. in Computer Science</li>
-                  <li>M.Tech in AI / Robotics / Big Data Analytics</li>
-                  <li>Post Graduate Diploma in AI / Deep Learning</li>
-                  <li>MBA in Business Analytics / Information Systems</li>
-                  <li>Ph.D. in Artificial Intelligence or Cognitive Science</li>
-                  <li>International Certifications (AWS, Azure AI, TensorFlow, etc.)</li>
                 </ul>
               </div>
             </>
@@ -261,70 +261,44 @@ const AI = () => {
                 challenges.
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Objectives</h3>
-              <p className="text-gray-700 font-medium text-justify">
-                The programs offered by the department disclose eminence education for the students especially the poor,
-                rural, the needy, and the underprivileged by providing new career opportunities in IT sector,
-                educational institutions, banking, and government services.
-              </p>
-            </div>
           </>
         );
 
-        case "infrastructure":
+        case "facilities":
           return (
             <>
-              {/* Infrastructure */}
+              {/* Facilities */}
               <div className="mt-10">
                 <h3 className="text-2xl font-bold text-sky-700 mb-6 flex items-center gap-2">
-                  <i className="fas fa-university text-sky-500"></i> Infrastructure
+                  <i className="fas fa-building text-sky-500"></i> Facilities
                 </h3>
 
-                <div className="grid md:grid-cols-2 gap-8">
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
                   {[
-                    {
-                      title: "Well-Furnished Laboratories",
-                      desc: "All laboratories such as Programming, Communication, and Research Labs are equipped with essential instruments and tools that meet the requirements of the Bharathidasan University curriculum."
-                    },
-                    {
-                      title: "Computer Lab",
-                      desc: "The Computer Lab is equipped with 100 modern workstations, 2 servers, and 2 printers along with all necessary software and peripherals as prescribed by Bharathidasan University, ensuring students get hands-on technical exposure."
-                    },
-                    {
-                      title: "High-Speed Internet",
-                      desc: "The department offers free high-speed internet facility with BSNL 10 Mbps RF connectivity. This supports research, online learning, and project development for both students and faculty."
-                    },
-                    {
-                      title: "Portable Projector Facility",
-                      desc: "The laboratories are also equipped with portable projectors to make lab sessions more interactive and effective by demonstrating exercises and presentations seamlessly."
-                    },
-                  ].map((infra, idx) => (
+                    "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
+                    "Experienced & Dedicated Teaching Staff.",
+                    "All departmental books are available in the Library for ready reference.",
+                    "Seminars & Workshops Conducted regularly.",
+                    "Canteen with hygienic food & snack items at nominal rates.",
+                  ].map((item, idx) => (
                     <div
                       key={idx}
-                      className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-md transition-all"
+                      className="flex items-start gap-3 bg-gray-50 p-4 rounded-xl shadow hover:shadow-md transition-all"
                     >
-                      <div className="flex items-center gap-3 mb-3">
-                        <svg
-                          className="w-6 h-6 text-sky-600 flex-shrink-0"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth={2}
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            d="M5 13l4 4L19 7"
-                          />
-                        </svg>
-                        <h4 className="text-lg font-semibold text-sky-700">
-                          {infra.title}
-                        </h4>
-                      </div>
-                      <p className="text-gray-700 font-medium leading-relaxed text-justify">{infra.desc}</p>
+                      <svg
+                        className="w-6 h-6 text-sky-600 flex-shrink-0"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                      <p className="text-gray-700 font-medium">{item}</p>
                     </div>
                   ))}
                 </div>

@@ -139,14 +139,6 @@ const Defence = () => {
                 To professionally train the students by molding their personality helping them to build managerial skills, leadership skills, Administrative skills physical and mental skills and facilitate them to acquire knowledge to transform them competent commanders.
               </p>
             </div>
-
-            {/* Objective */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Motto</h3>
-              <p className="text-gray-700 font-medium">
-                Molding personality buildings skills acquiring knowledge towards top level.
-              </p>
-            </div>
           </>
         );
 
@@ -163,12 +155,8 @@ const Defence = () => {
                   {[
                     "A comfortable and spacious seating arrangement provides a complete academic atmosphere.",
                     "Experienced & Dedicated Teaching Staff.",
-                    "Soft Skill Development Class.",
-                    "Spoken English Class.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Online Scholarship Application Facility via Institution.",
-                    "Natural Environment & Purified Drinking Water.",
                     "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
