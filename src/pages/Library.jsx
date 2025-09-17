@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 
+const BASE = "/mass_artsandscience"
+
 const Library = () => {
   const [showModal, setShowModal] = useState(false);
 
@@ -17,6 +19,29 @@ const Library = () => {
         <p className= "font-medium text-gray-700">
         The main objective of the library is to provide documents, information and environment that can be helpful in imparting education, promoting research and development thereby leading to improved patient care.
         </p>
+        <h2 className="text-2xl font-bold text-black-800 mt-6 mb-4">📸 Library Photos</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <img
+            src={`${BASE}/arts_images/images/amenities/lib1.jpg`}
+            alt="Library 1"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lib2.jpg`}
+            alt="Library 2"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lib3.jpg`}
+            alt="Library 3"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lib4.jpg`}
+            alt="Library 4"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+        </div>
 
         <h2 className="text-2xl font-bold text-black-800 mt-6 mb-2">🕒 Library Hours</h2>
         <p className="text-gray-700 font-medium">Monday - Saturday: <strong>9:00 AM - 5:00 PM</strong></p>

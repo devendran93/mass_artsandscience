@@ -1,5 +1,7 @@
 import React from "react";
 
+const BASE = "/mass_artsandscience";
+
 const Laboratory = () => {
   const labs = [
     "Computer Lab",
@@ -25,6 +27,29 @@ const Laboratory = () => {
       <p className="text-md text-justify text-gray-900 mb-6 leading-relaxed font-semibold">
         To face the technological challenges, we provide our aspirants with a wide spectrum of latest well-equipped laboratories in all the Electronics, Computers, Visual Communication, and Biological research centres. These facilities help our students avoid capsule-based learning and, in turn, encourage in-depth analysis of subjects. The laboratories are designed to achieve parallel growth in theoretical and practical skills, keeping in mind the current developments.
       </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <img
+            src={`${BASE}/arts_images/images/amenities/lab1.jpg`}
+            alt="Library 1"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lab2.jpg`}
+            alt="Library 2"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lab3.jpg`}
+            alt="Library 3"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+          <img
+            src={`${BASE}/arts_images/images/amenities/lab4.jpg`}
+            alt="Library 4"
+            className="w-full h-48 object-cover rounded-lg shadow-lg"
+          />
+        </div>
 
       {/* Table for Lab List */}
       <h2 className="text-2xl font-semibold text-indigo-900 mt-6 mb-4">🧪 Available Laboratories</h2>

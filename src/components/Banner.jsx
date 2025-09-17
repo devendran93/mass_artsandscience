@@ -17,7 +17,7 @@ const Banner = () => {
 
       {/* Center: College Name & Approvals */}
       <div className="text-center flex-1">
-        <h1 className="text-4xl md:text-5xl text-rose-800 font-extrabold tracking-wide">
+        <h1 className="text-4xl md:text-5xl text-rose-800 font-black tracking-wide">
           MASS COLLEGE OF ARTS AND SCIENCE
         </h1>
 
