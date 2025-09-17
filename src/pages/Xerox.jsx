@@ -1,6 +1,6 @@
 import React from "react"
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const XeroxCenter = () => {
   return (

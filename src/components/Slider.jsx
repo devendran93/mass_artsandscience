@@ -7,13 +7,13 @@ import { useRef } from "react";
 
 // Image Slides
 const slides = [
-  "../mass_artsandscience2/arts_images/images/slider/bg1.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg2.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg3.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg4.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg5.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg6.jpg",
-  "../mass_artsandscience2/arts_images/images/slider/bg7.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg1.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg2.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg3.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg4.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg5.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg6.jpg",
+  "../mass_artsandscience/arts_images/images/slider/bg7.jpg",
 ];
 
 export default function Slider() {

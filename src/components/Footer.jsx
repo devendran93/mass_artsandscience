@@ -1,6 +1,8 @@
 import { FaFacebook, FaTwitter, FaInstagram, FaYoutube, FaLinkedin } from "react-icons/fa";
 import {Link} from "react-router-dom";
 
+const BASE = "/mass_artsandscience";
+
 const Footer = () => {
   return (
     <footer className="bg-[#0B2E33] text-white py-10">
@@ -8,7 +10,7 @@ const Footer = () => {
         {/* Column 1: Logo & Vision */}
         <div className="space-y-4">
           <img 
-            src = "../mass_artsandscience2/arts_images/images/logo.jpg" 
+            src = "/mass_artsandscience/arts_images/images/logo.jpg"
             alt="College Logo" 
             className="h-16" 
           />

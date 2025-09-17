@@ -4,7 +4,7 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const Event = () => {
   const [selectedEvent, setSelectedEvent] = useState(null);

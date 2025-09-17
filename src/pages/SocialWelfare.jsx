@@ -1,6 +1,6 @@
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience2"
+const BASE = "/mass_artsandscience"
 
 const SocialWelfare = () => {
   return (

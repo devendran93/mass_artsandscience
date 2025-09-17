@@ -1,6 +1,6 @@
 import React from "react";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const teachingStaff = [
   {
@@ -314,6 +314,12 @@ const teachingStaff = [
     image: "Ishwarya_N.jpg",
     designation: "Asst. Prof. of BBA",
     qualification: "B.A (English)., MBA.,",
+  },
+  {
+    name: "Ms. S. Nancy Sapthika",
+    image: "Nancy.jpg",
+    designation: "Asst. Prof. of Chemistry",
+    qualification: "M.Sc (Chemistry).,",
   },
   {
     name: "Mr. M. Pakkirisamy",

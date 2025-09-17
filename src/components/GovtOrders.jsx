@@ -4,22 +4,22 @@ import { motion as Motion} from "framer-motion";
 import { FaFilePdf } from "react-icons/fa";
 
 const pdfFiles = [
-  { name: "Government Order", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/gvtapproval.pdf" },
-  { name: "Affiliation 2005", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/first provisional 2005.pdf" },
-  { name: "Permanent Affiliation", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/permanent.pdf" },
-  { name: "M.Phil Approval", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/mphil.pdf" },
-  { name: "P.hD Approval", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/phd.pdf" },
-  { name: "Affiliation 2023-24", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/extension affiliation 2023-2024.pdf" },
-  { name: "Affiliation 2024-25", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/Affiliation_2024-2025.pdf" },
-  { name: "M.Com Affiliation", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/mcom.pdf" },
-  { name: "D.M.L.T", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/dmlt.pdf" },
-  { name: "UGC 2f and 12B", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/2f12b.pdf" },
-  { name: "MCA - Govt Order", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/mca.pdf" },
-  { name: "MCA - Affiliation 2023-24", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
-  { name: "MCA - Affiliation 2024-25", file:  "../mass_artsandscience2/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025 (MCA).pdf" },
-  { name: "MBA - Govt Order", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/mba.pdf" },
-  { name: "MBA - Affiliation 2023-24", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
-  { name: "MBA - Affiliation 2024-25", file: "../mass_artsandscience2/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025(MBA).pdf" },
+  { name: "Government Order", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/gvtapproval.pdf" },
+  { name: "Affiliation 2005", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/first provisional 2005.pdf" },
+  { name: "Permanent Affiliation", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/permanent.pdf" },
+  { name: "M.Phil Approval", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/mphil.pdf" },
+  { name: "P.hD Approval", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/phd.pdf" },
+  { name: "Affiliation 2023-24", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/extension affiliation 2023-2024.pdf" },
+  { name: "Affiliation 2024-25", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/Affiliation_2024-2025.pdf" },
+  { name: "M.Com Affiliation", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/mcom.pdf" },
+  { name: "D.M.L.T", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/dmlt.pdf" },
+  { name: "UGC 2f and 12B", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/2f12b.pdf" },
+  { name: "MCA - Govt Order", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/mca.pdf" },
+  { name: "MCA - Affiliation 2023-24", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/EOA_Report 23-24 MCA.pdf" },
+  { name: "MCA - Affiliation 2024-25", file:  "../mass_artsandscience/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025 (MCA).pdf" },
+  { name: "MBA - Govt Order", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/mba.pdf" },
+  { name: "MBA - Affiliation 2023-24", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/EOA_Report 23-24 MBA.pdf" },
+  { name: "MBA - Affiliation 2024-25", file: "../mass_artsandscience/arts_images/pdf/Govt Orders/EOA REPORT 2024-2025(MBA).pdf" },
 ];
 
 export default function GovernmentOrders() {

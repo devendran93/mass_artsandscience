@@ -1,4 +1,4 @@
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const Cafeteria = () => {
   return (

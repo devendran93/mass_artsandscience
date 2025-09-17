@@ -9,19 +9,20 @@ import {
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
-  { name: "Dr. Devika. K", position: "Asst. Prof.  & HOD-i/c ", qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education), Ph.D.," },
+  { name: "Dr. Devika. K", position: "HOD of Chemistry ", qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education) , Ph.D.," },
+  { name: "Ms. Nancy Sapthika. S", position: "Asst. Prof. of Chemistry ", qualification: "M.Sc (Chemistry).," },
 ];
 
 const MscChemistry = () => {
@@ -250,7 +251,6 @@ const MscChemistry = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
                       key={idx}

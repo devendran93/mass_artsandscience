@@ -8,14 +8,14 @@ import { Autoplay, Pagination } from "swiper/modules";
 const newsData = [
   {
     id: 1,
-    image: "../mass_artsandscience2/arts_images/flex/flex1.jpg",
+    image: "../mass_artsandscience/arts_images/flex/flex1.jpg",
     title: "முதலாம் ஆண்டு இளங்கலை மாணவர்கள் அறிமுக விழா",
     content: "சிறப்பு விருந்தினர் - சுவாமி வமூர்த்தினர் அவர்கள், ஸ்ரீ ராமகிருஷ்ணா மடம் தஞ்சாவூர்",
     fullContent: "முதலாம் ஆண்டு இளங்கலை மாணவர்கள் அறிமுக விழா, சிறப்பு விருந்தினர் - சுவாமி வமூர்த்தினர் அவர்கள், ஸ்ரீ ராமகிருஷ்ணா மடம் தஞ்சாவூர்"
   },
   {
     id: 2,
-    image: "../mass_artsandscience2/arts_images/flex/flex2.jpg",
+    image: "../mass_artsandscience/arts_images/flex/flex2.jpg",
     title: "முதலாம் ஆண்டு முதுகலை மாணவர்கள் அறிமுக விழா",
     content: "சிறப்பு விருந்தினர் - சு. ராஜ்குமார் அவர்கள், கணித பட்டதாரி ஆசிரியர், ஊராட்சி ஒன்றிய நடுநிலைப்பள்ளி, சிவபுரம்.",
     fullContent: "முதலாம் ஆண்டு முதுகலை மாணவர்கள் அறிமுக விழா, சிறப்பு விருந்தினர் - சு. ராஜ்குமார் அவர்கள், கணித பட்டதாரி ஆசிரியர், ஊராட்சி ஒன்றிய நடுநிலைப்பள்ளி, சிவபுரம்."

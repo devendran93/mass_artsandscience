@@ -35,22 +35,22 @@ const Amenities = () => {
     {
       title: "Library",
       description: "A comfortable atmosphere for students to sit and concentrate.",
-      image: "../mass_artsandscience2/arts_images/images/amenities/library.jpg",
+      image: "../mass_artsandscience/arts_images/images/amenities/library.jpg",
     },
     {
       title: "Auditorium",
       description: "Our college provides hi-tech auditorium facilities.",
-      image: "../mass_artsandscience2/arts_images/images/amenities/auditorium.jpg",
+      image: "../mass_artsandscience/arts_images/images/amenities/auditorium.jpg",
     },
     {
       title: "Transportation",
       description: "Reliable transport ensures students reach on time.",
-      image: "../mass_artsandscience2/arts_images/images/amenities/bus.jpg",
+      image: "../mass_artsandscience/arts_images/images/amenities/bus.jpg",
     },
     {
       title: "Canteen",
       description: "A variety of hygienic food and snacks are available.",
-      image: "../mass_artsandscience2/arts_images/images/amenities/canteen.jpg",
+      image: "../mass_artsandscience/arts_images/images/amenities/canteen.jpg",
     },
   ];
 

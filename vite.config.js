@@ -4,7 +4,7 @@ import path from 'path';
 
 export default defineConfig({
   plugins: [react()],
-  base: "/mass_artsandscience2",
+  base: "/mass_artsandscience",
   resolve: {
     alias: {
       '@components': '/src/components',

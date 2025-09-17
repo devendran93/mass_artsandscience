@@ -4,7 +4,7 @@ import FsLightbox from "fslightbox-react";
 import { motion as Motion } from "framer-motion";
 
 // Example image and video arrays
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const images = [
   "/arts_images/gallery/images/1.jpg",

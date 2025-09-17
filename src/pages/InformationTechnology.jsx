@@ -9,17 +9,16 @@ import {
   BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
-  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
-
 
 const staffData = [
 { name: "Mr. Thamaraiselvan. A", position: "HOD Incharge / AI and IT", qualification: "MCA., M.Phil." },,
@@ -276,7 +275,6 @@ const InformationTechnology = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
                       key={idx}

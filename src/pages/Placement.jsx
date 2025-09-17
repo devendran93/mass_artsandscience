@@ -1,6 +1,6 @@
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const companies = [
   { imgSrc: "/arts_images/images/recruiters/tata.png" },

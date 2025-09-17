@@ -7,7 +7,7 @@ import {
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },

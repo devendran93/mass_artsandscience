@@ -4,18 +4,18 @@ import {
   UserGroupIcon,
   BookOpenIcon,
   AcademicCapIcon,
-  BuildingOffice2Icon,
+  BuildingOfficeIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
+  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
-  { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "facilities", label: "Facilities", icon: BuildingOffice2Icon },
+  { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
@@ -151,7 +151,6 @@ const PhdManagement = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
-                    "Canteen with hygienic food & snack items at nominal rates.",
                   ].map((item, idx) => (
                     <div
                       key={idx}

@@ -1,5 +1,6 @@
 import React from "react";
 
+
 const Banner = () => {
   return (
 
@@ -7,8 +8,8 @@ const Banner = () => {
 
       {/* Left: College Logo */}
       <div className="flex-shrink-0 mr-1">
-        <img 
-          src="../mass_artsandscience2/arts_images/images/logo/arts.png" 
+        <img
+          src="/mass_artsandscience/arts_images/images/logo/arts.png"
           alt="College Logo" 
           className="h-32 w-32 object-cover" 
         />
@@ -36,7 +37,7 @@ const Banner = () => {
       {/* Right: Admission Open Logo */}
       <div className="flex-shrink-0 ml-2">
         <img 
-          src="../mass_artsandscience2/arts_images/images/logo/admission.png" 
+          src="/mass_artsandscience/arts_images/images/logo/admission.png" 
           alt="Admission Open" 
           className="h-32 w-32 object-cover" 
         />

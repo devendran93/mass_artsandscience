@@ -81,7 +81,7 @@ const App = () => {
   if (loading) return <Loader />;
 
   return (
-    <Router basename="/mass_artsandscience2">
+    <Router basename="/mass_artsandscience">
       <ScrollToTop />
       <ScrollToTopButton />
       <Topbar />

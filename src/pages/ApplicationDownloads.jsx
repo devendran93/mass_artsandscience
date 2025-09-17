@@ -1,6 +1,6 @@
 import { FaFilePdf, FaEye, FaArrowDown } from 'react-icons/fa';
 
-const BASE = "/mass_artsandscience2";  // for path of pdf
+const BASE = "/mass_artsandscience";  // for path of pdf
 
 const files = [
     { name: 'Information Brochure', path: '/arts_images/pdf/application/brochure.pdf' },

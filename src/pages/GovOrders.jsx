@@ -1,7 +1,7 @@
 import { motion as Motion } from "framer-motion";
 import { FaFilePdf } from "react-icons/fa";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const approvalOrders = [
   { id: 1, name: "GOVT. Order", link: "/arts_images/pdf/Govt Orders/gvtapproval.pdf" },

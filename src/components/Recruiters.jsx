@@ -2,13 +2,13 @@ import { useState } from "react";
 import { motion as Motion } from "framer-motion";
 
 const recruiters = [
-  { name: "TCS", logo: "../mass_artsandscience2/arts_images/images/recruiters/tcs.png" },
-  { name: "TATA", logo: "../mass_artsandscience2/arts_images/images/recruiters/tata.png" },
-  { name: "WIPRO", logo: "../mass_artsandscience2/arts_images/images/recruiters/wipro.png" },
-  { name: "NIVEN", logo: "../mass_artsandscience2/arts_images/images/recruiters/niven.png" },
-  { name: "SBI", logo: "../mass_artsandscience2/arts_images/images/recruiters/sbi.png" },
-  { name: "SIFY", logo: "../mass_artsandscience2/arts_images/images/recruiters/sify.png" },
-  { name: "ZOHO", logo: "../mass_artsandscience2/arts_images/images/recruiters/zoho.png" },
+  { name: "TCS", logo: "../mass_artsandscience/arts_images/images/recruiters/tcs.png" },
+  { name: "TATA", logo: "../mass_artsandscience/arts_images/images/recruiters/tata.png" },
+  { name: "WIPRO", logo: "../mass_artsandscience/arts_images/images/recruiters/wipro.png" },
+  { name: "NIVEN", logo: "../mass_artsandscience/arts_images/images/recruiters/niven.png" },
+  { name: "SBI", logo: "../mass_artsandscience/arts_images/images/recruiters/sbi.png" },
+  { name: "SIFY", logo: "../mass_artsandscience/arts_images/images/recruiters/sify.png" },
+  { name: "ZOHO", logo: "../mass_artsandscience/arts_images/images/recruiters/zoho.png" },
 ];
 
 const Recruiters = () => {

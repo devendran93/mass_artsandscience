@@ -7,7 +7,7 @@ import { Menu, X, ChevronDown, ChevronRight } from 'lucide-react';
 import { FaHome } from "react-icons/fa";
 import { Link, useLocation } from 'react-router-dom';
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -66,7 +66,6 @@ export default function Navbar() {
           >
             Academics <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
-
             <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible  transition duration-300 p-2 min-w-[200px] z-20">
               <Link to="/academics/courselist" className="block px-4 py-2 hover:bg-[#B8E3E9]">Course</Link>
               <Link to="/academics/fees-structure" className="block px-4 py-2 hover:bg-[#B8E3E9]">Fees Structure</Link>
@@ -259,7 +258,6 @@ export default function Navbar() {
           */}
 
         </div>
-
         <button className="md:hidden mr-3 bg-white" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <X /> : <Menu />}
         </button>

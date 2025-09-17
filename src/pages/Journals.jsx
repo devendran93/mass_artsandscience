@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { BookOpen, Search, X, ChevronRight, Users, Bookmark, Calendar, FileText } from 'lucide-react';
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 const Journals = () => {
   const [searchQuery, setSearchQuery] = useState('');

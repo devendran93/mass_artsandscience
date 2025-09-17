@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 // COMMITTE DETAILS
 const committees = [

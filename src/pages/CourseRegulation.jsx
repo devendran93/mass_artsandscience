@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const BASE = "/mass_artsandscience2";
+const BASE = "/mass_artsandscience";
 
 export default function CourseRegulation() {
     const [activeTab, setActiveTab] = useState('UG');
