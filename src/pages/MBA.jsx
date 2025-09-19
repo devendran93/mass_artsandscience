@@ -41,6 +41,9 @@ const MBA = () => {
               The Department of Management Studies is a hub of excellence, fostering intellectual growth and professional development. It emphasizes holistic education by integrating core management principles with emerging trends in business and technology. The department aims to create leaders who are not only skilled managers but also socially responsible and ethically driven individuals.
             </p>
             <p className="font-medium text-gray-700 mb-3 text-justify">
+              This course was approved by AICTE and TANCET Exam Code - 467.
+            </p>
+            <p className="font-medium text-gray-700 mb-3 text-justify">
               Our curriculum is carefully designed to meet the demands of the ever-evolving corporate world. It blends classroom learning with experiential exposure through seminars, workshops, case discussions, and internships. Students gain insights into areas such as marketing, finance, human resource management, operations, entrepreneurship, and business analytics, equipping them to handle complex business challenges with confidence.
             </p>
             <p className="font-medium text-gray-700 mb-3 text-justify">

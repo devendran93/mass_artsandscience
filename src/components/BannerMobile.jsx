@@ -1,5 +1,4 @@
 
-const BASE = "/mass_artsandscience"
 
 export default function BannerMobile() {
   return (
@@ -7,7 +6,7 @@ export default function BannerMobile() {
       
       {/* ✅ Show this banner image only on mobile */}
       <img
-        src={`${BASE}/arts_images/images/logo/logo1.jpg}`}
+        src="/mass_artsandscience/arts_images/images/logo/logo1.jpg"
         alt="Mobile Banner"
         className="block md:hidden w-full h-auto rounded-lg"
       />

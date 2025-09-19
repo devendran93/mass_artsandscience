@@ -42,6 +42,9 @@ const MCA = () => {
               The Department of Computer Science, a prominent unit of <strong>MASS College of Arts & Science</strong>, was established in <strong>2005</strong> with a mission to provide quality education and cutting-edge research opportunities in the fast-evolving domain of computing. Recognized and approved by <strong>AICTE</strong>, the department has grown into a center of academic excellence, blending theoretical knowledge with practical exposure.
               In <strong>2008</strong>, the Department introduced a three-year <strong>Postgraduate Program in Computer Applications (M.C.A.)</strong>, designed to equip students with advanced skills in software design, development, and management. Further strengthening its academic profile, the Department was elevated as a <strong>Research Centre by Bharathidasan University in 2014</strong>, enabling scholars to pursue <strong>Ph.D. programs in Computer Studies</strong>. The emphasis is on fostering ethical, impactful, and innovative research aligned with global standards.
             </p>
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              This course was approved by AICTE and TANCET Exam Code - 465.
+            </p>
 
             <p className="font-medium text-gray-700 mb-3 text-justify">
               The field of Computer Science remains vast and dynamic, spanning hardware and software design, artificial intelligence, data science, networking, cybersecurity, cloud computing, and application development. Graduates and researchers from the Department are well-prepared for careers in software industries, research organizations, education, finance, communication, transportation, and managerial roles in the IT sector.

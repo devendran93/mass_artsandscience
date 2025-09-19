@@ -67,7 +67,6 @@ const Defence = () => {
                   <li>M.A. International Relations</li>
                   <li>M.A. Political Science</li>
                   <li>M.A. Public Administration</li>
-                  <li>B.Ed.</li>
                   <li>MBA in Defence Management or Public Services</li>
                   <li>M.Phil. / Ph.D. in Defence Studies or Strategic Affairs</li>
                   <li>PG Diploma in Security Studies / National Security</li>

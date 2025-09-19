@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://masscollege.in/mass-artsandscience2",
+  "homepage": "https://masscollege.in/mass-artsandscience",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -88,7 +88,6 @@ const Commerce = () => {
                   <li>ICWA</li>
                   <li>CA</li>
                   <li>Associates of Company Secretary (ACS)</li>
-                  <li>B.Ed</li>
                   <li>Charted Financial Analyst (CFA)</li>
                 </ul>
               </div>
