@@ -232,9 +232,9 @@ export default function Navbar() {
             Colleges <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
             <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="#" className="block px-4 py-2 hover:bg-[#B8E3E9]">Polytechnic</Link>
-              <Link to="#" className="block px-4 py-2 hover:bg-[#B8E3E9]">Education</Link>
-              <Link to="#" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
+              <Link to="https://masscollege.in" className="block px-4 py-2 hover:bg-[#B8E3E9]">Polytechnic</Link>
+              <Link to="https://masscollege.in" className="block px-4 py-2 hover:bg-[#B8E3E9]">Education</Link>
+              <Link to="https://masscollege.in/bscbed" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
             </div>
           </div>
 
@@ -540,9 +540,9 @@ export default function Navbar() {
                       className="overflow-hidden text-sm text-black pl-2"
                     >
 
-                      <Link to="#" className="block bg-[#B8E3E9] px-2 py-2">Polytechnic</Link>
-                      <Link to="#" className="block bg-[#B8E3E9] px-2 py-2">Education</Link>
-                      <Link to="#" className="block bg-[#B8E3E9] px-2 py-2">B.Sc., B.Ed.,</Link>
+                      <Link to="https://masscollege.in" className="block bg-[#B8E3E9] px-2 py-2">Polytechnic</Link>
+                      <Link to="https://masscollege.in" className="block bg-[#B8E3E9] px-2 py-2">Education</Link>
+                      <Link to="https://masscollege.in/bscbed" className="block bg-[#B8E3E9] px-2 py-2">B.Sc., B.Ed.,</Link>
                     </Motion.div>
                   )}
                 </AnimatePresence>  
