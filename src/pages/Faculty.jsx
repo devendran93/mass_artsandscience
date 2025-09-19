@@ -271,7 +271,7 @@ const teachingStaff = [
     name: "Mrs. R. Keerthiga",
     image: "Keerthiga_R.jpg",
     designation: "Asst. Prof. of Life Science",
-    qualification: "M.Sc., NET",
+    qualification: "M.Sc., NET(ICAR)",
   },
   {
     name: "Mrs. S. Geetha",
