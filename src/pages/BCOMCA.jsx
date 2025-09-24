@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -27,7 +27,7 @@ const staffData = [
 ];
 
 const BCOMCA = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -36,11 +36,11 @@ const BCOMCA = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 text-justify font-medium">
-              Sharp minds are at work at the School of Commerce, where students learn the latest trends in business, commerce and entrepreneurship. The faculty's enthusiasm to impart quality education is reflected in the student's inclination for perfection. The scholarly faculty team guides students at every step, motivating them to become worthy managers and administrators in the field. They engage in various forums to constantly upgrade their own skills and to ensure the students are well prepared to succeed.
+              Commerce with Computer Applications course offers a program of study to meet the significant increase in demand for Computer Professionals with an accounting background. Providing both the technical Skills for Computer Applications, Accounting and Business skills of a Commerce degree, It enhances student's knowledge of both the business and the IT Sectors, and gives them considerable flexibility in career choice. This course educates students to design and build e-commerce and e-business systems and to develop their understanding of current trends in this rapidly- evolving new technology.           
             </p>
-            <p className="text-gray-700 mb-3 text-justify font-medium">
-              The three year UG degree program and the two year PG degree program lay stress on vital subjects like accounting, taxation, computer application, banking, managerial economics, business law, e - commerce, e - banking, statistics and tally. Aside from the general three year B.Com degree, the department also offers the degree in specialized areas such as Corporate Secretaryship, Bank Management, Marketing Management and Accounting and Finance.
-            </p>
+           <p className="text-gray-700 mb-3 text-justify font-medium">
+              This course specifically focuses on educating students to design websites, build e-commerce, e-business systems and also develops their understanding in current trends. It also intensely aids the students to explore in related fields such as law, economics and management.
+           </p>
           </>
         );
 
@@ -237,7 +237,7 @@ const BCOMCA = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Commerce Computer Application
+          Department of Commerce (Computer Application)
         </h1>
 
         <div className="flex flex-col md:flex-row">

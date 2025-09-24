@@ -35,6 +35,9 @@ const coursesData = {
     { degree: 'Ph.D', category: 'Computer Science', intake: '-'},
     { degree: 'Ph.D', category: 'Management', intake: '-'},
   ],
+  Diploma: [
+    { degree: 'Diploma', category: 'Medical Laboratory Technology', intake: '-' },
+  ],
 };
 
 const Courses = () => {

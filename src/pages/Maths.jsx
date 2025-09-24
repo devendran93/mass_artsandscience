@@ -11,9 +11,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
@@ -24,7 +24,7 @@ const staffData = [
 ];
 
 const Maths = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -33,11 +33,10 @@ const Maths = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium text-justify">
-              The department strives to create an atmosphere of learning to enable the students to develop sound cognitive and problem solving skills. The goal is to promote perseverance to achieve strong numerical maturity geared to meet the career prospects available due to ICT revolution. To sensitise the students to discharge the duties in real life with honesty and social integrity.
+              The Department of Mathematics is committed to excellence in teaching, learning, and research in pure and applied mathematics. The department provides a strong foundation in analytical thinking, logical reasoning, and problem-solving skills, which are essential for academic, research, and professional success.            
             </p>
             <p className="text-gray-700 mb-3 font-medium text-justify">
-              To inculcate quantitative and analytical skills so as to develop strong logical reasoning by stimulating human curiosity and to empower rural women with sound analytical and reasoning to face head on the highly competitive world. the department organizes workshops, State / National / International Conferences as well as a Scholar in Residence Programme to update and share knowledge on recent advances in Mathematics.
-              The Department also has a varied collection of Text books and Reference books which are lent to the students for their reference. The Department has a LCD projector which is used for class room teaching and Mathematics Association activities.
+              Our faculty members are dedicated to nurturing curiosity and creativity among students while encouraging them to pursue higher studies and research in mathematics and interdisciplinary fields. The department also promotes applications of mathematics in computer science, statistics, data analytics, finance, and engineering.
             </p>
           </>
         );
@@ -213,7 +212,7 @@ const Maths = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Mathematics
+          PG Department of Mathematics
         </h1>
 
         <div className="flex flex-col md:flex-row">

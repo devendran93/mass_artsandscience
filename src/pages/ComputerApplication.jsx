@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -29,8 +29,8 @@ const staffData = [
 { name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
 ];
 
-const MCA = () => {
-  const [activeTab, setActiveTab] = useState("about");
+const ComputerApplication = () => {
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -39,20 +39,10 @@ const MCA = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="font-medium text-gray-700 mb-3 text-justify">
-              The Department of Computer Science, a prominent unit of <strong>MASS College of Arts & Science</strong>, was established in <strong>2005</strong> with a mission to provide quality education and cutting-edge research opportunities in the fast-evolving domain of computing. Recognized and approved by <strong>AICTE</strong>, the department has grown into a center of academic excellence, blending theoretical knowledge with practical exposure.
-              In <strong>2008</strong>, the Department introduced a three-year <strong>Postgraduate Program in Computer Applications (M.C.A.)</strong>, designed to equip students with advanced skills in software design, development, and management. Further strengthening its academic profile, the Department was elevated as a <strong>Research Centre by Bharathidasan University in 2014</strong>, enabling scholars to pursue <strong>Ph.D. programs in Computer Studies</strong>. The emphasis is on fostering ethical, impactful, and innovative research aligned with global standards.
+              This program offers a platform for students to gain knowledge and skills in the field of computer applications and software development. It prepares them for a career in the IT industry, where demand for skilled professionals continues to grow. It’s important to note that specific program structures, courses offered, and admission requirements may vary across universities. It is advisable to research and review the curriculum and offerings of different institutions to choose the BCA program that aligns with your career goals and interests.
             </p>
             <p className="font-medium text-gray-700 mb-3 text-justify">
               This course was approved by AICTE and TANCET Exam Code - 465.
-            </p>
-
-            <p className="font-medium text-gray-700 mb-3 text-justify">
-              The field of Computer Science remains vast and dynamic, spanning hardware and software design, artificial intelligence, data science, networking, cybersecurity, cloud computing, and application development. Graduates and researchers from the Department are well-prepared for careers in software industries, research organizations, education, finance, communication, transportation, and managerial roles in the IT sector.
-              The Department is equipped with <strong>state-of-the-art laboratories</strong> for Programming, Communication, and Research activities. A modern <strong>Seminar Hall with LCD projector</strong>, high-speed internet, and a <strong>Wi-Fi-enabled digital campus</strong> provide students with a conducive environment for collaborative learning and innovation. Continuous workshops, guest lectures, hackathons, and industry collaborations enrich the academic ecosystem, ensuring students are industry-ready.
-            </p>
-
-            <p className="font-medium text-gray-700 text-justify">
-              With a vision to develop technically skilled, research-oriented, and socially responsible professionals, the Department of Computer Science continues to be a strong pillar of MASS College of Arts & Science, shaping the future of technology and innovation.
             </p>
           </>
         );
@@ -71,7 +61,7 @@ const MCA = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>BCA (Computer Application)</li>
+                    <li>BCA., (Computer Application)</li>
                   </ul>
                 </div>
 
@@ -81,7 +71,7 @@ const MCA = () => {
                     <i className="fas fa-user-tie"></i> PG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>MCA (Computer Application)</li>
+                    <li>MCA., (Computer Application)</li>
                   </ul>
                 </div>
               </div>
@@ -250,9 +240,7 @@ const MCA = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
               <p className="text-gray-700 font-medium text-justify">
-                To fabricate world-class professionals who have outstanding analytical skills, communication skills,
-                team building spirit, and the talent to work in a cross-cultural environment. To turn out quality IT
-                professionals who can autonomously design, develop, and realize computer applications.
+                To be a premier institution in producing highly skilled and proficient IT professionals who are well-equipped with technical expertise, critical thinking abilities, and ethical values, making significant contributions to the field of computer applications. Our vision is to nurture a dynamic learning environment that fosters creativity, critical thinking, and technical excellence. We aim to produce graduates who are not only skilled engineers but also visionary problem-solvers ready to shape the future.
               </p>
             </div>
 
@@ -260,10 +248,7 @@ const MCA = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700 font-medium text-justify">
-                The Department of Computer Science hunts for functioning through compassion with competence and
-                novelty to attain outstanding standards of quality education by keeping pace with rapidly changing
-                technologies and build manpower of international standards with potential of accepting innovative
-                challenges.
+                Our mission is to provide a transformative educational experience that equips students with technical expertise, critical thinking skills, and a passion for innovation. We foster an inclusive community of learners, emphasizing hands-on learning, interdisciplinary collaboration, and ethical leadership. Through cutting-edge research and industry partnerships, we aim to address global challenges and contribute to societal progress.
               </p>
             </div>
           </>
@@ -366,4 +351,4 @@ const MCA = () => {
   );
 };
 
-export default MCA;
+export default ComputerApplication;

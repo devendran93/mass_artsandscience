@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -30,7 +30,7 @@ const staffData = [
 ];
 
 const Commerce = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -39,10 +39,9 @@ const Commerce = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 text-justify font-medium">
-              Sharp minds are at work at the School of Commerce, where students learn the latest trends in business, commerce and entrepreneurship. The faculty's enthusiasm to impart quality education is reflected in the student's inclination for perfection. The scholarly faculty team guides students at every step, motivating them to become worthy managers and administrators in the field. They engage in various forums to constantly upgrade their own skills and to ensure the students are well prepared to succeed.
-            </p>
+              The Department of Commerce is one of the renowned departments in the MASS Arts and Science College which caters holistic commerce education to the students from all the strata of the society. The prime objectives of the Department are to train the students with knowledge and skills in the domain of commerce, instil values, find unique hidden talents and provide them an opportunity to realize their full potential. Keeping these lofty ideals in mind, the department grooms the students to meet the demands of ever-changing global employment market and entrepreneurial ventures. The motto is to achieve professional excellence while being socially responsible and proud citizens of India.           </p>
             <p className="text-gray-700 mb-3 text-justify font-medium">
-              The three year UG degree program and the two year PG degree program lay stress on vital subjects like accounting, taxation, computer application, banking, managerial economics, business law, e - commerce, e - banking, statistics and tally. Aside from the general three year B.Com degree, the department also offers the degree in specialized areas such as Corporate Secretaryship, Bank Management, Marketing Management and Accounting and Finance.
+              The department is academically well-qualified and experienced faculty members. The faculty members have been consistently involving themselves in publishing books, research papers in the reputed peer-reviewed journals and participating in various national and international seminars and conferences to keep them updated on current trends in commerce which ultimately benefits the students. To make our students versatile and employable, the department regularly conducts guest lectures, industrial visits, internship training,apprenticeship training andpersonality enhancement programmes.            
             </p>
           </>
         );
@@ -274,7 +273,7 @@ const Commerce = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Commerce
+          PG Department of Commerce
         </h1>
 
         <div className="flex flex-col md:flex-row">

@@ -5,16 +5,16 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
-  LightBulbIcon,
   BuildingOfficeIcon,
+  LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -30,7 +30,8 @@ const staffData = [
 { name: "Dr. Bathmapriya. L", position: "DMLT", qualification: "M.Sc., M.Phil., Ph.D.," },
 ];
 
-const BioChemistry = () => {
+
+const LifeSciences = () => {
   const [activeTab, setActiveTab] = useState("about");
 
   const getContent = () => {
@@ -40,16 +41,11 @@ const BioChemistry = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium text-justify">
-              The aim of the Department of Life Science is to impart quality education to students, prepare them for new research challenges and to encourage the kind of technology which works towards the betterment of society.
-              The department ensures that students who have completed the course have the necessary skills to enter the Biotechnology job sector. The courses offered include Molecular Biology, Industrial Microbiology and Plant Biotechnology - all of which can be applied to the fields of agriculture and animal / marine technology - as well as Medical Biotechnology, which has tremendous potential for drug development.
-              The department has a well-equipped laboratory with modern equipment. which enables the students to carry out basic research activities under the guidance of the faculty The lab provides the students with an ideal platform for inter-disciplinary research and facilitates interaction between faculty and students.
-              The three-month Research Project, taken up in the final semester under the guidance of the faculty, enables the students to put their knowledge to use and to hone their analytical and reasoning skills.
-            </p>
+              The Department of Life Sciences is dedicated to excellence in teaching and research across diverse fields of biological sciences. The department provides a strong foundation in the fundamentals of life processes, while also focusing on modern developments in biotechnology, microbiology, and biochemistry. With well-equipped laboratories, experienced faculty members, and active research programs, the department nurtures students to become skilled professionals, researchers, and innovators.
+           </p>
             <p className="text-gray-700 mb-3 font-medium text-justify">
-              The Dissertation and viva voce pave the way for future doctoral research. The department regularly organizes guest lectures by eminent scientists from Research Institutes to provide exposure in research areas. Field visits to Industrial and Research Institutes are regularly arranged.
-              Students present papers to their fellow students as part of the activities of the departmental Journal Club. Students also attend intercollegiate seminars where they present papers and posters.
+              The department regularly organizes seminars, workshops, and training programs to bridge the gap between academic knowledge and industry needs. Students are also encouraged to participate in research projects, publications, and higher studies.           
             </p>
-
           </>
         );
 
@@ -67,36 +63,47 @@ const BioChemistry = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
+                    <li>B.Sc., (Bio-Technology)</li>
+                    <li>B.Sc., (Microbiology)</li>
                     <li>B.Sc., (Bio-Chemistry)</li>
                   </ul>
                 </div>
 
-              </div>
-
-              {/* Job Opportunities */}
-              <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Sc. in Clinical Biochemistry / Forensic Science / Genetics</li>
-                  <li>M.Tech in Biotechnology or Bioinformatics</li>
-                  <li>MBA in Healthcare / Hospital / Pharma Management</li>
-                  <li>Ph.D. in Biochemistry / Biomedical / Life Sciences</li>
-                </ul>
+                {/* PG Courses */}
+                <div className="bg-white border-l-4 border-emerald-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
+                  <h3 className="text-xl font-semibold text-emerald-700 flex items-center gap-2 mb-2">
+                    <i className="fas fa-user-tie"></i> PG Courses
+                  </h3>
+                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
+                    <li>M.Sc., (Bio-Technology)</li>
+                    <li>M.Sc., (Microbiology)</li>
+                  </ul>
+                </div>
               </div>
 
               {/* Higher Studies */}
               <div className="mt-8">
-                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i>Job Opportunities
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Biochemist in Pharma or Food Industry</li>
-                  <li>Clinical Lab Technician / Analyst</li>
-                  <li>Research Assistant in Biomedical or Agricultural Research</li>
-                  <li>Quality Control / Quality Assurance Officer</li>
-                  <li>Biomedical Data Analyst</li>
+                  <li>M.Sc. in Biochemistry, Biotechnology, Microbiology, Environmental Science, Molecular Biology, Genetics, Food Science, Bioinformatics, etc.</li>
+                  <li>Specialized research in areas like Cancer Biology, Immunology, Plant Biotechnology, Genetic Engineering, Industrial Microbiology, and Environmental Biotechnology.</li>
+                  <li>M.Tech. in Biotechnology, M.Pharm., MBA in Healthcare/Pharma Management, Clinical Research, Forensic Science, etc.</li>
+                </ul>
+              </div>
+
+              {/* Job Opportunities */}
+              <div className="mt-10">
+                <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
+                  <i className="fas fa-briefcase"></i> Job Opportunities
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>Genetic Engineer</li>
+                  <li>Medical Coding Specialist</li>
+                  <li>Pharma Quality Analyst</li>
+                  <li>Lab Technician in Hospitals or Diagnostic Labs</li>
+                  <li>Research Associate / Scientist in R&D Labs</li>
                 </ul>
               </div>
             </>
@@ -201,7 +208,7 @@ const BioChemistry = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/currenttrends1.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/currenttreends.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Current Trends in Research and Entrepreneurship</h3>
                   <p className="text-gray-600 text-sm mt-1">18 July 2024</p>
@@ -274,8 +281,13 @@ const BioChemistry = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="font-semibold text-gray-700 text-justify">
-                To create a vibrant academic and research environment that advances the frontiers of chemistry and interdisciplinary sciences, equipping learners with knowledge and innovation for a better future.
+              <p className="text-gray-700">
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium text-justify">
+                  <li>To emerge as a premier hub of excellence in life sciences, inspiring innovation, discovery, and sustainable solutions for the benefit of humanity.</li>
+                  <li>To cultivate globally competent graduates and researchers who contribute to advancements in health, agriculture, industry, and environmental conservation.</li>
+                  <li>To foster interdisciplinary learning and research that bridges traditional biological sciences with cutting-edge technologies.</li>
+                  <li>To be recognized as a leader in life sciences education and research, driving societal progress through knowledge, innovation, and collaboration.</li>
+                </ul>
               </p>
             </div>
 
@@ -283,11 +295,12 @@ const BioChemistry = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
               <p className="text-gray-700">
-                <ul className="list-disc list-inside text-gray-700 mb-3 space-y-1 font-medium">
-                  <li>Deliver transformative education in chemical sciences.</li>
-                  <li>Strengthen partnerships with industry and global research institutions.</li>
-                  <li>Foster a culture of innovation and lifelong learning through alumni and expert engagement.</li>
-                  <li>Empower faculty and students to collaboratively address the scientific and technological needs of society.</li>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium text-justify">
+                  <li>To provide quality education in biochemistry, biotechnology, microbiology and allied fields of life sciences.</li>
+                  <li>To develop skilled graduates and postgraduates with strong research aptitude and ethical values.</li>
+                  <li>To promote innovative research addressing health, agriculture, industry, and environmental challenges.</li>
+                  <li>To collaborate with industries, research institutions, and communities for knowledge sharing and application.</li>
+                  <li>To nurture curiosity, critical thinking, and lifelong learning among students.</li>
                 </ul>
               </p>
             </div>
@@ -344,7 +357,7 @@ const BioChemistry = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Bio-Chemistry
+          PG Department of Life Sciences
         </h1>
 
         <div className="flex flex-col md:flex-row">
@@ -391,4 +404,4 @@ const BioChemistry = () => {
   );
 };
 
-export default BioChemistry;
+export default LifeSciences;

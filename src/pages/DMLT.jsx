@@ -5,51 +5,38 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   CalendarDaysIcon,
-  BuildingOfficeIcon,
   LightBulbIcon,
+  BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
-{ name: "Dr. Mathialagan. R", position: "Asst. Prof. & HOD-i/c", qualification: "B.Ed., M.Sc., M.Phil., Ph.D." },
-{ name: "Dr. Deepa. B", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil., Ph.D.," },
-{ name: "Dr. Indra. R", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil., Ph.D." },
-{ name: "Mrs. Keerthiga R", position: "Asst. Prof. of Life Science", qualification: "M.Sc., NET(ICAR)" },
-{ name: "Mrs. Geetha S", position: "Asst. Prof. of Life Science", qualification: "M.Sc., M.Phil." },
-{ name: "Mrs. Vinithra. G", position: "Asst. Prof. of Life Science", qualification: "M.Sc." },
-{ name: "Dr. Bathmapriya. L", position: "DMLT", qualification: "M.Sc., M.Phil., Ph.D.," },
+{ name: "Dr. L. Bathmapriya", position: "Asst. Prof. of DMLT", qualification: "M.Sc., M.Phil., Ph.D.," },
 ];
 
-const MicroBiology = () => {
-  const [activeTab, setActiveTab] = useState("about");
+const DMLT = () => {
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
       case "about":
         return (
           <>
-            <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
-            <p className="text-gray-700 mb-3 font-medium text-justify">
-              The aim of the Department of Life Science is to impart quality education to students, prepare them for new research challenges and to encourage the kind of technology which works towards the betterment of society.
-              The department ensures that students who have completed the course have the necessary skills to enter the Biotechnology job sector. The courses offered include Molecular Biology, Industrial Microbiology and Plant Biotechnology - all of which can be applied to the fields of agriculture and animal / marine technology - as well as Medical Biotechnology, which has tremendous potential for drug development.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium text-justify">
-              The department has a well-equipped laboratory with modern equipment. which enables the students to carry out basic research activities under the guidance of the faculty The lab provides the students with an ideal platform for inter-disciplinary research and facilitates interaction between faculty and students.
-              The three-month Research Project, taken up in the final semester under the guidance of the faculty, enables the students to put their knowledge to use and to hone their analytical and reasoning skills.
-              The Dissertation and viva voce pave the way for future doctoral research. The department regularly organizes guest lectures by eminent scientists from Research Institutes to provide exposure in research areas. Field visits to Industrial and Research Institutes are regularly arranged.
-            </p>
-            <p className="text-gray-700 mb-3 font-medium text-justify">
-              Students present papers to their fellow students as part of the activities of the departmental Journal Club. Students also attend intercollegiate seminars where they present papers and posters.
+            <h2 className="text-3xl font-semibold mb-4 text-sky-700">About the Department</h2>
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+            Diploma in Medical Laboratory Technology (DMLT) is a comprehensive program designed to equip individuals with the knowledge and skills necessary to work effectively in medical laboratories. This diploma course focuses on training students in various aspects of laboratory procedures, techniques, and instrumentation used in the diagnosis and treatment of diseases.      </p>
+            <p className="font-medium text-gray-700 mb-3 text-justify">
+              Throughout the program, students gain hands-on experience in laboratory settings, learning how to conduct various tests, analyze samples, and interpret results accurately. They are trained in areas such as clinical biochemistry, microbiology, haematology, immunology, and pathology, among others.The DMLT curriculum covers a wide range of topics, including laboratory safety protocols, quality control measures, and ethical considerations in healthcare. Students also learn about the latest advancements in medical technology and laboratory practices, ensuring they stay up-to-date with industry standards.
             </p>
           </>
         );
@@ -62,51 +49,42 @@ const MicroBiology = () => {
               </h2>
 
               <div className="grid md:grid-cols-3 gap-6">
-                {/* UG Courses */}
+                {/* UG Course */}
                 <div className="bg-white border-l-4 border-sky-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-sky-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-graduate"></i> UG Courses
+                  <h3 className="text-xl font-semibold text-sky-700 flex items-center gap-2">
+                    <i className="fas fa-user-graduate"></i> DIploma
                   </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>B.Sc., (Microbiology)</li>
-                  </ul>
+                  <ul className="list-disc list-inside ml-5 mt-2 text-gray-700 space-y-1 font-medium">
+                    <li>DMLT</li>
+                </ul>
                 </div>
 
-                {/* PG Courses */}
-                <div className="bg-white border-l-4 border-emerald-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
-                  <h3 className="text-xl font-semibold text-emerald-700 flex items-center gap-2 mb-2">
-                    <i className="fas fa-user-tie"></i> PG Courses
-                  </h3>
-                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>M.Sc., (Microbiology)</li>
-                  </ul>
-                </div>
+
+              </div>
+              
+              {/* Higher Studies */}
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2 ">
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
+                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
+                  <li>PG Diploma in Clinical Research, Molecular Diagnostics, or Forensic Science</li>
+                  <li>MBA in Hospital & Healthcare Management</li>
+                  <li>M.Phil. / Ph.D. in Life Sciences, Microbiology, Biochemistry, or Biotechnology</li>
+                  <li>MD in Pathology</li>
+                </ul>
               </div>
 
               {/* Job Opportunities */}
               <div className="mt-10">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>M.Sc. in Microbiology / Virology / Immunology</li>
-                  <li>M.Sc. in Medical Microbiology</li>
-                  <li>M.Sc. in Medical Microbiology</li>
-                  <li>Ph.D. in Applied Microbiology</li>
-                </ul>
-              </div>
-
-              {/* Higher Studies */}
-              <div className="mt-8">
                 <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>Microbiologist</li>
-                  <li>Pathology Lab Technician</li>
-                  <li>Pharma Quality Analyst</li>
-                  <li>Food Safety Officer</li>
-                  <li>Research Assistant</li>
+                  <li>Medical Laboratory Technician in hospitals and clinics</li>
+                  <li>Blood bank technician</li>
+                  <li>Clinical pathology technologist</li>
+                  <li>Lab Assistant</li>
                 </ul>
               </div>
             </>
@@ -115,7 +93,7 @@ const MicroBiology = () => {
       case "staff":
         return (
           <>
-            <h2 className="text-3xl text-center font-semibold mb-4 text-sky-700">Faculty</h2>
+            <h2 className="text-2xl font-semibold text-center mb-4 text-sky-700">Faculty</h2>
             <div className="overflow-x-auto">
               <table className="min-w-full border border-gray-300 rounded-md overflow-hidden font-medium">
                 <thead className="bg-sky-100 text-sky-800">
@@ -185,7 +163,7 @@ const MicroBiology = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/industrialvisit1.jpg`} alt="Event 4" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/intercollege1.jpg`} alt="Event 4" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Industrial Visit</h3>
                   <p className="text-gray-600 text-sm mt-1">26 April 2025</p>
@@ -211,7 +189,7 @@ const MicroBiology = () => {
 
             <Link to="/events">
               <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/currenttreends1.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
+                <img src={`${BASE}/arts_images/events/currenttreends.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
                 <div className="p-4">
                   <h3 className="text-lg font-semibold text-gray-800">Current Trends in Research and Entrepreneurship</h3>
                   <p className="text-gray-600 text-sm mt-1">18 July 2024</p>
@@ -278,36 +256,6 @@ const MicroBiology = () => {
           </>
         );
 
-      case "mission":
-        return (
-          <>
-            {/* Vision */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700">
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>To provide transformative education through fundamental knowledge in various disciplines of Microbiology.</li>
-                  <li>To nurture students by providing a conducive learning environment.</li>
-                  <li>To make students responsible citizens.</li>
-                </ul>
-              </p>
-            </div>
-
-            {/* Mission */}
-            <div className="mb-6">
-              <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
-              <p className="text-gray-700">
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>To create a favourable learning atmosphere for students to ensure an effective teaching-learning process.</li>
-                  <li>To enhance opportunities in Research and Development for students and faculty.</li>
-                  <li>To motivate and train students to excel in practical skills to compete in a complex and dynamic technological world.</li>
-                  <li>To uphold truth, integrity, honesty, tolerance, and accountability as guiding principles.</li>
-                </ul>
-              </p>
-            </div>
-          </>
-        );
-
         case "facilities":
           return (
             <>
@@ -358,7 +306,7 @@ const MicroBiology = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Microbiology
+          Diploma in Medical Laboratory Technology
         </h1>
 
         <div className="flex flex-col md:flex-row">
@@ -368,7 +316,7 @@ const MicroBiology = () => {
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`flex items-center gap-2 text-sm sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
+                className={`flex items-center gap-2 text-md sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
                     ? "bg-teal-500 text-white"
                     : "text-white hover:bg-teal-500"
@@ -405,4 +353,4 @@ const MicroBiology = () => {
   );
 };
 
-export default MicroBiology;
+export default DMLT;

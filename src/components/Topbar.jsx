@@ -22,7 +22,7 @@ export default function TopBar() {
   };
 
   return (
-    <div className="bg-[#0B2E33] text-white text-sm px-4 py-2">
+    <div className="bg-teal-800 text-white text-sm px-4 py-2">
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 flex-wrap" ref={menuRef}>
 
         {/* Left Side */}
@@ -80,8 +80,8 @@ export default function TopBar() {
 
           {/* Courses */}
           <div>
-            <Link to="/offered" className="hover:text-yellow-400">
-              Courses
+            <Link to="/departments" className="hover:text-yellow-400">
+              Programs Offered
             </Link>
           </div>
 

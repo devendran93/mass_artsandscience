@@ -23,7 +23,7 @@ const staffData = [
 ];
 
 const Physics = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {

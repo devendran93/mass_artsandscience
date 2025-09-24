@@ -22,34 +22,20 @@ import Attendance from "./pages/Attendance";
 import CourseRegulation from "./pages/CourseRegulation";
 import ApplicationDownloads from "./pages/ApplicationDownloads";
 import English from "./pages/English";
-import Defence from "./pages/Defence";
+import ComputerScience from "./pages/ComputerScience";
+import BusinessAdministration from "./pages/BusinessAdministration";
+import ComputerApplication from "./pages/ComputerApplication";
 import Commerce from "./pages/Commerce";
-import BBA from "./pages/BBA";
-import BCOMCA from "./pages/BCOMCA";
-import BCA from "./pages/BCA";
+import LifeSciences from "./pages/LifeSciences";
 import Chemistry from "./pages/Chemistry";
-import BioChemistry from "./pages/Bio-Chemistry";
-import BioTechnology from "./pages/Bio-Technology";
-import Microbiology from "./pages/MicroBiology";
 import Maths from "./pages/Maths";
-import Physics from "./pages/Physics";
-import CS from "./pages/CS";
+import Defence from "./pages/Defence";
+import BCOMCA from "./pages/BCOMCA";
 import SoftwareDevelopment from "./pages/SoftwareDevelopment";
 import InformationTechnology from "./pages/InformationTechnology";
 import AI from "./pages/AI";
-import MCA from "./pages/MCA";
-import MBA from "./pages/MBA";
-import MCOM from "./pages/MCOM";
-import MSCCS from "./pages/MSCCS";
-import MscBioTechnology from "./pages/Msc-Bio-Technology";
-import MscMicroBiology from "./pages/Msc-MicroBiology";
-import MscChemistry from "./pages/Msc-Chemistry";
-import MscMaths from "./pages/Msc-Maths";
-import MaEnglish from "./pages/Ma-English";
-import MphilManagement from "./pages/Mphil-Management";
-import PHDCS from "./pages/Phd-CS";
-import PhdManagement from "./pages/Phd-Management";
-import PhdEnglish from "./pages/Phd-English";
+import Physics from "./pages/Physics";
+import DMLT from "./pages/DMLT";
 import Library from "./pages/Library";
 import Laboratory from "./pages/Laboratory";
 import Transport from "./pages/Transport";
@@ -67,6 +53,7 @@ import Journals from './pages/Journals';
 import GovOrders from "./pages/GovOrders";
 import Committee from "./pages/Committee";
 import SocialWelfare from "./pages/SocialWelfare";
+import Departments from "./pages/Departments"
 import Event from './pages/Event';
 
 const App = () => {
@@ -107,35 +94,22 @@ const App = () => {
         <Route path="/academics/course-regulation" element={<CourseRegulation />} />
         <Route path="/academics/application-downloads" element={<ApplicationDownloads />} />
         {/* Dynamic Course Details Route */}
-        <Route path="/department/ug/ba-english" element={<English />} />
-        <Route path="/department/ug/ba-defence" element={<Defence />} />       
-        <Route path="/department/ug/bcom" element={<Commerce />} />         
-        <Route path="/department/ug/bba" element={<BBA />} />            
-        <Route path="/department/ug/bcom-ca" element={<BCOMCA />} />
-        <Route path="/department/ug/bca" element={<BCA />} />           
-        <Route path="/department/ug/bsc-chemistry" element={<Chemistry />} />     
-        <Route path="/department/ug/bsc-bio-chemistry" element={<BioChemistry />} />     
-        <Route path="/department/ug/bsc-biotech" element={<BioTechnology />} />  
-        <Route path="/department/ug/bsc-micro" element={<Microbiology />} />   
-        <Route path="/department/ug/bsc-mathematics" element={<Maths />} />   
-        <Route path="/department/ug/bsc-physics" element={<Physics />} />                                            
-        <Route path="/department/ug/bsc-computer-science" element={<CS />} />
-        <Route path="/department/ug/bsc-software-development" element={<SoftwareDevelopment />} />       
-        <Route path="/department/ug/bsc-information-technology" element={<InformationTechnology />} />  
-        <Route path="/department/ug/bsc-ai" element={<AI />} />  
-        <Route path="/department/pg/mca" element={<MCA />} />  
-        <Route path="/department/pg/mba" element={<MBA />} />    
-        <Route path="/department/pg/mcom" element={<MCOM />} />       
-        <Route path="/department/pg/msc-computer-science" element={<MSCCS />} /> 
-        <Route path="/department/pg/msc-biotech" element={<MscBioTechnology />} /> 
-        <Route path="/department/pg/msc-micro" element={<MscMicroBiology />} /> 
-        <Route path="/department/pg/msc-chemistry" element={<MscChemistry />} />  
-        <Route path="/department/pg/msc-mathematics" element={<MscMaths />} />     
-        <Route path="/department/pg/ma-english" element={<MaEnglish />} />  
-        <Route path="/research/mphil-management" element={<MphilManagement />} />   
-        <Route path="/research/phd-computer-science" element={<PHDCS />} />        
-        <Route path="/research/phd-management" element={<PhdManagement />} />   
-        <Route path="/research/phd-english" element={<PhdEnglish />} />                                                                                                                                            
+        <Route path="/departments" element={<Departments />}/>
+        <Route path="/department/english" element={<English />} />
+        <Route path="/department/computer-science" element={<ComputerScience />} />
+        <Route path="/department/business-administration" element={<BusinessAdministration />} />   
+        <Route path="/department/computer-application" element={<ComputerApplication />} />   
+        <Route path="/department/commerce" element={<Commerce />} />   
+        <Route path="/department/life-sciences" element={<LifeSciences />} /> 
+        <Route path="/department/chemistry" element={<Chemistry />} /> 
+        <Route path="/department/maths" element={<Maths />} />   
+        <Route path="/department/defence" element={<Defence />} />     
+        <Route path="/department/bcom-ca" element={<BCOMCA />} />  
+        <Route path="/department/software-development" element={<SoftwareDevelopment />} />       
+        <Route path="/department/information-technology" element={<InformationTechnology />} />  
+        <Route path="/department/ai" element={<AI />} />             
+        <Route path="/department/physics" element={<Physics />} />   
+        <Route path="/department/dmlt" element={<DMLT />} />                                                                                                                                                             
         <Route path="/amenities/library" element={<Library />}/>
         <Route path="/amenities/laboratory" element={<Laboratory />}/>
         <Route path="/amenities/transport" element={<Transport />}/>

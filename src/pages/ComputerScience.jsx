@@ -12,48 +12,36 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
-{ name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
-{ name: "Ms. Brathiusha K", position: "Asst. Prof. of BCA", qualification: "B.E." },
-{ name: "Ms. Kaviya S", position: "Asst. Prof. of BCA", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Revathi. R", position: "HOD Incharge / Computer Science", qualification: "MCA., M.Phil., M.E., NET" },
+{ name: "Mrs. Nandhini A", position: "Asst. Prof. of Computer Science", qualification: "M.Sc (CS)" },
+{ name: "Mrs. Nisha Jerlin Robert", position: "Asst. Prof. of Computer Science", qualification: "MCA" },
 ];
 
-const BCA = () => {
-  const [activeTab, setActiveTab] = useState("about");
+const ComputerScience = () => {
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
       case "about":
         return (
           <>
-          <h2 className="text-3xl font-semibold mb-4 text-sky-700">
-            About the Department
-          </h2>
-          <p className="text-gray-700 mb-3 font-medium text-justify">
-            The <strong>Bachelor of Computer Applications (B.C.A.)</strong> Department of{" "}
-            <strong>MASS College of Arts & Science</strong> was established in{" "}
-            <strong>2016–2017 with an intake of 60</strong>. The department offers a three-year
-            undergraduate program designed to provide students with strong foundations in
-            computing, programming, database management, networking, and software development.
-          </p>
-
-          <p className="text-gray-700 mb-3 font-medium text-justify">
-            Computer Applications is a fast-growing field that integrates both theoretical and
-            practical aspects of technology. Graduates of the B.C.A. program are equipped for
-            careers in <strong>software development, web design, testing, IT support, data analysis,
-            communication technology, research, and management</strong>.
-          </p>
+            <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
+              <p className="text-gray-700 mb-3 font-medium text-justify">
+                The Department of Computer Science,<strong> MASS Arts and Science College </strong> aspires to develop outstanding computer professionals with values to reshape the nation’s destiny. It helps develop expertise in computing with a strong programming focus, where you’ll learn in-demand computing skills. The project-based, hands-on approach will aid in developing the technical skills required for a successful career in the software industry.
+              </p>
+              <p className="text-gray-700 mb-3 font-medium text-justify">
+                The Department provides a diverse range of undergraduate and graduate programs designed to provide students with a solid foundation in computer science while also allowing them to specialize in areas of particular interest. The curriculum is rigorous and demanding, emphasizing theoretical knowledge and practical skills.
+                The faculty are enthusiastic about their research and are constantly pushing the boundaries of artificial intelligence, data science, cybersecurity, and other fields. Experiential learning in the Department of Computer Science provides students numerous opportunities to apply what they have learned in real-world settings.
+              </p>
           </>
         );
 
@@ -71,7 +59,7 @@ const BCA = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>BCA (Computer Application)</li>
+                    <li>B.Sc., (Computer Science)</li>
                   </ul>
                 </div>
 
@@ -81,16 +69,25 @@ const BCA = () => {
                     <i className="fas fa-user-tie"></i> PG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>MCA (Computer Application)</li>
+                    <li>M.Sc., (Computer Science)</li>
                   </ul>
                 </div>
 
+                {/* Research Courses */}
+                <div className="bg-white border-l-4 border-purple-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
+                  <h3 className="text-xl font-semibold text-purple-700 flex items-center gap-2 mb-2">
+                    <i className="fas fa-microscope"></i> Research
+                  </h3>
+                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
+                    <li>Ph.D., (Computer Science)</li>
+                  </ul>
+                </div>
               </div>
 
-              {/* Job Opportunities */}
-              <div className="mt-10">
+              {/* Higher Studies */}
+              <div className="mt-8">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-briefcase"></i> Higher Studies
+                  <i className="fas fa-graduation-cap"></i> Higher Studies
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.E. / M.Tech in Computer Science / IT</li>
@@ -100,10 +97,10 @@ const BCA = () => {
                 </ul>
               </div>
 
-              {/* Higher Studies */}
-              <div className="mt-8">
+              {/* Job Opportunities */}
+              <div className="mt-10">
                 <h3 className="text-2xl font-bold text-rose-600 mb-4 flex items-center gap-2">
-                  <i className="fas fa-graduation-cap"></i> Job Opportunities
+                  <i className="fas fa-briefcase"></i> Job Opportunities
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>Software Developer</li>
@@ -311,6 +308,7 @@ const BCA = () => {
             </>
           );
 
+
       default:
         return null;
     }
@@ -320,7 +318,7 @@ const BCA = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Computer Application
+          PG and Research Department of Computer Science
         </h1>
 
         <div className="flex flex-col md:flex-row">
@@ -367,4 +365,4 @@ const BCA = () => {
   );
 };
 
-export default BCA;
+export default ComputerScience;

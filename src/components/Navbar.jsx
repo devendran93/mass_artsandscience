@@ -37,7 +37,7 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <nav className="sticky top-0 w-full h-auto bg-[#0B2E33] text-dark z-40">
+    <nav className="sticky top-0 w-full h-auto bg-teal-800 text-dark z-40">
       <div className="max-w-8xl sm:px-6 lg:px-5 py-3 flex justify-between">
       <Link to="https://masscollege.in" className="mx-4 flex items-center gap-2">
       {/* Home Icon */}
@@ -76,79 +76,11 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Department Dropdown */}
-          <div className="relative group">
-          <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
-            aria-expanded="false"
-          >
-            Department <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
-          </button>
-
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 p-2 min-w-[160px] z-20">
-
-              {/* UG Submenu */}
-              <div className="relative group/ug">
-                <button className="w-full text-left px-4 py-2 hover:bg-[#B8E3E9] flex justify-between items-center">
-                  UG <ChevronRight size={14} />
-                </button>
-
-                <div className="absolute left-full top-0 ml-1 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover/ug:opacity-100 group-hover/ug:visible transition-all duration-300 min-w-[290px] z-30">
-                <Link to="/department/ug/ba-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.A English</Link>
-                <Link to="/department/ug/ba-defence" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.A Defence and Strategic Studies</Link>
-                <Link to="/department/ug/bcom" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Com</Link>        
-                <Link to="/department/ug/bba" className="block px-4 py-2 hover:bg-[#B8E3E9]">BBA</Link>
-                <Link to="/department/ug/bcom-ca" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Com CA</Link> 
-                <Link to="/department/ug/bca" className="block px-4 py-2 hover:bg-[#B8E3E9]">BCA</Link>
-                <Link to="/department/ug/bsc-chemistry" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Chemistry</Link>
-                <Link to="/department/ug/bsc-bio-chemistry" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Bio-Chemistry</Link>
-                <Link to="/department/ug/bsc-biotech" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Bio-Technology</Link>
-                <Link to="/department/ug/bsc-micro" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Microbiology</Link>
-                <Link to="/department/ug/bsc-mathematics" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Maths</Link>
-                <Link to="/department/ug/bsc-physics" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Physics</Link>
-                <Link to="/department/ug/bsc-computer-science" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Computer Science</Link>
-                <Link to="/department/ug/bsc-software-development" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Software Development</Link>
-                <Link to="/department/ug/bsc-information-technology" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Information Technology</Link>
-                <Link to="/department/ug/bsc-ai" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc Artificial Intelligence & Machine Learning</Link>            
-                </div>
-              </div>
-
-              {/* PG Submenu */}
-              <div className="relative group/pg mt-1">
-                <button className="w-full text-left px-4 py-2 hover:bg-[#B8E3E9] flex justify-between items-center">
-                  PG <ChevronRight size={14} />
-                </button>
-
-
-                <div className="absolute left-full top-0 ml-1 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover/pg:opacity-100 group-hover/pg:visible transition-all duration-300 min-w-[250px] z-30">
-                <Link to="/department/pg/mca" className="block px-4 py-2 hover:bg-[#B8E3E9]">MCA</Link>
-                <Link to="/department/pg/mba" className="block px-4 py-2 hover:bg-[#B8E3E9]">MBA</Link>
-                <Link to="/department/pg/mcom" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Com</Link>
-                <Link to="/department/pg/msc-computer-science" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Computer Science</Link>
-                <Link to="/department/pg/msc-biotech" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Bio-Technology</Link>
-                <Link to="/department/pg/msc-micro" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Micro Biology</Link>
-                <Link to="/department/pg/msc-chemistry" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Chemistry</Link>
-                <Link to="/department/pg/msc-mathematics" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.Sc Mathematics</Link>
-                <Link to="/department/pg/ma-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">M.A English</Link>
-                </div>
-              </div>
-
-              {/* PG Submenu */}
-              <div className="relative group/pg mt-1">
-                <button className="w-full text-left px-4 py-2 hover:bg-[#B8E3E9] flex justify-between items-center">
-                  Research <ChevronRight size={14} />
-                </button>
-
-
-                <div className="absolute left-full top-0 ml-1 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover/pg:opacity-100 group-hover/pg:visible transition-all duration-300 min-w-[250px] z-30">
-                <Link to="/research/phd-computer-science" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., Computer Science</Link>
-                <Link to="/research/phd-management" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., Management</Link>
-                <Link to="/research/phd-english" className="block px-4 py-2 hover:bg-[#B8E3E9]">Ph.D., English</Link>
-                </div>
-              </div>
-
-            </div>
-          </div>
+          {/* Department */}
+          <Link to="/departments" 
+            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            Departments
+          </Link>
 
           {/* Amenities Dropdown */}
           <div className="relative group">
@@ -308,124 +240,8 @@ export default function Navbar() {
                 </AnimatePresence>  
               </div>
 
-              {/* Department Dropdown */}
-              <div className="border-b border-white">
-                <button
-                  onClick={() => setDepartmentOpen(!DepartmentOpen)}
-                  className="w-full flex justify-between items-center text-left py-2"
-                >
-                  Department
-                  <ChevronDown className={`transition-transform ${DepartmentOpen ? 'rotate-180' : ''}`} size={18} />
-                </button>
-                <AnimatePresence initial={false}>
-                  {DepartmentOpen && (
-                    <Motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.1 }}
-                      className="overflow-hidden text-sm text-white pl-2"
-                    >
-
-                      {/* Cloud Sub-dropdown */}
-                      <div className="pt-2">
-                        <button
-                          onClick={() => setUGOpen(!UGOpen)}
-                          className="w-full flex justify-between items-center text-left py-2 px-2 text-black bg-[#B8E3E9]"
-                        >
-                          UG
-                          <ChevronDown className={`transition-transform ${UGOpen ? 'rotate-180' : ''}`} size={16} />
-                        </button>
-                        <AnimatePresence initial={false}>
-                          {UGOpen && (
-                            <Motion.div
-                              initial={{ height: 0, opacity: 0 }}
-                              animate={{ height: 'auto', opacity: 1 }}
-                              exit={{ height: 0, opacity: 0 }}
-                              transition={{ duration: 0.1 }}
-                              className="overflow-hidden pl-4"
-                            >
-                            <Link to="/department/ug/ba-english" className="block bg-black px-2 py-1">B.A. English</Link>
-                            <Link to="/department/ug/ba-defence" className="block bg-black px-2 py-1">B.A. Defence</Link>
-                            <Link to="/department/ug/bsc-mathematics" className="block bg-black px-2 py-1">B.Sc. Mathematics</Link>
-                            <Link to="/department/ug/bsc-chemistry" className="block bg-black px-2 py-1">B.Sc. Chemistry</Link>
-                            <Link to="/department/ug/bsc-micro" className="block bg-black px-2 py-1">B.Sc. Microbiology</Link>
-                            <Link to="/department/ug/bsc-biotech" className="block bg-black px-2 py-1">B.Sc. Bio-Technology</Link>
-                            <Link to="/department/ug/bsc-bio-chemistry" className="block bg-black px-2 py-1">B.Sc. Bio-Chemistry</Link>
-                            <Link to="/department/ug/bsc-information-technology" className="block bg-black px-2 py-1">B.Sc. Information Technology</Link>
-                            <Link to="/department/ug/bsc-computer-science" className="block bg-black px-2 py-1">B.Sc. Computer Science</Link>
-                            <Link to="/department/ug/bsc-software-development" className="block bg-black px-2 py-1">B.Sc. Software Development</Link>
-                            <Link to="/department/ug/bsc-ai" className="block bg-black px-2 py-1">B.Sc. Artificial Intelligence & Machine Learning</Link>
-                            <Link to="/department/ug/bca" className="block bg-black px-2 py-1">BCA</Link>
-                            <Link to="/department/ug/bba" className="block bg-black px-2 py-1">BBA</Link>
-                            <Link to="/department/ug/bcom-ca" className="block bg-black px-2 py-1">B.Com CA</Link>
-                            <Link to="/department/ug/bcom" className="block bg-black px-2 py-1">B.Com</Link>
-                            <Link to="/department/ug/bsc-physics" className="block bg-black px-2 py-1">B.Sc. Physics</Link>
-                            </Motion.div>
-                          )}
-                        </AnimatePresence>
-                      </div>
-
-                      <div className="">
-                        <button
-                          onClick={() => setPGOpen(!PGOpen)}
-                          className="w-full flex justify-between items-center text-left text-black bg-[#B8E3E9] py-2 px-2"
-                        >
-                          PG
-                          <ChevronDown className={`transition-transform ${PGOpen ? 'rotate-180' : ''}`} size={16} />
-                        </button>
-                        <AnimatePresence initial={false}>
-                          {PGOpen && (
-                            <Motion.div
-                              initial={{ height: 0, opacity: 0 }}
-                              animate={{ height: 'auto', opacity: 1 }}
-                              exit={{ height: 0, opacity: 0 }}
-                              transition={{ duration: 0.1 }}
-                              className="overflow-hidden pl-4"
-                            >
-                            <Link to="/department/pg/mca" className="block bg-black px-2 py-1">MCA</Link>
-                            <Link to="/department/pg/mba" className="block bg-black px-2 py-1">MBA</Link>
-                            <Link to="/department/pg/mcom" className="block bg-black px-2 py-1">M.Com</Link>
-                            <Link to="/department/pg/msc-computer-science" className="block bg-black px-2 py-1">M.Sc. Computer Science</Link>
-                            <Link to="/department/pg/msc-biotech" className="block bg-black px-2 py-1">M.Sc. Bio-Technology</Link>
-                            <Link to="/department/pg/msc-micro" className="block bg-black px-2 py-1">M.Sc. Micro Biology</Link>
-                            <Link to="/department/pg/msc-chemistry" className="block bg-black px-2 py-1">M.Sc. Chemistry</Link>
-                            <Link to="/department/pg/msc-mathematics" className="block bg-black px-2 py-1">M.Sc. Mathematics</Link>
-                            <Link to="/department/pg/ma-english" className="block bg-black px-2 py-1">M.A. English</Link>
-                            </Motion.div>
-                          )}
-                        </AnimatePresence>
-                      </div>
-
-                      <div className="">
-                        <button
-                          onClick={() => setResearchOpen(!ResearchOpen)}
-                          className="w-full flex justify-between items-center text-left text-black bg-[#B8E3E9] py-2 px-2"
-                        >
-                          Research
-                          <ChevronDown className={`transition-transform ${ResearchOpen ? 'rotate-180' : ''}`} size={16} />
-                        </button>
-                        <AnimatePresence initial={false}>
-                          {ResearchOpen && (
-                            <Motion.div
-                              initial={{ height: 0, opacity: 0 }}
-                              animate={{ height: 'auto', opacity: 1 }}
-                              exit={{ height: 0, opacity: 0 }}
-                              transition={{ duration: 0.1 }}
-                              className="overflow-hidden pl-4"
-                            >
-                            <Link to="/research/phd-computer-science" className="block bg-black px-2 py-1">Ph.D., Computer Science</Link>
-                            <Link to="/research/phd-management" className="block bg-black px-2 py-1">Ph.D., Management</Link>
-                            <Link to="/research/phd-english" className="block bg-black px-2 py-1">Ph.D., English</Link>
-                            </Motion.div>
-                          )}
-                        </AnimatePresence>
-                      </div>
-
-                    </Motion.div>
-                  )}
-                </AnimatePresence>  
-              </div>
+              {/* Department */}
+              <Link to="/departments" className="py-2 border-b border-white">Departments</Link>
 
               {/* Amenities Dropdown */}
               <div className="border-b border-white">

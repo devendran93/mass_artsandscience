@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -26,7 +26,7 @@ const staffData = [
 ];
 
 const Chemistry = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -216,7 +216,7 @@ const Chemistry = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="font-semibold text-gray-700 text-justify">
+              <p className="text-gray-700 text-justify">
                 To create a vibrant academic and research environment that advances the frontiers of chemistry and interdisciplinary sciences, equipping learners with knowledge and innovation for a better future.
               </p>
             </div>
@@ -287,7 +287,7 @@ const Chemistry = () => {
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
         <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Chemistry
+          PG Department of Chemistry
         </h1>
 
         <div className="flex flex-col md:flex-row">

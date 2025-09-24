@@ -35,6 +35,9 @@ const coursesData = {
     { degree: 'Ph.D', category: 'Computer Science', intake: 4, admission: '', fees: '' },
     { degree: 'Ph.D', category: 'Management', intake: 4, admission: '', fees: '' },
   ],
+  Diploma: [
+    { degree: 'Diploma', category: 'Medical Laboratory Technology', intake: '', admission: '', fees: '' },
+  ],
 };
 
 const FeesStructure = () => {

@@ -27,7 +27,7 @@ const staffData = [
 ];
 
 const SoftwareDevelopment = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {

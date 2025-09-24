@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -28,8 +28,8 @@ const staffData = [
 { name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed." },
 ];
 
-const MBA = () => {
-  const [activeTab, setActiveTab] = useState("about");
+const BusinessAdministration = () => {
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -68,7 +68,7 @@ const MBA = () => {
                 <i className="fas fa-book text-sky-500"></i> Our Courses
               </h2>
 
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-3 gap-6">
                 {/* UG Course */}
                 <div className="bg-white border-l-4 border-sky-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
                   <h3 className="text-xl font-semibold text-sky-700 flex items-center gap-2">
@@ -95,8 +95,18 @@ const MBA = () => {
                     </ul>
                 </ul>
                 </div>
-              </div>
 
+                {/* Research Courses */}
+                <div className="bg-white border-l-4 border-purple-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
+                  <h3 className="text-xl font-semibold text-purple-700 flex items-center gap-2 mb-2">
+                    <i className="fas fa-microscope"></i> Research
+                  </h3>
+                  <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
+                    <li>Ph.D., (Management)</li>
+                  </ul>
+                </div>
+              </div>
+              
               {/* Higher Studies */}
               <div className="mt-8">
                 <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2 ">
@@ -233,11 +243,13 @@ const MBA = () => {
           <>
             <h2 className="text-2xl font-semibold mb-4 text-black">Vision</h2>
             <p className="text-gray-700 font-semibold text-justify">
-              To be the best management department aimed at developing competent and socially sensitive professionals striving for excellence.
-            </p>
+              To be a leading institution in producing highly skilled and dynamic business professionals who are recognized for their ethical values, critical thinking, and innovative mindset; making a significant impact on the global business landscape. To develop the human potential to achieve different opportunities in the future, the department persistently strives to grow into a distinguishable position in Management studies to create the best business graduates and socially responsible professionals. </p>
             <h2 className="text-2xl font-semibold mb-4 mt-4 text-black">Mission</h2>
             <p className="text-gray-700 font-semibold text-justify">
-              To develop innovative business leaders equipped with skills, ethics, and entrepreneurial spirit to drive the future economy. Preparing Students for successful career through a blend of contemporary knowledge, transformation skills and an enabling learning enviroment.
+              To develop individuals having an entrepreneurial and innovative mindset with problem-solving capabilities.
+              To provide a comprehensive and rigorous education that equips students with a strong foundation in business knowledge, analytical thinking, and problem-solving skills.
+              To foster a culture of integrity, responsible decision-making, and ethical leadership; preparing students to navigate complex business challenges with integrity and social responsibility.
+              To encourage an entrepreneurial mindset and cultivate a passion for innovation, empowering students to think creatively, embrace change, and identify opportunities for growth and value creation.             
             </p> 
           </>
         );
@@ -339,4 +351,4 @@ const MBA = () => {
   );
 };
 
-export default MBA;
+export default BusinessAdministration;
