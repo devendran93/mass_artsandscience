@@ -15,10 +15,12 @@ const Scholarship = () => {
 
   return (
     <div className="min-h-screen md:p-6">
+
       <div className="max-w-4xl mx-auto p-8 bg-white md:rounded-3xl shadow-xl border-2 border-green-900">
-        <h1 className="text-4xl font-extrabold text-center text-[#0B2E33] mb-6">
-          🎓 Scholarship
-        </h1>
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+            <h1 className="text-4xl font-bold text-center">Scholarship</h1>
+      </div>
+
 
         {/* Scholarship Information Section */}
         <div className="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-lg shadow-md mb-6 text-justify">

@@ -3,7 +3,7 @@ import { motion as Motion } from "framer-motion";
 const BASE = "/mass_artsandscience";
 
 const sportsData = [
-  { name: "Cricket", img: `/arts_images/images/sports/cricket.jpg` },
+  { name: "Cricket", img: `/arts_images/images/sports/cricket.jpeg` },
   { name: "Football", img: `/arts_images/images/sports/football.jpg` },
   { name: "Volleyball", img: `/arts_images/images/sports/volleyball.jpg` },
   { name: "Kabaddi", img: `/arts_images/images/sports/kabaddi.jpg` },
@@ -14,10 +14,11 @@ const sportsData = [
 const Sports = () => {
   return (
     <div className="min-h-screen bg-white">
-      <div className="max-w-5xl mx-auto p-8 bg-white rounded-3xl">
-        <h1 className="text-4xl font-extrabold text-center text-[#0B2E33] mb-6">
-          🏆 Sports & Games
-        </h1>
+      <div className="max-w-6xl mx-auto p-8 bg-white rounded-3xl">
+
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+            <h1 className="text-4xl font-bold text-center">Sports & Games</h1>
+      </div>
 
         {/* Description Text */}
         <p className="font-semibold text-gray-700 mb-6 leading-relaxed">

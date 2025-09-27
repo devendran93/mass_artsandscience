@@ -16,12 +16,13 @@ const files = [
 
 export default function ApplicationDownloads() {
     return (
-        <div className="p-4 md:p-8 max-w-4xl mx-auto border-x-4 border-[#0B2E33] bg-white rounded-lg shadow-md">
-            <h1 className="text-3xl font-bold text-center text-[#0B2E33] mb-4">
-                Application Downloads
-            </h1>
+        <div className="p-4 md:p-8 max-w-4xl mx-auto bg-white rounded-lg shadow-md">
 
-            <ul className="space-y-3">
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+            <h1 className="text-4xl font-bold text-center">Application Downloads</h1>
+        </div>
+
+            <ul className="space-y-3 border border-gray-800">
                 {files.map((file, index) => (
                     <li
                         key={index}

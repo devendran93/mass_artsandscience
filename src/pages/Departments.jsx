@@ -62,7 +62,7 @@ const departments = [
   {
     name: "Department of Defence & Strategic Studies",
     link: "/department/defence",
-    courses: ["B.A., (Defence)"],
+    courses: ["B.A., (Defence & Strategic Studies)"],
   },
   {
     name: "Department of Commerce (Computer Application)",
@@ -99,21 +99,24 @@ const departments = [
 export default function Departments() {
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-6 md:px-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
-        Departments
-      </h1>
+
+      <div className="max-w-5xl mx-auto bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+        <h1 className="text-4xl font-bold text-center">Departments</h1>
+      </div>
 
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {departments.map((dept, index) => (
-          <Link
+          <div
             key={index}
-            to={dept.link}
-            className="block bg-white rounded-lg shadow border border-gray-200 overflow-hidden hover:shadow-lg transition"
+            className="bg-white rounded-lg shadow border border-gray-200 overflow-hidden hover:shadow-lg transition"
           >
-            {/* Header */}
-            <div className="bg-teal-500 text-white px-4 py-2 font-semibold text-center">
+            {/* Header Link */}
+            <Link
+              to={dept.link}
+              className="block bg-gradient-to-r from-fuchsia-800 to-fuchsia-900 text-white px-4 py-2 font-semibold text-center hover:opacity-90"
+            >
               {dept.name}
-            </div>
+            </Link>
 
             {/* Course List */}
             <div className="p-4">
@@ -123,7 +126,7 @@ export default function Departments() {
                 ))}
               </ul>
             </div>
-          </Link>
+          </div>
         ))}
       </div>
     </div>

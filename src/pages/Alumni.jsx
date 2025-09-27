@@ -5,7 +5,9 @@ const Alumni = () => {
     <div className=" max-w-7xl bg-white justify-self-center text-justify">
       {/* Container with max width and a white background */}
       <div className="mx-auto p-8 rounded-3xl  relative z-10">
-        <h1 className="text-4xl font-bold text-center text-[#0B2E33] mb-6">ALUMNI ASSOCIATION</h1>
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+        <h1 className="text-4xl font-bold text-center">Alumni Association</h1>
+      </div>
 
         {/* Mission Section */}
         <section className="mb-8">

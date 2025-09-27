@@ -26,10 +26,10 @@ export default function CourseRegulation() {
 
     return (
         <div className="p-4 md:p-8 max-w-6xl mx-auto bg-white rounded-lg shadow-md">
-            {/* Heading */}
-            <h1 className="text-3xl font-bold text-center text-[#0B2E33] mb-4">
-                Course Regulations
-            </h1>
+
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+            <h1 className="text-4xl font-bold text-center">Course Regulations</h1>
+        </div>
 
             {/* Tabs Section */}
             <div className="flex justify-center gap-4 mb-4">

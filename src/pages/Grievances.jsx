@@ -63,9 +63,11 @@ const App = () => {
   };
 
   return (
+    
     <div className="min-h-screen flex flex-col items-center  p-8">
+
       <div className="flex gap-8 mb-6">
-        <button onClick={() => setShowAdmin(false)} className="px-6 py-3 bg-gradient-to-r from-sky-500 to-teal-400 text-white rounded-xl shadow-md hover:scale-105 transform transition-all duration-300">
+        <button onClick={() => setShowAdmin(false)} className="px-6 py-3 bg-gradient-to-r from-sky-500 to-fuchsia-400 text-white rounded-xl shadow-md hover:scale-105 transform transition-all duration-300">
           Complaint Form
         </button>
         <button onClick={() => setShowAdmin(true)} className="px-6 py-3 bg-gradient-to-r from-rose-400 to-pink-500 text-white rounded-xl shadow-md hover:scale-105 transform transition-all duration-300">
@@ -79,9 +81,9 @@ const App = () => {
             key="complaint-form"
             initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 10 }}
             onSubmit={handleSubmit}
-            className="bg-gradient-to-br from-teal-300 to-sky-200 p-8 rounded-2xl shadow-xl w-full max-w-xl space-y-6"
+            className="bg-gradient-to-br from-fuchsia-300 to-sky-200 p-8 rounded-2xl shadow-xl w-full max-w-xl space-y-6"
           >
-            <h2 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-emerald-500">Submit a Grievance</h2>
+            <h2 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-emerald-500">Submit a Grievance Redressal</h2>
             {['name', 'regNo', 'department', 'email', 'date'].map(field => (
               <input
                 key={field}
@@ -90,7 +92,7 @@ const App = () => {
                 value={formData[field]}
                 onChange={handleChange}
                 placeholder={field.charAt(0).toUpperCase() + field.slice(1)}
-                className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-400 transition duration-200"
+                className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-fuchsia-400 transition duration-200"
                 autoComplete="off"
                 required
               />
@@ -99,7 +101,7 @@ const App = () => {
               name="grievanceType"
               value={formData.grievanceType}
               onChange={handleChange}
-              className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-400 transition duration-200"
+              className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-fuchsia-400 transition duration-200"
               autoComplete="off"
               required
             >
@@ -116,13 +118,13 @@ const App = () => {
               onChange={handleChange}
               placeholder="Grievance Detail"
               rows="4"
-              className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-400 transition duration-200"
+              className="w-full border border-gray-200 bg-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-fuchsia-400 transition duration-200"
               autoComplete="off"
               required
             />
             <button
               type="submit"
-              className="w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white py-3 rounded-xl hover:scale-105 transform transition-all duration-300"
+              className="w-full bg-gradient-to-r from-emerald-500 to-fuchsia-600 text-white py-3 rounded-xl hover:scale-105 transform transition-all duration-300"
             >
               Submit
             </button>
@@ -181,7 +183,7 @@ const App = () => {
                 </div>
                 <div className="overflow-x-auto">
                   <table className="w-full table-auto border-collapse text-sm rounded-xl overflow-hidden shadow-lg">
-                    <thead className="bg-gradient-to-r from-sky-200 via-emerald-200 to-teal-200 text-gray-800">
+                    <thead className="bg-gradient-to-r from-sky-200 via-emerald-200 to-fuchsia-200 text-gray-800">
                       <tr>
                         {['Name', 'Reg No', 'Department', 'Type', 'Details', 'Date', 'Submitted At'].map((header, idx) => (
                           <th key={idx} className="px-4 py-3 text-left border-b border-gray-300 font-semibold">
@@ -195,8 +197,8 @@ const App = () => {
                         <tr
                           key={g.id}
                           className={`${
-                            idx % 2 === 0 ? 'bg-sky-50' : 'bg-teal-50'
-                          } hover:bg-teal-100 transition duration-200 text-gray-800`}
+                            idx % 2 === 0 ? 'bg-sky-50' : 'bg-fuchsia-50'
+                          } hover:bg-fuchsia-100 transition duration-200 text-gray-800`}
                         >
                           <td className="px-4 py-2 border-b">{g.name}</td>
                           <td className="px-4 py-2 border-b">{g.regno}</td>

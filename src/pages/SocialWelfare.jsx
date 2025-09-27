@@ -5,8 +5,10 @@ const BASE = "/mass_artsandscience"
 const SocialWelfare = () => {
   return (
     <div className="p-6 sm:p-8  bg-white text-justify">
-      {/* Page Title */}
-      <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-center text-[#0B2E33]">SOCIAL WELFARE</h1>
+
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+            <h1 className="text-4xl font-bold text-center">Social Welfare</h1>
+      </div>
 
       {/* NSS Section */}
       <Motion.div

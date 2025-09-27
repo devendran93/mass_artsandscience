@@ -16,7 +16,7 @@ const Recruiters = () => {
 
   return (
     <div className=" relative text-gray-800  py-10 overflow-hidden">
-      <h2 className="text-4xl font-bold text-center mb-6">Our Recruiters</h2>
+      <h2 className="text-4xl font-bold text-center mb-6">Recruiters</h2>
 
       {/* Scrolling container */}
       <div

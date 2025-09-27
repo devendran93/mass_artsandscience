@@ -564,16 +564,17 @@ const Event = () => {
 
   return (
     <div className="min-h-screen bg-gray-100 px-4 py-8">
-      <h1 className="text-3xl font-bold text-center text-sky-800 mb-10">
-        Events
-      </h1>
+
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+          <h1 className="text-4xl font-bold text-center">Events </h1>
+       </div>
 
       {/* Responsive Grid */}
       <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {events.map((event) => (
           <div
             key={event.id}
-            className="bg-white shadow rounded-lg overflow-hidden cursor-pointer hover:shadow-lg transition-all"
+            className="bg-white  border border-fuchsia-600 shadow rounded-lg overflow-hidden cursor-pointer hover:shadow-lg transition-all"
             onClick={() => setSelectedEvent(event)}
           >
             <img

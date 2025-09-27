@@ -1,6 +1,6 @@
 import { motion as Motion } from "framer-motion";
 
-const convenors = [
+const Convenors = [
   { name: "Dr. R. Mathialagan", role: "Convenor" },
   { name: "Dr. V. Mathangi", role: "Co-Convenor" },
   { name: "Mrs. G. Suriya", role: "Co-Convenor" },
@@ -8,14 +8,16 @@ const convenors = [
 
 const RD = () => {
   return (
-    <div className="bg-gradient-to-br from-green-100 to-blue-200 min-h-screen p-10 text-gray-800">
+    <div className="bg-gradient-to-br from-fuchsia-100 to-fuchsia-200 min-h-screen p-10 text-gray-800">
       <Motion.h1
         className="text-5xl font-bold text-center mb-10"
         initial={{ opacity: 0, y: -50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
       >
-        Research & Development
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+              <h1 className="text-4xl font-bold text-center">Research & Development Center</h1>
+        </div>        
       </Motion.h1>
 
       <div className="max-w-5xl mx-auto bg-white text-gray-900 p-6 rounded-2xl shadow-lg">
@@ -46,7 +48,7 @@ const RD = () => {
 
       {/* Convenors Section */}
       <div className="max-w-4xl mx-auto mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {convenors.map((person, index) => (
+        {Convenors.map((person, index) => (
           <Motion.div
             key={index}
             className="bg-white text-center p-5 rounded-xl shadow-xl transform hover:scale-105 transition duration-500"

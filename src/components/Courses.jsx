@@ -12,7 +12,7 @@ const ugCourses = [
   { name: "B.Sc., (Bio-Chemistry)", link: "department/life-sciences" },
   { name: "B.Sc., (Bio-Technology)", link: "department/life-sciences" },
   { name: "B.Sc., (Microbiology)", link: "department/life-sciences" },
-  { name: "B.Sc., (Maths)", link: "department/maths" },
+  { name: "B.Sc., (Mathematics)", link: "department/maths" },
   { name: "B.Sc., (Physics)", link: "department/physics" },
   { name: "B.Sc., (Computer Science)", link: "department/computer-science" },
   { name: "B.Sc., (Software Development)", link: "department/software-development" },
@@ -28,7 +28,7 @@ const pgCourses = [
   { name: "M.Sc., (Computer Science)", link: "department/computer-science" },
   { name: "M.Sc., (Bio-Technology)", link: "department/life-sciences" },
   { name: "M.Sc., (Microbiology)", link: "department/life-sciences" },
-  { name: "M.Sc., (Maths)", link: "department/maths" },
+  { name: "M.Sc., (Mathematics)", link: "department/maths" },
   { name: "M.Sc., (Chemistry)", link: "department/chemistry" }
 ];
 
@@ -59,7 +59,7 @@ const Courses = () => {
           <Motion.div
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring",}}
-            className="bg-teal-200 shadow-xl rounded-lg p-6 border-l-4 border-[#0B2E33]"
+            className="bg-fuchsia-200 shadow-xl rounded-lg p-6 border-l-4 border-fuchsia-900"
           >
             <h3 className="text-2xl font-semibold text-blue-600 mb-4">UG Courses</h3>
             <Motion.ul initial="hidden" whileInView="visible" variants={listVariants}>
@@ -79,7 +79,7 @@ const Courses = () => {
           <Motion.div
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring",}}
-            className="bg-teal-200 shadow-xl rounded-lg p-6 border-l-4 border-[#0B2E33]"
+            className="bg-fuchsia-200 shadow-xl rounded-lg p-6 border-l-4 border-fuchsia-900"
           >
             <h3 className="text-2xl font-semibold text-purple-600 mb-4">PG Courses</h3>
             <Motion.ul initial="hidden" whileInView="visible" variants={listVariants}>
@@ -108,7 +108,7 @@ const Courses = () => {
               ))}
             </Motion.ul>
 
-            <h3 className="text-2xl font-semibold text-purple-600 mb-4 mt-2">Diploma Courses</h3>
+            <h3 className="text-2xl font-semibold text-purple-600 mb-4 mt-2">Diploma Course</h3>
             <Motion.ul initial="hidden" whileInView="visible" variants={listVariants}>
               {dipCourses.map((course, index) => (
                 <Motion.li

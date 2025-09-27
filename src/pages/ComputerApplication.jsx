@@ -21,12 +21,13 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Mr. Vithish Kumar. R", position: "HOD Incharge / BCA", qualification: "M.Sc., M.Phil.," },
-{ name: "Ms. Brathiusha K", position: "Asst. Prof. of BCA", qualification: "B.E." },
-{ name: "Ms. Kaviya S", position: "Asst. Prof. of BCA", qualification: "M.Sc., (CS)" },
-{ name: "Mrs. Sowmya B", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
-{ name: "Mr. Rajasenan D", position: "Asst. Prof. of BCA", qualification: "M.Sc (SE)" },
-{ name: "Ms. Kaviya K", position: "Asst. Prof. of BCA", qualification: "M.Sc (CS)" },
+{ name: "Mr. R. Vithish Kumar", position: "HOD of MCA & BCA", qualification: "M.Sc., M.Phil.," },
+{ name: "Ms. S. Kaviya", position: "Asst. Prof of BCA & MCA", qualification: "M.Sc., (CS)" },
+{ name: "Mrs. B. Sowmiya", position: "Asst. Prof. of BCA & MCA", qualification: "M.Sc (SE)" },
+{ name: "Mr. D. Rajasenan", position: "Asst. Prof of BCA & MCA", qualification: "M.Sc (SE)" },
+{ name: "Ms. K. Kaviya", position: "Asst. Prof of BCA & MCA", qualification: "M.Sc (CS)" },
+{ name: "Mr. K. Sundaresan", position: "Asst. Prof of BCA & MCA", qualification: "M.Sc. M.Ed., M.L.I.S.," },
+{ name: "Ms. K. Brathiusha", position: "Asst. Prof. of BCA & MCA", qualification: "B.E.," },
 ];
 
 const ComputerApplication = () => {
@@ -303,21 +304,21 @@ const ComputerApplication = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
-        <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
+        <h1 className="text-white text-center text-3xl font-bold py-6 bg-fuchsia-900">
           PG Department of Computer Application
         </h1>
 
         <div className="flex flex-col md:flex-row">
           {/* Tabs */}
-          <div className="flex flex-wrap md:flex-col bg-teal-900 border-b md:border-b-0 md:border-r border-gray-200">
+          <div className="flex flex-wrap md:flex-col bg-fuchsia-900 border-b md:border-b-0 md:border-r border-gray-200">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
                 className={`flex items-center gap-2 text-sm sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
-                    ? "bg-teal-500 text-white"
-                    : "text-white hover:bg-teal-500"
+                    ? "bg-fuchsia-500 text-white"
+                    : "text-white hover:bg-fuchsia-500"
                 }`}
               >
                 <Icon className="h-5 w-5" />

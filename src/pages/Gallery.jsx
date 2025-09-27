@@ -99,7 +99,9 @@ const Gallery = () => {
         transition={{ duration: 0.8 }}
         className="text-5xl font-extrabold text-gray-900 mb-6"
       >
-        📸 Gallery
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+              <h1 className="text-4xl font-bold text-center">Gallery </h1>
+        </div>
       </Motion.h1>
 
       {/* Tabs */}

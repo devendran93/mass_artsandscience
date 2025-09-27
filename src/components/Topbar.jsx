@@ -22,7 +22,7 @@ export default function TopBar() {
   };
 
   return (
-    <div className="bg-teal-800 text-white text-sm px-4 py-2">
+    <div className="bg-fuchsia-600 text-white text-sm px-4 py-2">
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 flex-wrap" ref={menuRef}>
 
         {/* Left Side */}
@@ -60,11 +60,11 @@ export default function TopBar() {
               Admission
             </button>
             {openMenu === "admission" && (
-              <div className="absolute left-1/2 transform -translate-x-1/2 mt-2 w-56 bg-white text-black rounded-lg shadow-lg py-2 z-[999] min-w-max">
-                <Link to="/academics/admission-procedure" className="block px-4 py-2 hover:bg-gray-100">
+              <div className="absolute left-1/2 transform -translate-x-1/2 mt-2 w-56 bg-black text-white rounded-lg shadow-lg py-2 z-[999] min-w-max">
+                <Link to="/academics/admission-procedure" className="block px-4 py-2 hover:bg-gray-100 hover:text-black">
                   Admission Procedure
                 </Link>
-                <Link to="/academics/application-downloads" className="block px-4 py-2 hover:bg-gray-100">
+                <Link to="/academics/application-downloads" className="block px-4 py-2 hover:bg-gray-100 hover:text-black">
                   Admission Form
                 </Link>
               </div>

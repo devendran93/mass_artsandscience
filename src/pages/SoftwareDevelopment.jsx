@@ -12,9 +12,9 @@ import {
 const BASE = "/mass_artsandscience";
 
 const tabs = [
+  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
-  { id: "courses", label: "Courses", icon: BookOpenIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
   { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
@@ -22,7 +22,7 @@ const tabs = [
 
 
 const staffData = [
-{ name: "Mrs. Revathi. R", position: "HOD Incharge / Software Development", qualification: "MCA., M.Phil., M.E., NET" },
+{ name: "Mrs. Revathi. R", position: "HOD of Software Development", qualification: "MCA., M.Phil., M.E, NET., SET.," },
 { name: "Mrs. Nandhini A", position: "Asst. Prof. of Software Development", qualification: "M.Sc (CS)" },
 ];
 
@@ -308,21 +308,21 @@ const SoftwareDevelopment = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
-        <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
+        <h1 className="text-white text-center text-3xl font-bold py-6 bg-fuchsia-900">
           Department of Software Development
         </h1>
 
         <div className="flex flex-col md:flex-row">
           {/* Tabs */}
-          <div className="flex flex-wrap md:flex-col bg-teal-900 border-b md:border-b-0 md:border-r border-gray-200">
+          <div className="flex flex-wrap md:flex-col bg-fuchsia-900 border-b md:border-b-0 md:border-r border-gray-200">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
                 className={`flex items-center gap-2 text-sm sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
-                    ? "bg-teal-500 text-white"
-                    : "text-white hover:bg-teal-500"
+                    ? "bg-fuchsia-500 text-white"
+                    : "text-white hover:bg-fuchsia-500"
                 }`}
               >
                 <Icon className="h-5 w-5" />

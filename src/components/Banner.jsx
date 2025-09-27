@@ -17,20 +17,20 @@ const Banner = () => {
 
       {/* Center: College Name & Approvals */}
       <div className="text-center flex-1">
-        <h1 className="text-4xl md:text-5xl text-rose-800 font-black tracking-wide">
+        <h1 className="text-4xl md:text-5xl text-black font-black tracking-wide">
           MASS COLLEGE OF ARTS AND SCIENCE
         </h1>
 
-        <p className="text-xl font-bold text-rose-800 tracking-wide">
-          CHENNAI SALAI, KALLAPULIYUR VILLAGE, KUMBAKONAM - 612 001
+        <p className="text-xl font-bold text-black tracking-wide">
+          CHENNAI SALAI, KALLAPULIYUR VILLAGE, KUMBAKONAM - 612 501
         </p>
 
-        <p className="text-lg font-bold text-rose-800 tracking-wide">
+        <p className="text-lg font-bold text-black tracking-wide">
           Approved by AICTE   |   Affiliated to Bharathidasan University
         </p>
 
-        <p className="text-lg font-bold text-rose-800 tracking-wide">
-          Recognized under Section 12(f) & 2(b) of the UGC Act, 1956 - ISO 9001:2005 Certified
+        <p className="text-lg font-bold text-black tracking-wide">
+          Recognized under Section 2(f) & 12(B) of the UGC Act, 1956 - ISO 9001:2005 Certified Institution
         </p>
       </div>
 

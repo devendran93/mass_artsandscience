@@ -16,7 +16,7 @@ const companies = [
 const Placement = () => {
   return (
     <div className="min-h-screen md:p-10">
-      <div className="max-w-7xl mx-auto bg-teal-100 space-y-10 p-8 md:rounded-xl shadow-xl border-4 border-teal-500">
+      <div className="max-w-7xl mx-auto bg-fuchsia-100 space-y-10 p-8">
 
         {/* Header */}
         <Motion.header
@@ -25,12 +25,14 @@ const Placement = () => {
           animate={{ opacity: 1 }}
           transition={{ duration: 1, ease: "easeInOut" }}
         >
-          <h1 className="text-4xl font-bold text-black">Placement and Training</h1>
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+              <h1 className="text-4xl font-bold text-center">Placement and Training</h1>
+        </div>
         </Motion.header>
 
         {/* Placement Overview Section */}
         <Motion.section
-          className="bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -44,12 +46,12 @@ const Placement = () => {
         
         {/* Placement In-charge & Additional Convenor Section */}
         <Motion.section
-          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-white bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-800">Placement Incharge</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-800">Placement Cell</h2>
           <div className="grid md:grid-cols-2 gap-6 mt-6">
             <div className="bg-gray-50 p-6 rounded-lg shadow-lg text-center">
               <h3 className="text-xl font-semibold text-black">Placement Convenor</h3>
@@ -72,7 +74,7 @@ const Placement = () => {
 
         {/* Placement Procedure Section */}
         <Motion.section
-          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-white bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -85,7 +87,7 @@ const Placement = () => {
 
         {/* Pre Placement Training Section */}
         <Motion.section
-          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-white bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -98,7 +100,7 @@ const Placement = () => {
 
         {/* Recruiters Section */}
         <Motion.section
-          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-white bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -115,14 +117,14 @@ const Placement = () => {
 
         {/* Infrastructure and Facilities Section */}
         <Motion.section
-          className="bg-white bg-gradient-to-br from-green-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
+          className="bg-white bg-gradient-to-br from-fuchsia-300 to-blue-200 p-8 rounded-lg shadow-md transform transition-all hover:scale-105"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
           <h2 className="text-2xl md:text-3xl font-bold text-gray-800">Infrastructure and Facilities</h2>
           <p className="mt-4 font-medium md:text-lg text-black">
-            Our college boasts state-of-the-art infrastructure with fully equipped computer labs, spacious auditoriums, and other essential facilities for conducting online aptitude tests and pre-placement talks.
+            Our college best state-of-the-art is infrastructure with fully equipped computer labs, spacious auditoriums, and other essential facilities for conducting online aptitude tests and pre-placement talks.
           </p>
         </Motion.section>
       </div>

@@ -21,11 +21,12 @@ const tabs = [
 ];
 
 const staffData = [
-{ name: "Dr. Manjula V", position: "Director of MBA", qualification: "M.B.A., M.Phil., PGDCA., Ph.D." },
-{ name: "Dr. Ganesh Babu M", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
-{ name: "Dr. Vani G", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil., Ph.D.," },
-{ name: "Mr. Vimalanathan K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil." },
-{ name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed." },
+{ name: "Dr. Manjula V", position: "Director of MBA", qualification: "M.B.A., M.Phil., PGDCA., Ph.D.," },
+{ name: "Mr. Vimalanathan K", position: "Asst. Prof of MBA", qualification: "MBA., M.Phil.," },
+{ name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed.," },
+{ name: "Ms. M. Anitha", position: "Asst. Prof of BBA", qualification: "M.Com., M.Phil.," },
+{ name: "Mrs. R. Vijayalakshmi", position: "Asst. Prof of BBA", qualification: "M.B.A., M.Com.," },
+{ name: "Ms. N. Ishwarya", position: "Asst. Prof of BBA", qualification: "MBA.," },
 ];
 
 const BusinessAdministration = () => {
@@ -303,21 +304,21 @@ const BusinessAdministration = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
-        <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
+        <h1 className="text-white text-center text-3xl font-bold py-6 bg-fuchsia-900">
           PG & Research Department of Management studies
         </h1>
 
         <div className="flex flex-col md:flex-row">
           {/* Tabs */}
-          <div className="flex flex-wrap md:flex-col bg-teal-900 border-b md:border-b-0 md:border-r border-gray-200">
+          <div className="flex flex-wrap md:flex-col bg-fuchsia-900 border-b md:border-b-0 md:border-r border-gray-200">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
                 className={`flex items-center gap-2 text-md sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
-                    ? "bg-teal-500 text-white"
-                    : "text-white hover:bg-teal-500"
+                    ? "bg-fuchsia-500 text-white"
+                    : "text-white hover:bg-fuchsia-500"
                 }`}
               >
                 <Icon className="h-5 w-5" />

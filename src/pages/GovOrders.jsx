@@ -33,7 +33,9 @@ const ApprovalOrders = () => {
 
   return (
     <div className="w-full p-5 justify-self-center shadow-lg rounded-lg">
-      <h2 className="text-3xl font-bold text-center text-gray-900 mb-6 ">Approval Orders</h2>
+        <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+              <h1 className="text-4xl font-bold text-center">Approval Orders </h1>
+        </div>
       <div className="overflow-x-auto max-w-5xl mx-auto border-2 border-zinc-950">
         <Motion.table 
           className="w-full border-collapse bg-white shadow-md"

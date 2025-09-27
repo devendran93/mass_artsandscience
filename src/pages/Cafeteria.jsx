@@ -2,7 +2,11 @@ const BASE = "/mass_artsandscience";
 
 const Cafeteria = () => {
   return (
-    <div className="mx-auto px-6 py-10">
+    <div className="mx-auto max-w-7xl px-6 py-10">
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+        <h1 className="text-4xl font-bold text-center">Cafeteria</h1>
+      </div>
+
       <div className="bg-white p-6 flex flex-col md:flex-row items-center">
         
         {/* Image Section */}
@@ -19,7 +23,7 @@ const Cafeteria = () => {
           <h2 className="text-3xl font-bold text-center text-black mb-4 mt-2">☕ Cafeteria Facilities</h2>
           <ul className="text-gray-700 font-medium space-y-2 list-disc list-inside">
             <li>
-                A variety of hygienic food & snack items which includes Cakes, Fresh Juices, Chinese Food, Meals, Variety Rice, Ice Creams, etc. are served at a nominal rate.            
+                A variety of hygienic food & snack items which includes Cakes, Fresh Juices, Meals, Variety Rice, Ice Creams, etc. are served at a nominal rate.            
             </li>
             <li>
                 It is mainly used by the students and staff.

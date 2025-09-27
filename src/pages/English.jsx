@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   BuildingOfficeIcon,
+  CalendarDaysIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -15,12 +16,13 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
+  { id: "events", label: "Events", icon: CalendarDaysIcon },
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
 const staffData = [
-  {name: "Mr. K. Ayyappan", position: "HOD Incharge / English", qualification: "M.A., B.Ed., M.Phil."},
-  {name: "Mr. S. Santhoshkumar", position: "Asst. Prof. of English", qualification: "M.A., M.Phil"},
+  {name: "Mr. K. Ayyappan", position: "HOD of English", qualification: "M.A., B.Ed., M.Phil."},
+  {name: "Mr. S. Santhoshkumar", position: "Asst. Prof. of English", qualification: "M.A., M.Phil., M.Ed.,"},
   {name: "Mrs. M. Kalaivani", position: "Asst. Prof. of English", qualification: "M.A., B.Ed., D.Ted.,"},
   {name: "Mrs. M. Keerthana", position: "Asst. Prof. of English", qualification: "M.A., B.Ed."},
   {name: "Mrs. A. Pavithra", position: "Asst. Prof. of English", qualification: "M.A., M.Ed."},
@@ -157,6 +159,49 @@ const English = () => {
           </>
         );
 
+        case "events":
+          return (
+            <>
+              <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
+              <div className="grid md:grid-cols-2 gap-6">
+  
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/litwit1.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-1</h3>
+                    <p className="text-gray-600 text-sm mt-1">08 June 2020</p>
+                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
+                  </div>
+                </div>
+              </Link>
+
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/litwit2.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-2</h3>
+                    <p className="text-gray-600 text-sm mt-1">09 June 2020</p>
+                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
+                   </div>
+                </div>
+              </Link>
+
+              <Link to="/events">
+                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                  <img src={`${BASE}/arts_images/events/litwit3.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
+                  <div className="p-4">
+                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-3</h3>
+                    <p className="text-gray-600 text-sm mt-1">10 June 2020</p>
+                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
+                   </div>
+                </div>
+              </Link>
+
+            </div>
+            </>
+          );
+
       case "mission":
         return (
           <>
@@ -234,21 +279,21 @@ const English = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
-        <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
+        <h1 className="text-white text-center text-3xl font-bold py-6 bg-fuchsia-900">
           PG and Research Department of English 
         </h1>
 
         <div className="flex flex-col md:flex-row">
           {/* Tabs */}
-          <div className="flex flex-wrap md:flex-col bg-teal-900 border-b md:border-b-0 md:border-r border-gray-200">
+          <div className="flex flex-wrap md:flex-col bg-fuchsia-900 border-b md:border-b-0 md:border-r border-gray-200">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
                 className={`flex items-center gap-2 text-sm sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
-                    ? "bg-teal-500 text-white"
-                    : "text-white hover:bg-teal-500"
+                    ? "bg-fuchsia-500 text-white"
+                    : "text-white hover:bg-fuchsia-500"
                 }`}
               >
                 <Icon className="h-5 w-5" />

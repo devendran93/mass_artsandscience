@@ -19,7 +19,7 @@ const tabs = [
 ];
 
 const staffData = [
-  { name: "Mr. G. Kumaraguru", position: "Asst. Prof. of  B.A., Defence", qualification: "M.A., Human Rights M.Phil, Ph.D., LLB" },
+  { name: "Dr. G. Kumaraguru", position: "HOD of Defence & Strategic Studies", qualification: "M.A., Human Rights M.Phil, Ph.D., LLB" },
 ];
 
 const Defence = () => {
@@ -51,7 +51,7 @@ const Defence = () => {
                     <i className="fas fa-user-graduate"></i> UG Courses
                   </h3>
                   <ul className="list-disc list-inside ml-5 text-gray-700 space-y-1 font-medium">
-                    <li>B.A., (Defence)</li>
+                    <li>B.A., (Defence & Strategic Studies)</li>
                   </ul>
                 </div>
 
@@ -190,21 +190,21 @@ const Defence = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-sky-50 to-white py-10 px-4">
       <div className="max-w-8xl mx-auto bg-white">
-        <h1 className="text-white text-center text-3xl font-bold py-6 bg-teal-900">
-          Department of Defence
+        <h1 className="text-white text-center text-3xl font-bold py-6 bg-fuchsia-900">
+          Department of Defence & Strategic Studies
         </h1>
 
         <div className="flex flex-col md:flex-row">
           {/* Tabs */}
-          <div className="flex flex-wrap md:flex-col bg-teal-900 border-b md:border-b-0 md:border-r border-gray-200">
+          <div className="flex flex-wrap md:flex-col bg-fuchsia-900 border-b md:border-b-0 md:border-r border-gray-200">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
                 className={`flex items-center gap-2 text-sm sm:text-xl px-10 py-3 w-1/2 md:w-full justify-center md:justify-start border-b md:border-b-0 border-r md:border-r-0 border-gray-200 transition ${
                   activeTab === id
-                    ? "bg-teal-500 text-white"
-                    : "text-white hover:bg-teal-500"
+                    ? "bg-fuchsia-500 text-white"
+                    : "text-white hover:bg-fuchsia-500"
                 }`}
               >
                 <Icon className="h-5 w-5" />

@@ -37,8 +37,8 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <nav className="sticky top-0 w-full h-auto bg-teal-800 text-dark z-40">
-      <div className="max-w-8xl sm:px-6 lg:px-5 py-3 flex justify-between">
+    <nav className="sticky top-0 w-full h-auto bg-fuchsia-600 text-dark z-40">
+      <div className="max-w-8xl sm:px-6 lg:px-5 py-3 md:py-0 flex justify-between">
       <Link to="https://masscollege.in" className="mx-4 flex items-center gap-2">
       {/* Home Icon */}
       <FaHome className="text-white text-xl md:text-2xl" />
@@ -54,14 +54,14 @@ export default function Navbar() {
  
       <div className="hidden md:flex flex-1 flex-wrap gap-1 ml-8 font-semibold">
           <Link to="/" 
-            className="bg-[#0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Home
           </Link>
 
           {/* Academics Dropdown */}
           <div className="relative group">
           <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3"
             aria-expanded="false"
           >
             Academics <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
@@ -78,14 +78,14 @@ export default function Navbar() {
 
           {/* Department */}
           <Link to="/departments" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Departments
           </Link>
 
           {/* Amenities Dropdown */}
           <div className="relative group">
           <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="hover:bg-fuchsia-900 text-white flex items-center gap-1 md:h-12 md:px-3 px-3 py-3"
             aria-expanded="false"
           >
             Amenities <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
@@ -104,7 +104,7 @@ export default function Navbar() {
           {/* Campus Life Dropdown */}
           <div className="relative group">
           <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3"
             aria-expanded="false"
           >
             Campus Life <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
@@ -112,7 +112,7 @@ export default function Navbar() {
 
             <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
               <Link to="/campus/alumni" className="block px-4 py-2 hover:bg-[#B8E3E9]">Alumni</Link>
-              <Link to="/campus/grievances" className="block px-4 py-2 hover:bg-[#B8E3E9]">Grievances</Link>
+              <Link to="/campus/grievances" className="block px-4 py-2 hover:bg-[#B8E3E9]">Grievance Redressal</Link>
               <Link to="/campus/committee" className="block px-4 py-2 hover:bg-[#B8E3E9]">Committee</Link>
               <Link to="/campus/social-welfare" className="block px-4 py-2 hover:bg-[#B8E3E9]">Social Welfare</Link>
               <Link to="/campus/scholarship" className="block px-4 py-2 hover:bg-[#B8E3E9]">Scholarship</Link>
@@ -121,25 +121,25 @@ export default function Navbar() {
           </div>
 
           <Link to="/placement" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Placements
           </Link>
           <Link to="/govt-orders" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Govt Orders
           </Link>
           <Link to="/gallery"
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Gallery
             </Link>
           <Link to="/rd" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             R & D
           </Link>
           {/* Staff */}
           <div className="relative group">
           <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3"
             aria-expanded="false"
           >
             Faculty <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
@@ -151,14 +151,14 @@ export default function Navbar() {
             </div>
           </div>
           <Link to="/events" 
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500">
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3">
             Events
           </Link>
 
           {/* Colleges Dropdown */}
           <div className="relative group">
           <button
-            className="bg-[0B2E33] hover:bg-[#4F7C82] text-white flex items-center gap-1 md:h-8 md:px-3 px-3 py-2 rounded-lg hover:shadow-lg transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3"
             aria-expanded="false"
           >
             Colleges <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
@@ -205,7 +205,7 @@ export default function Navbar() {
             initial={{ height: 0 }}
             animate={{ height: 'auto' }}
             exit={{ height: 0 }}
-            className="md:hidden bg-[#0B2E33] font-bold px-4 overflow-hidden"
+            className="md:hidden bg-fuchsia-800 font-bold px-4 overflow-hidden"
           >
             <div className="flex flex-col py-2 text-white">
               <Link to="/" className="py-2 border-b border-white">Home</Link>
@@ -293,7 +293,7 @@ export default function Navbar() {
                     >
 
                       <Link to="/campus/alumni" className="block bg-[#B8E3E9] px-2 py-2">Alumni</Link>
-                      <Link to="/campus/grievances" className="block bg-[#B8E3E9] px-2 py-2">Grievances</Link>
+                      <Link to="/campus/grievances" className="block bg-[#B8E3E9] px-2 py-2">Grievance Redressal</Link>
                       <Link to="/campus/committee" className="block bg-[#B8E3E9] px-2 py-2">Committee</Link>
                       <Link to="/campus/social-welfare" className="block bg-[#B8E3E9] px-2 py-2">Social Welfare</Link>
                       <Link to="/campus/scholarship" className="block bg-[#B8E3E9] px-2 py-2">Scholarship</Link>

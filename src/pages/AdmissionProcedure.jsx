@@ -1,98 +1,130 @@
+import { FileText, GraduationCap, BookOpen, CheckCircle, FolderOpen, Receipt } from "lucide-react";
 
 const AdmissionProcedure = () => {
+  const sections = [
+    {
+      id: "policy",
+      title: "Admission Policy",
+      icon: <FileText className="w-6 h-6" />,
+      content: (
+        <p>
+          The application forms for all programmes shall be obtained from the college office, either in person or by post, by paying the prescribed fee. Forms can also be downloaded from the college website and submitted with a DD for the prescribed fee.
+        </p>
+      ),
+    },
+    {
+      id: "pg",
+      title: "PG Programmes",
+      icon: <GraduationCap className="w-6 h-6" />,
+      content: (
+        <p>
+          Submit the filled-in application form with required documents within
+          10 days after UG result publication.
+        </p>
+      ),
+    },
+    {
+      id: "mba",
+      title: "MBA & MCA Admission",
+      icon: <BookOpen className="w-6 h-6" />,
+      content: (
+        <>
+          <p>
+            Candidates who qualify in <b>TANCET Exam</b> may appear for counselling
+            and choose the institution:
+          </p>
+          <ul className="list-disc list-inside mt-2">
+            <li><b>Institution Code - MCA Code: 465</b></li>
+            <li><b>Institution Code - MBA Code: 467</b></li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      id: "reservation",
+      title: "Reservation Policy",
+      icon: <CheckCircle className="w-6 h-6" />,
+      content: <p>Reservation follows Tamil Nadu government norms.</p>,
+    },
+    {
+      id: "eligibility",
+      title: "Eligibility",
+      icon: <CheckCircle className="w-6 h-6" />,
+      content: (
+        <ul className="list-disc list-inside">
+          <li>The Student should have passed the Higher Secondary Examination or equivalent recognized by the University.</li>
+          <li>Maths & Science group students may also join B.A., (Eng), B.A., Defence Strategic Studies B.B.A., B.Com., B.Com (CA) Degree Course.</li>
+          <li>For Joining B.Sc., (CS), B.C.A., B.Sc (S.D)., B.Sc., (IT), B.Sc., (Mathematics) B.Sc., (Physics), B.Sc., (Al & ML), B.Sc., (Cyber Security), B.Sc., (Data Science) Student should have studied mathematics at higher secondary level.</li>
+          <li>For Joining B.Sc., (Bio Tech), B.Sc., (Chemistry), B.Sc., (Micro Biology), student have studies Biology at higher secondary level.</li>
+          <li>Pass in UG Degree in the concerned discipline is required for admission to PG Degree.</li>
+        </ul>
+      ),
+    },
+    {
+      id: "enclosures",
+      title: "Enclosures",
+      icon: <FolderOpen className="w-6 h-6" />,
+      content: (
+        <ul className="list-disc list-inside">
+          <li>Transfer Certificate - (Original)</li>
+          <li>XII Mark Sheet (UG admission) - (Original)</li>
+          <li>UG Mark Sheet / Provisional Certificate / Degree Certificate (PG admission)  - (Original)</li>
+          <li>Community Certificate - (Xerox) </li>
+          <li>Aadhaar Card - (Xerox)</li>
+          <li>3 Passport size photos</li>
+          <li>Certificates of extra-curricular proficiency</li>
+        </ul>
+      ),
+    },
+    {
+      id: "fees",
+      title: "Application Fees & Submission",
+      icon: <Receipt className="w-6 h-6" />,
+      content: (
+        <>
+          <p>➤ UG Degree: ₹50 <br /> ➤ PG Degree: ₹100</p>
+          <p className="mt-2">
+            Pay via DD in favour of <b>"MASS College of Arts & Science"</b>,
+            payable at Kumbakonam.
+          </p>
+          <p className="mt-2">
+            <b>Submit to:</b> <br />
+            The Principal <br />
+            MASS College of Arts & Science <br />
+            Chennai Salai, Kallapuliyur Village <br />
+            Kumbakonam – 612501
+          </p>
+        </>
+      ),
+    },
+  ];
+
   return (
-    <main className="max-w-5xl mx-auto my-4 p-6 bg-white text-justify shadow-lg rounded-lg border-x-4 border-[#0B2E33]">
-      <h1 className="text-4xl font-bold text-center text-[#0B2E33] mb-6">
-        Admission Procedure
-      </h1>
+    <main className="max-w-5xl mx-auto my-8 px-6">
+      {/* Hero Header */}
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+        <h1 className="text-4xl font-bold text-center">Admission Procedure</h1>
+      </div>
 
-      {/* Admission Policy */}
-      <section className="mb-6 p-4 bg-blue-50 border-l-4 border-blue-500 rounded">
-        <h2 className="text-2xl font-semibold text-blue-600 mb-2">Admission Policy</h2>
-        <p>
-          The application forms for all programmes shall be obtained from the college office, 
-          either in person or by post, by paying the prescribed fee. Forms can also be downloaded 
-          from the college website and submitted with a DD for the prescribed fee.
-        </p>
-      </section>
+      {/* Step Cards */}
+      <div className="grid gap-10 text-justify">
+        {sections.map((section, index) => (
+          <div
+            key={section.id}
+            className="relative bg-white shadow-md rounded-lg p-6 border border-gray-900 hover:shadow-lg transition"
+          >
 
-      {/* PG Programmes */}
-      <section className="mb-6 p-4 bg-green-50 border-l-4 border-green-500 rounded">
-        <h2 className="text-2xl font-semibold text-green-600 mb-2">PG Programmes</h2>
-        <p>
-          Submit the filled-in application form along with the required documents within 
-          10 days after the UG result publication.
-        </p>
-      </section>
+            {/* Title + Icon */}
+            <h2 className="text-2xl font-semibold text-[#640D5F] mb-3 flex items-center gap-2">
+              {section.icon}
+              {section.title}
+            </h2>
 
-      {/* MBA & MCA */}
-      <section className="mb-6 p-4 bg-yellow-50 border-l-4 border-yellow-500 rounded">
-        <h2 className="text-2xl font-semibold text-yellow-600 mb-2">MBA & MCA Admission</h2>
-        <p>
-          Those who qualify in the <b>TANCET Exam</b> may appear for counseling and choose the institution:
-        </p>
-        <ul className="list-disc list-inside ml-4 mt-2">
-          <li><b>Institution Code (MCA): 465</b></li>
-          <li><b>Institution Code (MBA): 467</b></li>
-        </ul>
-      </section>
-
-      {/* Reservation Policy */}
-      <section className="mb-6 p-4 bg-purple-50 border-l-4 border-purple-500 rounded">
-        <h2 className="text-2xl font-semibold text-purple-600 mb-2">Reservation Policy</h2>
-        <p>Reservation policy follows Tamilnadu government norms.</p>
-      </section>
-
-      {/* Eligibility */}
-      <section className="mb-6 p-4 bg-pink-50 border-l-4 border-pink-500 rounded">
-        <h2 className="text-2xl font-semibold text-pink-600 mb-2">Eligibility</h2>
-        <ul className="list-disc list-inside ml-4">
-          <li>Pass in Higher Secondary or equivalent.</li>
-          <li>
-            Maths & Science group students can join B.B.A., B.Com., and B.Com (CA).
-          </li>
-          <li>
-            For B.Sc. (CS), B.C.A., and B.Sc. (S.D.), Mathematics is required at the higher secondary level.
-          </li>
-          <li>
-            Biology is required for B.Sc. (Bio-Tech) and B.Sc. (Chemistry).
-          </li>
-          <li>Pass in UG Degree in the concerned discipline is preferred for PG admission.</li>
-        </ul>
-      </section>
-
-      {/* Enclosures */}
-      <section className="mb-6 p-4 bg-orange-50 border-l-4 border-orange-500 rounded">
-        <h2 className="text-2xl font-semibold text-orange-600 mb-2">Enclosures</h2>
-        <ul className="list-disc list-inside ml-4">
-          <li>Transfer Certificate from the last institution.</li>
-          <li>Community Certificate.</li>
-          <li>XII Mark Sheet for UG admission.</li>
-          <li>UG Mark Sheet for PG admission.</li>
-          <li>3 Passport size photographs.</li>
-          <li>Certificates showing extracurricular proficiency.</li>
-        </ul>
-      </section>
-
-      {/* Fees and Submission Details */}
-      <section className="mb-6 p-4 bg-red-50 border-l-4 border-red-500 rounded">
-        <h2 className="text-2xl font-semibold text-red-600 mb-2">Application Fees & Submission</h2>
-        <p>
-          ➤ UG Degree: ₹50<br />
-          ➤ PG Degree: ₹100
-        </p>
-        <p className="mt-2">
-          Pay via DD in favour of: <br />
-          <b>"MASS College of Arts & Science"</b> payable at Kumbakonam.
-        </p>
-        <p className="mt-2">
-          <b>Completed Application Submission:</b> <br />
-          The Principal<br />
-          MASS College of Arts & Science<br />
-          Chennai Salai, Kallapuliyur Village<br />
-          Kumbakonam-612501
-        </p>
-      </section>
+            {/* Content */}
+            <div className="text-gray-900">{section.content}</div>
+          </div>
+        ))}
+      </div>
     </main>
   );
 };

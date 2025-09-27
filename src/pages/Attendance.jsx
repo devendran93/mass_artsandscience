@@ -2,16 +2,16 @@ import { FaCheckCircle, FaExclamationCircle, FaUserCheck, FaCalendarAlt } from "
 
 const AttendanceNorms = () => {
   return (
-    <div className="max-w-5xl mx-auto my-5 p-6 bg-white border-x-4 border-[#0B2E33] shadow-lg rounded-lg">
-      <h1 className="text-4xl font-bold text-center text-[#0B2E33] mb-8">
-        Attendance Norms
-      </h1>
+    <div className="max-w-5xl mx-auto my-5 p-6 bg-white shadow-lg rounded-lg">
+      <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
+        <h1 className="text-4xl font-bold text-center">Attendance Norms</h1>
+      </div>
 
       {/* Card Design */}
       <div className="grid gap-6 md:grid-cols-2">
 
         {/* Attendance Policy */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-blue-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-blue-700">
           <h2 className="text-2xl font-semibold text-blue-600 mb-3 flex items-center gap-2">
             <FaUserCheck /> Attendance Policy
           </h2>
@@ -22,7 +22,7 @@ const AttendanceNorms = () => {
         </div>
 
         {/* Medical Absence */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-green-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-green-700">
           <h2 className="text-2xl font-semibold text-green-600 mb-3 flex items-center gap-2">
             <FaCheckCircle /> Medical Absence
           </h2>
@@ -32,7 +32,7 @@ const AttendanceNorms = () => {
         </div>
 
         {/* Re-opening Day Rule */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-yellow-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-yellow-700">
           <h2 className="text-2xl font-semibold text-yellow-600 mb-3 flex items-center gap-2">
             <FaCalendarAlt /> Re-opening Day Rule
           </h2>
@@ -43,7 +43,7 @@ const AttendanceNorms = () => {
         </div>
 
         {/* Attendance Requirement */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-pink-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-pink-700">
           <h2 className="text-2xl font-semibold text-pink-600 mb-3 flex items-center gap-2">
             <FaCheckCircle /> Minimum Attendance
           </h2>
@@ -54,7 +54,7 @@ const AttendanceNorms = () => {
         </div>
 
         {/* Special Attendance Conditions */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-purple-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-purple-700">
           <h2 className="text-2xl font-semibold text-purple-600 mb-3 flex items-center gap-2">
             <FaUserCheck /> Special Attendance Conditions
           </h2>
@@ -71,18 +71,14 @@ const AttendanceNorms = () => {
         </div>
 
         {/* Less Than 50% Attendance */}
-        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-red-500">
+        <div className="p-5 bg-white shadow-md rounded-lg border-l-4 border-red-700">
           <h2 className="text-2xl font-semibold text-red-600 mb-3 flex items-center gap-2">
             <FaExclamationCircle /> Below 50% Attendance
           </h2>
           <ul className="list-disc list-inside ml-4">
             <li>
-              Students with <b>less than 50%</b> attendance in one semester must repeat 
-              the semester after the final term.
-            </li>
-            <li>
-              Students with <b>less than 50%</b> attendance in multiple semesters must 
-              repeat the required number of semesters.
+              Students with <b>less than 50%</b> attendance in any one semester must redo 
+              the consent semester after the final term.
             </li>
           </ul>
         </div>

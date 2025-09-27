@@ -22,7 +22,7 @@ const ScrollToTopButton = () => {
     isVisible && (
       <button
         onClick={scrollToTop}
-        className="fixed bottom-6 right-6 z-50 bg-teal-600 hover:bg-teal-800 text-white p-3 rounded-full shadow-lg transition"
+        className="fixed bottom-6 right-6 z-50 bg-fuchsia-600 hover:bg-fuchsia-800 text-white p-3 rounded-full shadow-lg transition"
       >
         <FaArrowUp className="w-5 h-5 sm:w-8 sm:h-8" />
       </button>

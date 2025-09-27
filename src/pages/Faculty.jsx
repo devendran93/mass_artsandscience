@@ -12,7 +12,7 @@ const teachingStaff = [
   {
     name: "Dr. M. Manimozhi",
     image: "Manimozhi.jpg",
-    designation: "Asst. Prof. & HOD",
+    designation: "Asst. Prof. & HOD of Tamil",
     qualification: "M.A., M.Phil., Ph.D.,",
   },
   {
@@ -36,7 +36,7 @@ const teachingStaff = [
   {
     name: "Mr. K. Ayyappan",
     image: "Ayyappan_K.jpg",
-    designation: "HOD Incharge / English",
+    designation: "Asst. Prof. & HOD of English",
     qualification: "MA., B.Ed., M.Phil.,",
   },
   {
@@ -82,21 +82,21 @@ const teachingStaff = [
     qualification: "M.Com., M.Phil.,",
   },
   {
-    name: "Mrs. D. Pathmapriya",
-    image: "Pathmapriya.jpg",
-    designation: "HOD Incharge / BBA",
-    qualification: "M.Com., M.Phil., B.Ed., MBA",
-  },
-  {
     name: "Mrs. R. Vijayalakshmi",
     image: "Vijayalakshmi.jpg",
     designation: "Asst. Prof. of BBA",
     qualification: "M.B.A., M.Com.,",
   },
   {
+    name: "Ms. N. Ishwarya",
+    image: "Ishwarya_N.jpg",
+    designation: "Asst. Prof. of BBA",
+    qualification: "MBA.,",
+  },
+  {
     name: "Dr. K. Suganthi",
     image: "Suganthi_K.jpg",
-    designation: "HOD Incharge / Commerce",
+    designation: "Asst. Prof. & HOD of Commerce",
     qualification: "M.Com., M.Phil., Ph.D.,",
   },
   {
@@ -124,12 +124,6 @@ const teachingStaff = [
     qualification: "M.Com.,",
   },
   {
-    name: "Mrs. R. Nilavu",
-    image: "Nilavu.jpg",
-    designation: "Asst. Prof. of Commerce",
-    qualification: "M.Com., M.Phil.,",
-  },
-  {
     name: "Dr. A. Devi",
     image: "Devi_A.jpg",
     designation: "Asst. Prof. of Commerce",
@@ -138,14 +132,20 @@ const teachingStaff = [
   {
     name: "Dr. B. Dhiviavalli",
     image: "Dhiviavalli.jpg",
-    designation: "Asst. Prof. of Commerce",
+    designation: "Asst. Prof. of Commerce CA",
     qualification: "M.Com., M.Phil., Ph.D.,",
   },
   {
-    name: "Ms. V. Vijayakamashi",
-    image: "Vijayakamashi.jpg",
+    name: "Mrs. P. Nilavu",
+    image: "Nilavu.jpg",
     designation: "Asst. Prof. of Commerce CA",
-    qualification: "M.Com., CMA Inter",
+    qualification: "M.Com., M.Phil.,",
+  },
+  {
+    name: "Mrs. R. Sathiavathy",
+    image: "Sathiavathy.jpg",
+    designation: "Asst. Prof. of Commerce CA",
+    qualification: "M.Com.,",
   },
   {
     name: "Dr. V. Manjula",
@@ -168,20 +168,50 @@ const teachingStaff = [
   {
     name: "Mr. R. Vithish Kumar",
     image: "Vithishkumar.jpg",
-    designation: "HOD Incharge / BCA",
+    designation: "Asst. Prof. & HOD of BCA & MCA",
     qualification: "M.Sc., M.Phil.,",
   },
   {
     name: "Ms. K. Brathiusha",
     image: "Brathiusha.jpg",
-    designation: "Asst. Prof of Computer Science",
+    designation: "Asst. Prof of BCA & MCA",
     qualification: "B.E.,",
+  },
+  {
+    name: "Ms. S. Kaviya",
+    image: "Kaviya_S.jpg",
+    designation: "Asst. Prof of BCA & MCA",
+    qualification: "M.Sc., (CS)",
+  },
+  {
+    name: "Mrs. B. Sowmiya",
+    image: "Sowmiya_B.jpg",
+    designation: "Asst. Prof of BCA & MCA",
+    qualification: "M.Sc., (SD)",
+  },
+  {
+    name: "Mr. D. Rajasenan",
+    image: "Rajasenan.jpg",
+    designation: "Asst. Prof of BCA & MCA",
+    qualification: "M.Sc., (SD)",
+  },
+  {
+    name: "Ms. K. Kaviya",
+    image: "Kaviya_K.jpg",
+    designation: "Asst. Prof of BCA & MCA",
+    qualification: "M.Sc., (CS)",
+  },
+  {
+    name: "Mr. K. Sundaresan",
+    image: "Sundaresan.jpg",
+    designation: "Asst. Prof of BCA & MCA",
+    qualification: "M.Sc. M.Ed., M.L.I.S.,",
   },
   {
     name: "Mrs. R. Revathi",
     image: "Revathi_R.jpg",
-    designation: "HOD Incharge / Computer Science",
-    qualification: "MCA., M.Phil., M.E, NET",
+    designation: "Asst. Prof & HOD of Computer Science",
+    qualification: "MCA., M.Phil., M.E, NET., SET.,",
   },
   {
     name: "Mr. A. Thamaraiselvan",
@@ -208,46 +238,16 @@ const teachingStaff = [
     qualification: "MCA",
   },
   {
-    name: "Ms. S. Kaviya",
-    image: "Kaviya_S.jpg",
-    designation: "Asst. Prof of Computer Science",
-    qualification: "M.Sc., (CS)",
-  },
-  {
-    name: "Mrs. B. Sowmya",
-    image: "Sowmiya_B.jpg",
-    designation: "Asst. Prof of Computer Science",
-    qualification: "M.Sc., (SE)",
-  },
-  {
-    name: "Mr. D. Rajasenan",
-    image: "Rajasenan.jpg",
-    designation: "Asst. Prof of Computer Science",
-    qualification: "M.Sc., (SE)",
-  },
-  {
-    name: "Ms. K. Kaviya",
-    image: "Kaviya_K.jpg",
-    designation: "Asst. Prof of Computer Science",
-    qualification: "M.Sc., (CS)",
-  },
-  {
-    name: "Dr. M. Ganesh Babu",
-    image: "Ganeshbabu_M.jpg",
-    designation: "Assr. Prof. of MBA",
-    qualification: "M.B.A., M.Phil., Ph.D.,",
-  },
-  {
-    name: "Dr. G. Vani",
-    image: "Vani_G.jpg",
-    designation: "Assr. Prof. of MBA",
-    qualification: "M.B.A., M.Phil., Ph.D.,",
-  },
-  {
     name: "Dr. K. Devika",
     image: "Devika.jpg",
     designation: "Asst. Prof. & HOD-i/c",
-    qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education), Ph.D,",
+    qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education), Ph.D.,",
+  },
+  {
+    name: "Ms. S. Nancy Sapthika",
+    image: "Nancy.jpg",
+    designation: "Asst. Prof. of Chemistry",
+    qualification: "M.Sc (Chemistry).,",
   },
   {
     name: "Dr. R. Mathialagan",
@@ -292,40 +292,22 @@ const teachingStaff = [
     qualification: "M.Sc., M.Phil., Ph.D.,",
   },
   {
+    name: "Mr. K. Sanjai Gandhi",
+    image: "Sanjaigandhi_K.jpg",
+    designation: "Asst. Prof. & HOD of Mathematics",
+    qualification: "M.Sc., M.Phil., B.Ed.,",
+  },
+  {
     name: "Ms. V. Renuka",
     image: "Renuka.jpg",
     designation: "Asst. Prof. of Mathematics",
     qualification: "M.Sc., M.Phil.,",
   },
   {
-    name: "Mr. K. Sanjai Gandhi",
-    image: "Sanjaigandhi_K.jpg",
-    designation: "HOD Incharge / Mathematics",
-    qualification: "M.Sc., M.Phil., B.Ed.,",
-  },
-  {
     name: "Mrs. P. Vedanayagi",
     image: "Vedanayagi_P.jpg",
-    designation: "HOD Incharge / Physics",
+    designation: "Asst. Prof. & HOD of Physics",
     qualification: "M.Sc., M.Phil., B.Ed.,",
-  },
-  {
-    name: "Ms. N. Ishwarya",
-    image: "Ishwarya_N.jpg",
-    designation: "Asst. Prof. of BBA",
-    qualification: "B.A (English)., MBA.,",
-  },
-  {
-    name: "Ms. S. Nancy Sapthika",
-    image: "Nancy.jpg",
-    designation: "Asst. Prof. of Chemistry",
-    qualification: "M.Sc (Chemistry).,",
-  },
-  {
-    name: "Mr. M. Pakkirisamy",
-    image: "Pakkirisamy_M.jpg",
-    designation: "Librarian",
-    qualification: "MA, MLIS, M.Phil.,",
   },
   // Add more teaching staff...
 ];
@@ -338,10 +320,22 @@ const nonTeachingStaff = [
     qualification: "M.Sc.,",
   },
   {
+    name: "Mr. M. Pakkirisamy",
+    image: "Pakkirisamy_M.jpg",
+    designation: "Librarian",
+    qualification: "MA, MLIS, M.Phil.,",
+  },
+  {
     name: "Mr. N. Liril Prakash",
     image: "Lirilprakash_N.jpg",
     designation: "Student Coordinator",
-    qualification: "DECE., ",
+    qualification: "DECE.,",
+  },
+  {
+    name: "Mr. Jeba Christofer",
+    image: "Jebachristofer.jpg",
+    designation: "Physical Directorr",
+    qualification: "M.P.Ed.,",
   },
   {
     name: "Mr. Rabiudeen",
