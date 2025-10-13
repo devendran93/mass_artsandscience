@@ -58,7 +58,7 @@ export default function Navbar() {
             Home
           </Link>
 
-          {/* Academics Dropdown */}
+          {/* Academics Dropdown */}  
           <div className="relative group">
           <button
             className="hover:bg-fuchsia-900 text-white flex items-center md:h-12 md:px-3 px-3 py-3"
@@ -66,13 +66,13 @@ export default function Navbar() {
           >
             Academics <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible  transition duration-300 p-2 min-w-[200px] z-20">
-              <Link to="/academics/courselist" className="block px-4 py-2 hover:bg-[#B8E3E9]">Course</Link>
-              <Link to="/academics/fees-structure" className="block px-4 py-2 hover:bg-[#B8E3E9]">Fees Structure</Link>
-              <Link to="/academics/admission-procedure" className="block px-4 py-2 hover:bg-[#B8E3E9]">Admission Procedure</Link>
-              <Link to="/academics/attendance" className="block px-4 py-2 hover:bg-[#B8E3E9]">Attendance</Link>
-              <Link to="/academics/course-regulation" className="block px-4 py-2 hover:bg-[#B8E3E9]">Course Regulation</Link>
-              <Link to="/academics/application-downloads" className="block px-4 py-2 hover:bg-[#B8E3E9]">Application Downloads</Link>
+            <div className="absolute left-0 bg-fuchsia-600 text-black shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible  transition duration-300 p-2 min-w-[300px] z-20">
+              <Link to="/academics/courselist" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Course</Link>
+              <Link to="/academics/fees-structure" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Fees Structure</Link>
+              <Link to="/academics/admission-procedure" className="block px-4 border-2 border-fuchsia-950 py-2 hover:bg-[#B8E3E9]">Admission Procedure</Link>
+              <Link to="/academics/attendance" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Attendance</Link>
+              <Link to="/academics/course-regulation" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Course Regulation</Link>
+              <Link to="/academics/application-downloads" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Application Downloads</Link>
             </div>
           </div>
 
@@ -90,13 +90,13 @@ export default function Navbar() {
           >
             Amenities <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="/amenities/library" className="block px-4 py-2 hover:bg-[#B8E3E9]">Library</Link>
-              <Link to="/amenities/laboratory" className="block px-4 py-2 hover:bg-[#B8E3E9]">Laboratory</Link>
-              <Link to="/amenities/transport" className="block px-4 py-2 hover:bg-[#B8E3E9]">Transportation</Link>
-              <Link to="/amenities/xerox" className="block px-4 py-2 hover:bg-[#B8E3E9]">Xerox Centre</Link>
-              <Link to="/amenities/ro" className="block px-4 py-2 hover:bg-[#B8E3E9]">RO Plant</Link>
-              <Link to="/amenities/cafeteria" className="block px-4 py-2 hover:bg-[#B8E3E9]">Cafeteria</Link>
+            <div className="absolute left-0 bg-fuchsia-600 text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[300px] z-20">
+              <Link to="/amenities/library" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Library</Link>
+              <Link to="/amenities/laboratory" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Laboratory</Link>
+              <Link to="/amenities/transport" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Transportation</Link>
+              <Link to="/amenities/xerox" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Xerox Centre</Link>
+              <Link to="/amenities/ro" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">RO Plant</Link>
+              <Link to="/amenities/cafeteria" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Cafeteria</Link>
             </div>
           </div>
 
@@ -110,13 +110,13 @@ export default function Navbar() {
             Campus Life <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
 
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="/campus/alumni" className="block px-4 py-2 hover:bg-[#B8E3E9]">Alumni</Link>
-              <Link to="/campus/grievances" className="block px-4 py-2 hover:bg-[#B8E3E9]">Grievance Redressal</Link>
-              <Link to="/campus/committee" className="block px-4 py-2 hover:bg-[#B8E3E9]">Committee</Link>
-              <Link to="/campus/social-welfare" className="block px-4 py-2 hover:bg-[#B8E3E9]">Social Welfare</Link>
-              <Link to="/campus/scholarship" className="block px-4 py-2 hover:bg-[#B8E3E9]">Scholarship</Link>
-              <Link to="/campus/sports" className="block px-4 py-2 hover:bg-[#B8E3E9]">Sports</Link>
+            <div className="absolute left-0 bg-fuchsia-600 text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[300px] z-20">
+              <Link to="/campus/alumni" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Alumni</Link>
+              <Link to="/campus/grievances" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Grievance Redressal</Link>
+              <Link to="/campus/committee" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Committee</Link>
+              <Link to="/campus/social-welfare" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Social Welfare</Link>
+              <Link to="/campus/scholarship" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Scholarship</Link>
+              <Link to="/campus/sports" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Sports</Link>
             </div>
           </div>
 
@@ -145,9 +145,9 @@ export default function Navbar() {
             Faculty <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
 
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="/principal" className="block px-4 py-2 hover:bg-[#B8E3E9]">Principal's MSG</Link>
-              <Link to="/faculty" className="block px-4 py-2 hover:bg-[#B8E3E9]">Faculty & Staff</Link>
+            <div className="absolute left-0 bg-fuchsia-600 text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[200px] z-20">
+              <Link to="/principal" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Principal's MSG</Link>
+              <Link to="/faculty" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Faculty & Staff</Link>
             </div>
           </div>
           <Link to="/events" 
@@ -163,10 +163,10 @@ export default function Navbar() {
           >
             Colleges <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
-            <div className="absolute left-0 bg-white text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="https://masscollege.in" className="block px-4 py-2 hover:bg-[#B8E3E9]">Polytechnic</Link>
-              <Link to="https://masscollege.in" className="block px-4 py-2 hover:bg-[#B8E3E9]">Education</Link>
-              <Link to="https://masscollege.in/bscbed" className="block px-4 py-2 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
+            <div className="absolute left-0 bg-fuchsia-600 text-black rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
+              <Link to="https://masscollege.in" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Polytechnic</Link>
+              <Link to="https://masscollege.in" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">Education</Link>
+              <Link to="https://masscollege.in/bscbed" className="block px-4 py-2 border-2 border-fuchsia-950 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
             </div>
           </div>
 

@@ -5,6 +5,7 @@ import {
   BookOpenIcon,
   AcademicCapIcon,
   BuildingOfficeIcon,
+  CalendarDaysIcon,
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
@@ -15,6 +16,7 @@ const tabs = [
   { id: "about", label: "About", icon: AcademicCapIcon },
   { id: "mission", label: "Vision & Mission", icon: LightBulbIcon },
   { id: "staff", label: "Staff", icon: UserGroupIcon },
+  { id: "events", label: "Events", icon: CalendarDaysIcon },  
   { id: "facilities", label: "Facilities", icon: BuildingOfficeIcon },
 ];
 
@@ -116,6 +118,41 @@ const Defence = () => {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </>
+        );
+
+      case "events":
+        return (
+          <>
+            <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+            <Link to="/events">
+              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                <img src={`${BASE}/arts_images/events/police1.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
+                <div className="p-4">
+                  <h3 className="text-lg font-semibold text-gray-800">Building Prototype of the Police Station, Cholapuram</h3>
+                  <p className="text-gray-600 text-sm mt-1">03 November 2023</p>
+                  <p className="text-gray-700 mt-2">
+                    Department of Defence and Strategic Studies Students designed a Building Prototype of the Police Station, Cholapuram.
+                  </p>
+                </div>
+              </div>
+            </Link>
+
+            <Link to="/events">
+              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+                <img src={`${BASE}/arts_images/events/debate1.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
+                <div className="p-4">
+                  <h3 className="text-lg font-semibold text-gray-800">Debate about Ruling and Opposition Party</h3>
+                  <p className="text-gray-600 text-sm mt-1">01 November 2023</p>
+                  <p className="text-gray-700 mt-2">
+                    Department of Defence and Strategic Studies organized a debate for the students of  BA Defence, I-BCA, III-BA ENGLISH on 01.11.2023. Students participated and acted as the ruling and opposition parties of the government and had debate.
+                  </p>
+                </div>
+              </div>
+            </Link>
+
             </div>
           </>
         );

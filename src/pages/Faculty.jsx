@@ -88,10 +88,10 @@ const teachingStaff = [
     qualification: "M.B.A., M.Com.,",
   },
   {
-    name: "Ms. N. Ishwarya",
-    image: "Ishwarya_N.jpg",
+    name: "Ms. K. Manimekalai",
+    image: "Manimekalai_K.jpg",
     designation: "Asst. Prof. of BBA",
-    qualification: "MBA.,",
+    qualification: "M.Com.,",
   },
   {
     name: "Dr. K. Suganthi",

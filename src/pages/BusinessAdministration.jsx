@@ -26,7 +26,7 @@ const staffData = [
 { name: "Mrs. Kamala R", position: "Asst. Prof of MBA", qualification: "M.Com., M.Phil., B.Ed.," },
 { name: "Ms. M. Anitha", position: "Asst. Prof of BBA", qualification: "M.Com., M.Phil.," },
 { name: "Mrs. R. Vijayalakshmi", position: "Asst. Prof of BBA", qualification: "M.B.A., M.Com.," },
-{ name: "Ms. N. Ishwarya", position: "Asst. Prof of BBA", qualification: "MBA.," },
+{ name: "Ms. K. Manimekalai", position: "Asst. Prof of BBA", qualification: "M.Com.," },
 ];
 
 const BusinessAdministration = () => {

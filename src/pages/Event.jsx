@@ -478,6 +478,30 @@ const Event = () => {
         "PG DEPARTMENTNOF COMPUTER APPLICATION organize the programme on the title ‘TECHNO EXHIBITS 2K24’",
     },
     {
+      id: 7,
+      name: "Building Prototype of the Police Station, Cholapuram",
+      department: "Defence and Strategic Studies",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "03.11.2023",
+      images: [
+        "/arts_images/events/police1.jpg", 
+      ],
+      description:
+        "Department of Defence and Strategic Studies Students designed a Building Prototype of the Police Station, Cholapuram.",
+    },
+    {
+      id: 7,
+      name: "Debate about Ruling and Opposition Party",
+      department: "Defence and Strategic Studies",
+      venue: "Mass College of Arts & Science, Kumbakonam",
+      date: "01.11.2023",
+      images: [
+        "/arts_images/events/debate1.jpg", 
+      ],
+      description:
+        "PG DEPARTMENTNOF COMPUTER APPLICATION organize the programme on the title ‘TECHNO EXHIBITS 2K24’",
+    },
+    {
     id: 6,
     name: "State Level Seminar on Entrepreneurship Programme in Life Sciences",
     department: "Life Science",
