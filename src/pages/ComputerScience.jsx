@@ -36,7 +36,7 @@ const ComputerScience = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
               <p className="text-gray-700 mb-3 font-medium text-justify">
-                The Department of Computer Science,<strong> MASS Arts and Science College </strong> aspires to develop outstanding computer professionals with values to reshape the nation’s destiny. It helps develop expertise in computing with a strong programming focus, where you’ll learn in-demand computing skills. The project-based, hands-on approach will aid in developing the technical skills required for a successful career in the software industry.
+                The Department of Computer Science,<strong> MASS College of Arts and Science </strong> aspires to develop outstanding computer professionals with values to reshape the nation’s destiny. It helps develop expertise in computing with a strong programming focus, where you’ll learn in-demand computing skills. The project-based, hands-on approach will aid in developing the technical skills required for a successful career in the software industry.
               </p>
               <p className="text-gray-700 mb-3 font-medium text-justify">
                 The Department provides a diverse range of undergraduate and graduate programs designed to provide students with a solid foundation in computer science while also allowing them to specialize in areas of particular interest. The curriculum is rigorous and demanding, emphasizing theoretical knowledge and practical skills.
@@ -92,7 +92,7 @@ const ComputerScience = () => {
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.E. / M.Tech in Computer Science / IT</li>
                   <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
+                  <li>Ph.D</li>
                   <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
@@ -282,6 +282,7 @@ const ComputerScience = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

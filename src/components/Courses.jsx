@@ -40,7 +40,7 @@ const phdCourses = [
 ];
 
 const dipCourses = [
-  { name: "DMLT", link: "department/dmlt" },
+  { name: "DMLT (Diploma in Medical Laboratory Technology) ", link: "department/dmlt" },
 ];
 
 const listVariants = {

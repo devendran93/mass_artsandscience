@@ -9,16 +9,6 @@ const Alumni = () => {
         <h1 className="text-4xl font-bold text-center">Alumni Association</h1>
       </div>
 
-        {/* Mission Section */}
-        <section className="mb-8">
-          <h2 className="text-3xl font-bold text-gray-800 mb-4">Mission</h2>
-          <ul className="list-disc list-inside text-gray-700 font-semibold space-y-2">
-            <li>To promote a lifelong relation and to act as a forum for exchange of information among its members.</li>
-            <li>To maintain and cultivate among alumni a sentiment of affection and regard for one another and attachment with MASS College of Arts & Science Alumni.</li>
-            <li>To provide career development and guidance.</li>
-          </ul>
-        </section>
-
         {/* Vision Section */}
         <section className="mb-8">
           <h2 className="text-3xl font-bold text-gray-800 mb-4">Vision</h2>
@@ -26,6 +16,16 @@ const Alumni = () => {
             <li>To act as a bridge among the students, management, staff, and alumni of MASS College of Arts & Science for mutual benefit and synergy.</li>
             <li>To build a better interaction through application of strengths and resources of alumni, students, and staff to improve the quality of society.</li>
             <li>To actively work for relationships among the alumni for their career growth.</li>
+          </ul>
+        </section>
+
+        {/* Mission Section */}
+        <section className="mb-8">
+          <h2 className="text-3xl font-bold text-gray-800 mb-4">Mission</h2>
+          <ul className="list-disc list-inside text-gray-700 font-semibold space-y-2">
+            <li>To promote a lifelong relation and to act as a forum for exchange of information among its members.</li>
+            <li>To maintain and cultivate among alumni a sentiment of affection and regard for one another and attachment with MASS College of Arts & Science Alumni.</li>
+            <li>To provide career development and guidance.</li>
           </ul>
         </section>
 

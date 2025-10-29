@@ -4,6 +4,7 @@ import { motion as Motion,AnimatePresence } from 'framer-motion';
 const App = () => {
   const [showAdmin, setShowAdmin] = useState(false);
   const [adminLoggedIn, setAdminLoggedIn] = useState(false);
+
   const [adminForm, setAdminForm] = useState({ username: '', password: '' });
   const [grievances, setGrievances] = useState([]);
   const [formData, setFormData] = useState({

@@ -20,7 +20,7 @@ const departments = [
     ],
   },
   {
-    name: "PG & Research Department of Management",
+    name: "PG & Research Department of Management studies",
     link: "/department/business-administration",
     courses: [
       "BBA., (Business Administration)",

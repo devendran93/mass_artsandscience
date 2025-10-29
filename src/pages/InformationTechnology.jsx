@@ -36,7 +36,7 @@ const InformationTechnology = () => {
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium text-justify">
               The <strong>Bachelor of Science in Information Technology (B.Sc. IT)</strong>{" "}
-              Department of <strong>MASS College of Arts & Science</strong> was
+              Department of <strong>MASS College of Arts and Science</strong> was
               established in <strong>2005–2006 with an intake of 60</strong>. This
               undergraduate program is designed to prepare students for careers in IT
               services, system administration, software development, and digital
@@ -85,7 +85,7 @@ const InformationTechnology = () => {
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.E. / M.Tech in Computer Science / IT</li>
                   <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
+                  <li>Ph.D</li>
                   <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
@@ -275,6 +275,7 @@ const InformationTechnology = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

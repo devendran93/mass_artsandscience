@@ -13,7 +13,7 @@ const teachingStaff = [
     name: "Dr. M. Manimozhi",
     image: "Manimozhi.jpg",
     designation: "Asst. Prof. & HOD of Tamil",
-    qualification: "M.A., M.Phil., Ph.D.,",
+    qualification: "M.A., M.Phil., Ph.D., .NET.,",
   },
   {
     name: "Mr. G. Boovananathan",
@@ -72,7 +72,7 @@ const teachingStaff = [
   {
     name: "Mr. G. Kumaraguru",
     image: "Kumaraguru.jpg",
-    designation: "Asst. Prof. of B.A., Defence",
+    designation: "Asst. Prof. & HOD of B.A., Defence",
     qualification: "M.A., Human Rights M.Phil, Ph.D., LLB",
   },
   {
@@ -132,7 +132,7 @@ const teachingStaff = [
   {
     name: "Dr. B. Dhiviavalli",
     image: "Dhiviavalli.jpg",
-    designation: "Asst. Prof. of Commerce CA",
+    designation: "Asst. Prof. & HOD of Commerce CA",
     qualification: "M.Com., M.Phil., Ph.D.,",
   },
   {
@@ -240,7 +240,7 @@ const teachingStaff = [
   {
     name: "Dr. K. Devika",
     image: "Devika.jpg",
-    designation: "Asst. Prof. & HOD-i/c",
+    designation: "Asst. Prof. & HOD of Chemistry",
     qualification: "M.Sc., M.Ed., M.Phil., M.A., (Education), Ph.D.,",
   },
   {
@@ -252,7 +252,7 @@ const teachingStaff = [
   {
     name: "Dr. R. Mathialagan",
     image: "Mathialagan.jpg",
-    designation: "Asst. Prof. & HOD-i/c",
+    designation: "Asst. Prof. & HOD of Life Sciences",
     qualification: "B.Ed., M.Sc., M.Phil., Ph.D.,",
   },
   {

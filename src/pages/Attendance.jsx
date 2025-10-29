@@ -17,7 +17,7 @@ const AttendanceNorms = () => {
           </h2>
           <p>
             Regular attendance in classrooms, laboratories, and scheduled activities such as 
-            Value Education, NCC, NSS, and Games is mandatory.
+            Value Education, NSS, and Games is mandatory.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ const AttendanceNorms = () => {
           </h2>
           <ul className="list-disc list-inside ml-4">
             <li>
-              Students with <b>less than 50%</b> attendance in any one semester must redo 
+              Students with <b>less than 50%</b> attendance in any one semester must Re-do 
               the consent semester after the final term.
             </li>
           </ul>

@@ -39,7 +39,7 @@ const Placement = () => {
         >
           <h2 className="text-2xl md:text-3xl font-bold text-gray-800">Overview</h2>
           <p className="mt-4 font-medium md:text-lg text-black">
-            MASS College of Arts & Science, Kumbakonam offers excellent placement facilities to students. The placement cell coordinates with companies to send job offers, and we provide pre-placement training focused on soft skills and interview preparation.
+            MASS College of Arts and Science, Kumbakonam offers excellent placement facilities to students. The placement cell coordinates with companies to send job offers, and we provide pre-placement training focused on soft skills and interview preparation.
           </p>
         </Motion.section>
 

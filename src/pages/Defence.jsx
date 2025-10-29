@@ -164,7 +164,7 @@ const Defence = () => {
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
               <p className="text-gray-700 text-justify font-medium">
-                The department coming under the umbrella of MASS Educational institutions share the same vision Motivating students to acquire academic excellence and competitive examinations mods and create skills and personality development, physical development,mental ability with a seance of social responsibility development. So that they can face global level competition.
+                The department coming under the umbrella of MASS College of Arts and Science share the same vision Motivating students to acquire academic excellence and competitive examinations mods and create skills and personality development, physical development,mental ability with a seance of social responsibility development. So that they can face global level competition.
               </p>
             </div>
 

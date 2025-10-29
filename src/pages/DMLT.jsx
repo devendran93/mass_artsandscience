@@ -52,7 +52,7 @@ const DMLT = () => {
                 {/* UG Course */}
                 <div className="bg-white border-l-4 border-sky-500 rounded-lg shadow-md p-5 hover:shadow-lg transition-all">
                   <h3 className="text-xl font-semibold text-sky-700 flex items-center gap-2">
-                    <i className="fas fa-user-graduate"></i> DIploma
+                    <i className="fas fa-user-graduate"></i> Diploma
                   </h3>
                   <ul className="list-disc list-inside ml-5 mt-2 text-gray-700 space-y-1 font-medium">
                     <li>DMLT</li>
@@ -62,18 +62,6 @@ const DMLT = () => {
 
               </div>
               
-              {/* Higher Studies */}
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold text-amber-600 mb-4 flex items-center gap-2 ">
-                  <i className="fas fa-graduation-cap"></i> Higher Studies
-                </h3>
-                <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
-                  <li>PG Diploma in Clinical Research, Molecular Diagnostics, or Forensic Science</li>
-                  <li>MBA in Hospital & Healthcare Management</li>
-                  <li>M.Phil. / Ph.D. in Life Sciences, Microbiology, Biochemistry, or Biotechnology</li>
-                  <li>MD in Pathology</li>
-                </ul>
-              </div>
 
               {/* Job Opportunities */}
               <div className="mt-10">
@@ -256,6 +244,27 @@ const DMLT = () => {
           </>
         );
 
+      case "mission":
+        return (
+          <>
+            {/* Vision */}
+            <div className="mb-6">
+              <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
+              <p className="text-gray-700 font-medium text-justify">
+                To be a pioneering hub of excellence in medical laboratory education, research, and innovation, empowering future leaders to advance healthcare globally.
+             </p>
+            </div>
+
+            {/* Mission */}
+            <div className="mb-6">
+              <h3 className="text-2xl font-semibold text-black mb-2">Mission</h3>
+              <p className="text-gray-700 font-medium text-justify">
+                Our mission is to provide rigorous academic programs, cutting-edge research opportunities, and practical training in medical laboratory technology. We are committed to fostering a culture of continuous learning, ethical practice, and community engagement, preparing students to meet the evolving needs of the healthcare industry with competence, compassion, and integrity.
+             </p>
+            </div>
+          </>
+        );
+
         case "facilities":
           return (
             <>
@@ -271,6 +280,7 @@ const DMLT = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

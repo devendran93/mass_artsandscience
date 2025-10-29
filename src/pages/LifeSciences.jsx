@@ -31,7 +31,7 @@ const staffData = [
 
 
 const LifeSciences = () => {
-  const [activeTab, setActiveTab] = useState("about");
+  const [activeTab, setActiveTab] = useState("courses");
 
   const getContent = () => {
     switch (activeTab) {
@@ -321,6 +321,7 @@ const LifeSciences = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

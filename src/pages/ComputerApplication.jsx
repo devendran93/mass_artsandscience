@@ -85,7 +85,7 @@ const ComputerApplication = () => {
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.E. / M.Tech in Computer Science / IT</li>
                   <li>MBA in Systems / Analytics</li>
-                  <li>Ph.D in Advanced Computing</li>
+                  <li>Ph.D</li>
                   <li>International Certifications (AWS, GCP, Azure, etc.)</li>
                 </ul>
               </div>
@@ -270,6 +270,7 @@ const ComputerApplication = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

@@ -53,7 +53,8 @@ const AdmissionProcedure = () => {
       content: (
         <ul className="list-disc list-inside">
           <li>The Student should have passed the Higher Secondary Examination or equivalent recognized by the University.</li>
-          <li>Maths & Science group students may also join B.A., (Eng), B.A., Defence Strategic Studies B.B.A., B.Com., B.Com (CA) Degree Course.</li>
+          <li>Maths & Science group students may join B.A., (Eng), B.A., Defence Strategic Studies, B.B.A.,</li>
+          <li>Commerce & Accountancy group students may join B.Com., B.Com., (CA)</li>
           <li>For Joining B.Sc., (CS), B.C.A., B.Sc (S.D)., B.Sc., (IT), B.Sc., (Mathematics) B.Sc., (Physics), B.Sc., (Al & ML), B.Sc., (Cyber Security), B.Sc., (Data Science) Student should have studied mathematics at higher secondary level.</li>
           <li>For Joining B.Sc., (Bio Tech), B.Sc., (Chemistry), B.Sc., (Micro Biology), student have studies Biology at higher secondary level.</li>
           <li>Pass in UG Degree in the concerned discipline is required for admission to PG Degree.</li>

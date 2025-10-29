@@ -27,7 +27,7 @@ const committees = [
                 ],
     },
 
-    { id: 4, name: "Schloarship Committee",
+    { id: 4, name: "Scholarship Committee",
         members:[
                     { name: "Mr.T. Gugan", role: "Convenor" }, 
                 ],
@@ -41,7 +41,7 @@ const committees = [
 
     { id: 6, name: "Time Table Committee",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor" }, 
+                    { name: "Dr.K. Devika", role: "Convenor" }, 
                     { name: "Mrs.S. Surya", role: "Member" },
                 ],
     },
@@ -63,7 +63,7 @@ const committees = [
 
     { id: 9, name: "Vishaka Committee",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor" },
+                    { name: "Dr.K. Devika", role: "Convenor" },
                     { name: "Dr.R. Indra", role: "Member" },
                 ],
     },
@@ -123,7 +123,7 @@ const committees = [
 
     { id: 18, name: "Puthumai Pen Scheme",
         members:[ 
-                    { name: "Mrs.B. Deepa", role: "Co-Ordinator" }, 
+                    { name: "Dr. B. Deepa", role: "Co-Ordinator" }, 
                 ],
     },
 
@@ -149,7 +149,7 @@ const committees = [
 
     { id: 22, name: "Special Lectures Committee",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor" }, 
+                    { name: "Dr.K. Devika", role: "Convenor" }, 
                 ],
     },
 
@@ -170,14 +170,14 @@ const committees = [
 
     { id: 25, name: "College Bus Fees Committee",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor" }, 
+                    { name: "Dr.K. Devika", role: "Convenor" }, 
                     { name: "Dr.A. Devi", role: "Member" }, 
                 ],
     },
 
     { id: 26, name: "Consumer Protection Council",
         members:[
-                    { name: "Mrs.D. Padmapriya", role: "Co-Ordinator" }, 
+                    { name: "Mrs. K. Manimekalai", role: "Co-Ordinator" }, 
                 ],
     },
 
@@ -194,7 +194,7 @@ const committees = [
 
     { id: 28, name: "Discipline Committee (Girls)",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor-Girls" }, 
+                    { name: "Dr.K. Devika", role: "Convenor-Girls" }, 
                     { name: "Dr.V. Manjula", role: "Member" }, 
                     { name: "Mrs.R. Revathi", role: "Member" }, 
                     { name: "Mrs.S. Geetha", role: "Member" }, 
@@ -234,7 +234,7 @@ const committees = [
                 ],
     },
 
-    { id: 33, name: "ICC Committee",
+    { id: 33, name: "ICC",
         members:[
                     { name: "Mrs.R. Revathi", role: "Convenor" }, 
                 ],
@@ -245,7 +245,7 @@ const committees = [
                     { name: "Dr.V. Manjula", role: "Convenor" },
                     { name: "Dr.V. Suganthi", role: "Member" }, 
                     { name: "Mr.K. Ayyappan", role: "Member" },
-                    { name: "Mrs.K. Devika", role: "Member" }, 
+                    { name: "Dr.K. Devika", role: "Member" }, 
                     { name: "Dr.A. Dhiviavalli", role: "Member" }, 
                 ],
     },
@@ -287,7 +287,7 @@ const committees = [
 
     { id: 40, name: "BDU - UMIS Scheme",
         members:[ 
-                    { name: "Mrs.B. Deepa", role: "Convenor" }, 
+                    { name: "Dr. B. Deepa", role: "Convenor" }, 
                     { name: "Mrs.A. Pavithra", role: "Member" }, 
                 ],
     },
@@ -305,7 +305,7 @@ const committees = [
         members:[
                     { name: "Mr. A. Thamaraiselvan", role: "Convenor" }, 
                     { name: "Dr.V. Manjula", role: "Member" }, 
-                    { name: "Mrs.K. Devika", role: "Member" }, 
+                    { name: "Dr.K. Devika", role: "Member" }, 
                     { name: "Dr.R. Mathialagan", role: "Member" },  
                     { name: "Mrs.M. Kalaivani", role: "Member" }, 
                 ],
@@ -350,7 +350,7 @@ const committees = [
 
     { id: 49, name: "NIRF & CSIR Committee",
         members:[
-                    { name: "Mrs.K. Devika", role: "Convenor" },  
+                    { name: "Dr.K. Devika", role: "Convenor" },  
                 ],
     },
 
@@ -387,7 +387,7 @@ const Committee = () => {
     <div className="p-6 sm:p-8">
 
       <div className="bg-gradient-to-r from-[#640D5F] to-[#0B2E33] text-white rounded-xl p-10 shadow-md mb-12">
-            <h1 className="text-4xl font-bold text-center">Committees</h1>
+            <h1 className="text-4xl font-bold text-center">List of Committee</h1>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">

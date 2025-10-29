@@ -17,7 +17,6 @@ const Laboratory = () => {
       description: `Physics Lab provides practical exposure to concepts learned in classrooms with state-of-the-art instruments and experimental setups.`,
       images: [
         `${BASE}/arts_images/images/amenities/lab3.jpg`,
-        `${BASE}/arts_images/images/amenities/lab4.jpg`,
       ],
     },
     {
@@ -33,15 +32,13 @@ const Laboratory = () => {
       description: `Biochemistry Lab supports practical learning in enzyme studies, molecular biology, and chemical reactions relevant to life sciences.`,
       images: [
         `${BASE}/arts_images/images/amenities/lab7.jpg`,
-        `${BASE}/arts_images/images/amenities/lab8.jpg`,
       ],
     },
     {
       name: "Microbiology Lab",
       description: `Microbiology Lab is equipped for culture studies, microscopy, and other microbiological techniques.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab9.jpg`,
-        `${BASE}/arts_images/images/amenities/lab10.jpg`,
+        `${BASE}/arts_images/images/amenities/lab8.jpg`,
       ],
     },
   ];
@@ -68,7 +65,7 @@ const Laboratory = () => {
       </div>
       
       {/* Lab Selector Buttons */}
-      <div className="flex flex-wrap justify-center gap-4 mb-8">
+      <div className="flex flex-wrap justify-center gap-4 my-8">
         {labs.map((lab, idx) => (
           <button
             key={idx}

@@ -78,7 +78,6 @@ const Maths = () => {
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                   <li>M.Sc. Mathematics / M.Sc. Applied Mathematics</li>
                   <li>M.B.A. / M.Sc. Information Technology / M.C.A. / PGDCA</li>
-                  <li>M.A. Econometrics</li>
                   <li>B.Ed</li>
                 </ul>
               </div>

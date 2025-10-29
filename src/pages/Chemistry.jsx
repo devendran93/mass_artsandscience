@@ -81,12 +81,10 @@ const Chemistry = () => {
                 </h3>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 font-medium">
                     <li>M.Sc. in Chemistry</li>
-                    <li>M.Sc. in Biochemistry</li>
-                    <li>MCA (Master of Computer Applications)</li>
                     <li>MBA (Master of Business Administration)</li>
                     <li>Diploma in Medical Laboratory Technique</li>
                     <li>Diploma in Food Technology</li>
-                    <li>Ph.D. in related scientific disciplines</li>
+                    <li>Ph.D</li>
                 </ul>
               </div>
 
@@ -216,7 +214,7 @@ const Chemistry = () => {
             {/* Vision */}
             <div className="mb-6">
               <h3 className="text-2xl font-semibold text-black mb-2">Vision</h3>
-              <p className="text-gray-700 text-justify">
+              <p className="text-gray-700 text-justify font-medium">
                 To create a vibrant academic and research environment that advances the frontiers of chemistry and interdisciplinary sciences, equipping learners with knowledge and innovation for a better future.
               </p>
             </div>
@@ -251,6 +249,7 @@ const Chemistry = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}

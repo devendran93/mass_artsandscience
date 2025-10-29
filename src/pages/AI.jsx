@@ -36,7 +36,7 @@ const AI = () => {
           <>
             <h2 className="text-3xl font-semibold mb-4 text-sky-700 ">About the Department</h2>
             <p className="text-gray-700 mb-3 font-medium text-justify">
-              The Artificial Intelligence and Machine Learning (AI & ML) Department of MASS College of Arts & Science was 
+              The Artificial Intelligence and Machine Learning (AI & ML) Department of MASS College of Arts and Science was 
               established in <span className="font-semibold">2024 – 2025 with an intake of 60</span>. The department offers an 
               undergraduate program that equips students with a strong foundation in artificial intelligence, data science, 
               machine learning, and intelligent system development.
@@ -84,7 +84,7 @@ const AI = () => {
                   <li>M.Tech in AI / Robotics / Big Data Analytics</li>
                   <li>Post Graduate Diploma in AI / Deep Learning</li>
                   <li>MBA in Business Analytics / Information Systems</li>
-                  <li>Ph.D. in Artificial Intelligence or Cognitive Science</li>
+                  <li>Ph.D</li>
                   <li>International Certifications (AWS, Azure AI, TensorFlow, etc.)</li>
                 </ul>
               </div>
@@ -279,6 +279,7 @@ const AI = () => {
                     "Experienced & Dedicated Teaching Staff.",
                     "All departmental books are available in the Library for ready reference.",
                     "Seminars & Workshops Conducted regularly.",
+                    "The college maintains well-equipped and modern laboratories to support the academic and research activities for the department."
                   ].map((item, idx) => (
                     <div
                       key={idx}
