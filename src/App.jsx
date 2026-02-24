@@ -55,6 +55,7 @@ import Committee from "./pages/Committee";
 import SocialWelfare from "./pages/SocialWelfare";
 import Departments from "./pages/Departments"
 import Event from './pages/Event';
+import Faculty2 from './pages/Faculty2';
 
 const App = () => {
   const [loading, setLoading] = useState(true);
@@ -128,6 +129,7 @@ const App = () => {
         <Route path="/rd" element={<RD />}/>
         <Route path="/journals" index element={<Journals />}/>
         <Route path="/events" element={<Event />}/>
+        <Route path="/faculty2" element={<Faculty2 />}/>
         
       </Routes>
       <Footer />
