@@ -1,98 +1,51 @@
-import { useState } from 'react';
+import React, { useState, useEffect } from "react";
 import { BookOpen, Search, X, ChevronRight, Users, Bookmark, Calendar, FileText } from 'lucide-react';
 
-const BASE = "/mass_artsandscience";
 
-const Journals = () => {
-  const [searchQuery, setSearchQuery] = useState('');
-  const [selectedJournal, setSelectedJournal] = useState(null);
-  
-  // Sample journal data
-  const journals = [
-    {
-      id: 5,
-      title: 'NEW TEACHING METHODOLOGIES',
-      date: '2025-07-19',
-      authors: [
-        { name: 'Mr. A. Thamaraiselvan' },
-      ],
-      abstract: '',
-      fullContent: '',
-      images: [
-        '/arts_images/journals/Thamaraiselvan1.jpg',
-      ],
-      publisher: 'INSTITUTIONS INNOVATION COUNCIL',
-      volume: '',
-      issue: '',
-    },
-    {
-      id: 4,
-      title: 'CUSTOMER SATISFACTION AND EMPIRICAL EVIDENCE FROM TRAVEL AND TOURISM INDUSTRY',
-      date: '2025-04-15',
-      authors: [
-        { name: 'Mrs. R. Revathi' },
-        { name: 'Mr. E. Abinash' },
-        { name: 'Mr. M. Akash' }
-      ],
-      abstract: 'This paper examines or provides a theoretical perspective on “travel and tourism management system” that is used to automate all process of the travel and tourism, which deals with creation, booking and confirmation of user details. As travel and tourism became an essential part of our lives in recent world, so it is required to organize things in a way that everything should be available at one place, so a framework for understanding and creating knowledge about travel and tourism is presented. Travel and tourism management system is used to book a tour from anywhere in the world by a single dynamic website which will help the user to know about all the places and tour details in a single website. This paper focuses on insights of tourism, research, objective and emerging themes and issues. It also presents a roadmap for research activity of travel and tourism management system. Keywords: Automate, Booking, Confirmation, Dynamic. The aim of this paper is to explore the influence of training and development on employee’s performance through different dimensions. Moreover, this study proposes a model in the area of human resource development to be used for testing and improving the performance of employees in the Indian travel and tourism sector. An integrated model was developed highlighting the relationship between the training and development and employee performance. Using the sample of 146 employees, structural equation modelling (SEM) was employed to validate the hypothesized relationship by evaluating the responses of employees working in the Indian travel agencies. The findings of this study demonstrate a strong relationship between training and development and employee performance in the travel industry and also can be used by managers and HR professionals for organizing exclusive training programs for improving employees performance based on the dimensions used in this paper. The present study provides an empirical and theoretical explanation of different dimensions associated with training and development and employee performance, especially in the Indian tourism industry.',
-      fullContent: 'Travel and Tourism management system is used to book a tour from anywhere in the world by a single dynamic website which will help the user to know all about the places and tour details in a single website. The admin can add packages to the website from a certain travel agents and hotels through create a tour page. Then the users can sign in and book each package, then it can be confirmed by the admin in their manage booking page. The user can see the confirmation in my booking page. It is a easiest platform for all travellers which can be easily booked and know all the details. Tour Management system is a dynamic website for tourism business. It is dynamic and responsive web design. It is also called travel technology solution for agencies & tour operation. Nearly Everyone goes on a vacation, for this ‘a Tourism management system’ would play a vital role in planning the perfect trip. The tourism management system allows the user of the system access all the details such as location, events, etc. The main purpose is to help tourism companies to manage customer and hotels etc. The system can also be used for both professional and business trips. In other words, in line with the increase in the demand for tourist services, a distinct offer of services has gradually developed, whose volume and structures imposed the organization and continuous improvement of an economic and organizational program able to guide the services provided by tourists. According to the steps, a tourist travels from the permanent residence to the destination and back, e.g. there is a complex of activities designed to meet the various consumption needs. Tours & Travel Management System is an web application which will help in maintaining the operations performed related to sight-seeing and travelling. Most of the people in this world like to travel from one place to another no matter whether it is a small or large distance. Some people like to travel by train, flight, bus or by any other means of transport. The tours & travel management system application is designed for the travel agency in which there is an option of doing the railway or air ticket reservation in order to reach the intended destination. The tours & travel management system application is one of the applications that will help the customers to book the air ticket or the railway tickets through this application of the travel agency. Booking of tickets will be done with a great ease and without any difficulty. This will be one of the interesting projects that one can work on and implement in real time world. The user interface must be simple and easy to understand.',
-      images: [
-        '/arts_images/journals/revathi1.jpg',
-      ],
-      publisher: 'IAPQR Transactions',
-      volume: '50',
-      issue: '01',
-    },
-    {
-      id: 3,
-      title: 'A STUDY ON HOURS AND TRAVEL MANAGEMENT SYSTEM',
-      date: '2025-04-15',
-      authors: [
-        { name: 'Mr. A. Thamaraiselvan' },
-      ],
-      abstract: '',
-      fullContent: '',
-      images: [
-        '/arts_images/journals/Thamaraiselvan3.jpg',
-      ],
-      publisher: 'IAPQR Transactions',
-      volume: '50',
-      issue: '01',
-    },
-    {
-      id: 2,
-      title: 'EFFICIENT APPROXIMATE QUERY PROCESSING IN PEER-TO-PEER NETWORKS',
-      date: '2023-03-03',
-      authors: [
-        { name: 'Mrs. R. Vithishkumar' },
-      ],
-      abstract: '',
-      fullContent: '',
-      images: [
-        '/arts_images/journals/vithishkumar1.jpg',
-      ],
-      publisher: 'INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS',
-      volume: '13',
-      issue: '03',
-    },
-    {
-      id: 1,
-      title: 'A Mechanism Design Approach to Resource Allocation and Optimization in Cloud Computing Using Containers',
-      date: '2023-03-03',
-      authors: [
-        { name: 'Mr. A. Thamaraiselvan' },
-      ],
-      abstract: '',
-      fullContent: '',
-      images: [
-        '/arts_images/journals/Thamaraiselvan2.jpg',
-      ],
-      publisher: 'IAPQR Transactions',
-      volume: '13',
-      issue: '03',
-    },
-    // Add more journals as needed
-  ];
+  const BASEURL = import.meta.env.BASE_URL;
+
+  const Journals = () => {
+    const [searchQuery, setSearchQuery] = useState('');
+    const [selectedJournal, setSelectedJournal] = useState(null);
+    
+    // Sample journal data
+  const [journals, setJournals] = useState([]);
+
+  useEffect(() => {
+    fetch(
+      "https://opensheet.elk.sh/1BXrSqKaHetqjaFRjNOOSM8-zWomNcNMl6A1RywWeYw8/journals"
+    )
+      .then((res) => res.json())
+      .then((data) => {
+        const formatted = [...data]
+          .reverse()
+          .map((item, index) => ({
+            id: item.id || index + 1,
+            title: item.title || "",
+            date: item.date || "",
+            abstract: item.abstract || "",
+            fullContent: item.fullContent || "",
+            publisher: item.publisher || "",
+            volume: item.volume || "",
+            issue: item.issue || "",
+            images: item.images
+              ? item.images.split(",").map((img) => img.trim())
+              : [],
+            authors: item.authors
+              ? item.authors
+                  .split(",")
+                  .map((name) => ({
+                    name: name.trim(),
+                  }))
+              : [],
+          }));
+
+        setJournals(formatted);
+      })
+      .catch((err) => {
+        console.error(err);
+      });
+  }, []);
 
   const filteredJournals = journals.filter(journal =>
     journal.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -143,7 +96,7 @@ const Journals = () => {
                 {journal.images?.[0] && (
                   <div className="h-56 overflow-hidden relative">
                     <img 
-                      src={`${BASE}${journal.images[0]}`} 
+                      src={`${BASEURL}/images/journals/${journal.images[0]}`}
                       alt={journal.title} 
                       className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                     />
@@ -224,7 +177,7 @@ const Journals = () => {
                     {selectedJournal.images?.[0] && (
                       <div className="rounded-xl overflow-hidden mb-6">
                         <img 
-                          src={`${BASE}${selectedJournal.images[0]}`}
+                          src={`${BASEURL}/images/journals/${selectedJournal.images[0]}`}
                           alt={selectedJournal.title}
                           className="w-full h-auto max-h-96 object-contain"
                         />

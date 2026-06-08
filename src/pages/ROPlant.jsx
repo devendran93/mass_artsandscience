@@ -1,6 +1,6 @@
 import React from "react";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const ROPlant = () => {
   return (
@@ -13,7 +13,7 @@ const ROPlant = () => {
         {/* Image Section */}
         <div className="md:w-1/2">
           <img 
-            src= {`${BASE}/arts_images/images/amenities/ro.png`}
+            src= {`${import.meta.env.BASE_URL}/images/images/amenities/ro.png`}
             alt="RO Plant" 
             className="w-full"
           />

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
+import DepartmentEventPage from './DepartmentEventPage'
 import {
   UserGroupIcon,
   BookOpenIcon,
@@ -9,7 +10,7 @@ import {
   BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
@@ -166,77 +167,7 @@ const BusinessAdministration = () => {
 
       case "events":
         return (
-          <>
-            <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/idhayainternational1.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">International Conference – Idhaya College for Women</h3>
-                  <p className="text-gray-600 text-sm mt-1">08 August 2025</p>
-                  <p className="text-gray-700 mt-2">On August 8, 2025, thirty-one of our students actively participated in the International Conference organized by Idhaya College for Women. The event provided them with an opportunity to present their ideas, engage with experts, and gain valuable exposure to global academic and research perspectives.</p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/farewellmba1.jpg`} alt="Farewell Function" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Farewell Function</h3>
-                  <p className="text-gray-600 text-sm mt-1">08 April 2025</p>
-                  <p className="text-gray-700 mt-2">The Marketing Club is hosting a heartfelt Farewell Function to bid adieu to our graduating batch. Join us as we celebrate their journey, cherish the memories, and send them off with best wishes for the exciting path ahead.</p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/quiz1.jpg`} alt="Quiz Competition – Organized by the Marketing Club" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Quiz Competition – Organized by the Marketing Club</h3>
-                  <p className="text-gray-600 text-sm mt-1">02 August 2024</p>
-                  <p className="text-gray-700 mt-2">The Marketing Club is hosting an exciting Quiz Competition designed to test your knowledge, quick thinking, and marketing savvy. Compete in teams or individually, tackle challenging questions, and stand a chance to win attractive prizes.</p>
-                </div>
-              </div>
-            </Link>
-            
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/gd1.jpg`} alt="Group Discussion" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Group Discussion</h3>
-                  <p className="text-gray-600 text-sm mt-1">05 July 2024</p>
-                  <p className="text-gray-700 mt-2">The Marketing Club invites you to take part in an interactive Group Discussion where ideas meet perspectives. This session will help you sharpen your communication, critical thinking, and teamwork skills while discussing trending topics and real-world issues.</p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/motivation1.jpg`} alt="Motivational Speech by Ms. Ramaya Ragavan" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Motivational Speech by Ms. Ramya Ragavan</h3>
-                  <p className="text-gray-600 text-sm mt-1">20 July 2024</p>
-                  <p className="text-gray-700 mt-2">The Marketing Club proudly presents an inspiring session with Ms. Ramya Ragavan, renowned for her impactful talks on personal growth, leadership, and success mindset.</p>
-                </div>
-              </div>
-            </Link>
-            
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/productlaunch1.jpg`} alt="Product Launch" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Product Launch</h3>
-                  <p className="text-gray-600 text-sm mt-1">09 August 2024</p>
-                  <p className="text-gray-700 mt-2">Latest innovation in an exclusive Product Launch Event. Be among the first to witness the reveal, explore the features, and experience the vision behind our new creation.</p>
-                </div>
-              </div>
-            </Link>
-          </div>
-          </>
+           <DepartmentEventPage departmentName="MBA" /> 
         );
 
       case "mission":

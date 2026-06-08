@@ -1,4 +1,4 @@
-const BASE = "/mass_artsandscience";
+ 
 
 const Cafeteria = () => {
   return (
@@ -12,7 +12,7 @@ const Cafeteria = () => {
         {/* Image Section */}
         <div className="md:w-1/2">
           <img 
-            src={`${BASE}/arts_images/images/amenities/canteen.jpg`}
+            src={`${import.meta.env.BASE_URL}/images/images/amenities/canteen.jpg`}
             alt="Cafeteria" 
             className="w-full"
           />

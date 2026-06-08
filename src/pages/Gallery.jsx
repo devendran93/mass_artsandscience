@@ -3,67 +3,66 @@ import Masonry from "react-masonry-css";
 import FsLightbox from "fslightbox-react";
 import { motion as Motion } from "framer-motion";
 
-// Example image and video arrays
-const BASE = "/mass_artsandscience";
+const BASE = import.meta.env.BASE_URL; 
 
 const images = [
-  "/arts_images/gallery/images/1.jpg",
-  "/arts_images/gallery/images/2.jpg",
-  "/arts_images/gallery/images/3.jpg",
-  "/arts_images/gallery/images/4.jpg",
-  "/arts_images/gallery/images/5.jpg",
-  "/arts_images/gallery/images/6.jpg",
-  "/arts_images/gallery/images/7.jpg",
-  "/arts_images/gallery/images/8.jpg",
-  "/arts_images/gallery/images/9.jpg",
-  "/arts_images/gallery/images/10.jpg",
-  "/arts_images/gallery/images/11.jpg",
-  "/arts_images/gallery/images/12.jpg",
-  "/arts_images/gallery/images/13.jpg",
-  "/arts_images/gallery/images/14.jpg",
-  "/arts_images/gallery/images/15.jpg",
-  "/arts_images/gallery/images/16.jpg",
-  "/arts_images/gallery/images/17.jpg",
-  "/arts_images/gallery/images/18.jpg",
-  "/arts_images/gallery/images/19.jpg",
-  "/arts_images/gallery/images/20.jpg",
-  "/arts_images/gallery/images/21.jpg",
-  "/arts_images/gallery/images/22.jpg",
-  "/arts_images/gallery/images/23.jpg",
-  "/arts_images/gallery/images/24.jpg",
-  "/arts_images/gallery/images/25.jpg",
-  "/arts_images/gallery/images/26.jpg",
-  "/arts_images/gallery/images/27.jpg",
-  "/arts_images/gallery/images/28.jpg",
-  "/arts_images/gallery/images/29.jpeg",
-  "/arts_images/gallery/images/30.jpeg",
-  "/arts_images/gallery/images/31.jpg",
-  "/arts_images/gallery/images/32.jpeg",
-  "/arts_images/gallery/images/33.jpeg",
-  "/arts_images/gallery/images/34.jpg",
-  "/arts_images/gallery/images/35.jpg",
-  "/arts_images/gallery/images/36.jpg",
-  "/arts_images/gallery/images/37.jpg",
-  "/arts_images/gallery/images/38.jpg",
-  "/arts_images/gallery/images/39.jpg",
-  "/arts_images/gallery/images/40.jpg",
-  "/arts_images/gallery/images/41.jpg",
-  "/arts_images/gallery/images/42.jpg",
+  "/images/gallery/images/1.jpg",
+  "/images/gallery/images/2.jpg",
+  "/images/gallery/images/3.jpg",
+  "/images/gallery/images/4.jpg",
+  "/images/gallery/images/5.jpg",
+  "/images/gallery/images/6.jpg",
+  "/images/gallery/images/7.jpg",
+  "/images/gallery/images/8.jpg",
+  "/images/gallery/images/9.jpg",
+  "/images/gallery/images/10.jpg",
+  "/images/gallery/images/11.jpg",
+  "/images/gallery/images/12.jpg",
+  "/images/gallery/images/13.jpg",
+  "/images/gallery/images/14.jpg",
+  "/images/gallery/images/15.jpg",
+  "/images/gallery/images/16.jpg",
+  "/images/gallery/images/17.jpg",
+  "/images/gallery/images/18.jpg",
+  "/images/gallery/images/19.jpg",
+  "/images/gallery/images/20.jpg",
+  "/images/gallery/images/21.jpg",
+  "/images/gallery/images/22.jpg",
+  "/images/gallery/images/23.jpg",
+  "/images/gallery/images/24.jpg",
+  "/images/gallery/images/25.jpg",
+  "/images/gallery/images/26.jpg",
+  "/images/gallery/images/27.jpg",
+  "/images/gallery/images/28.jpg",
+  "/images/gallery/images/29.jpeg",
+  "/images/gallery/images/30.jpeg",
+  "/images/gallery/images/31.jpg",
+  "/images/gallery/images/32.jpeg",
+  "/images/gallery/images/33.jpeg",
+  "/images/gallery/images/34.jpg",
+  "/images/gallery/images/35.jpg",
+  "/images/gallery/images/36.jpg",
+  "/images/gallery/images/37.jpg",
+  "/images/gallery/images/38.jpg",
+  "/images/gallery/images/39.jpg",
+  "/images/gallery/images/40.jpg",
+  "/images/gallery/images/41.jpg",
+  "/images/gallery/images/42.jpg",
 ];
 
 const videos = [
-  "/arts_images/gallery/videos/1.mp4",
-  "/arts_images/gallery/videos/2.mp4",
-  "/arts_images/gallery/videos/3.mp4",
-  "/arts_images/gallery/videos/4.mp4",
-  "/arts_images/gallery/videos/5.mp4",
-  "/arts_images/gallery/videos/6.mp4",
-  "/arts_images/gallery/videos/7.mp4",
-  "/arts_images/gallery/videos/8.mp4",
-  "/arts_images/gallery/videos/9.mp4",
-  "/arts_images/gallery/videos/10.mp4",
-  "/arts_images/gallery/videos/11.mp4",
-  "/arts_images/gallery/videos/12.mp4",
+  "/images/gallery/videos/1.mp4",
+  "/images/gallery/videos/2.mp4",
+  "/images/gallery/videos/3.mp4",
+  "/images/gallery/videos/4.mp4",
+  "/images/gallery/videos/5.mp4",
+  "/images/gallery/videos/6.mp4",
+  "/images/gallery/videos/7.mp4",
+  "/images/gallery/videos/8.mp4",
+  "/images/gallery/videos/9.mp4",
+  "/images/gallery/videos/10.mp4",
+  "/images/gallery/videos/11.mp4",
+  "/images/gallery/videos/12.mp4",
 ];
 
 const Gallery = () => {
@@ -153,14 +152,14 @@ const Gallery = () => {
                 alt={`Gallery Image ${index + 1}`}
                 className="w-full h-64 object-cover rounded-lg transition-transform duration-300"
                 loading="lazy"
-              />
+             />
             ) : (
               <video
                 controls
                 className="w-full h-64 rounded-lg"
                 preload="video"
               >
-                <source src={`${BASE}${media}`} type="video/mp4" />
+                <source src={`${BASE}${media}`} type="video/mp4"/>
                 Your browser does not support the video tag.
               </video>
             )}
@@ -170,7 +169,7 @@ const Gallery = () => {
 
       {/* Lightbox only for images */}
       {selectedTab === "images" && (
-        <FsLightbox toggler={toggler} sources={images.map(img => `${BASE}${img}`)} slide={slideIndex} />
+        <FsLightbox toggler={toggler} sources={images.map(img => `${BASE}${img}`)} slide={slideIndex}/>
       )}
     </Motion.div>
   );

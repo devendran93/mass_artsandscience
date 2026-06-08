@@ -1,6 +1,6 @@
 import React from "react";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const XeroxCenter = () => {
   return (
@@ -14,7 +14,7 @@ const XeroxCenter = () => {
         {/* Image Section */}
         <div className="md:w-1/2">
           <img
-            src={`${BASE}/arts_images/images/amenities/xerox.jpg`}
+            src={`${import.meta.env.BASE_URL}/images/images/amenities/xerox.jpg`}
             alt="Xerox Center"
             className="w-full h-full object-cover"
           />

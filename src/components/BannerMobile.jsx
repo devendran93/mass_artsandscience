@@ -6,7 +6,7 @@ export default function BannerMobile() {
       
       {/* ✅ Show this banner image only on mobile */}
       <img
-        src="/mass_artsandscience/arts_images/images/logo/logo1.jpg"
+        src={`${import.meta.env.BASE_URL}/images/images/logo/logo1.jpg`}
         alt="Mobile Banner"
         className="block md:hidden w-full h-auto rounded-lg"
       />

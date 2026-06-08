@@ -5,15 +5,14 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import { useRef } from "react";
 
-// Image Slides
 const slides = [
-  "../mass_artsandscience/arts_images/images/slider/bg1.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg2.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg3.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg4.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg5.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg6.jpg",
-  "../mass_artsandscience/arts_images/images/slider/bg7.jpg",
+  "bg1.jpg",
+  "bg2.jpg",
+  "bg3.jpg",
+  "bg4.jpg",
+  "bg5.jpg",
+  "bg6.jpg",
+  "bg7.jpg",
 ];
 
 export default function Slider() {
@@ -35,7 +34,7 @@ export default function Slider() {
         {slides.map((src, index) => (
           <SwiperSlide key={index} className="w-full h-full">
             <img
-              src={src}
+              src={`${import.meta.env.BASE_URL}/images/images/slider/${src}`}
               alt={`Slide ${index + 1}`}
               className="w-full h-full object-cover"
               loading="lazy"

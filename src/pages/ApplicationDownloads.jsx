@@ -1,17 +1,17 @@
 import { FaFilePdf, FaEye, FaArrowDown } from 'react-icons/fa';
 
-const BASE = "/mass_artsandscience";  // for path of pdf
+const BASE = import.meta.env.BASE_URL;
 
 const files = [
-    { name: 'Information Brochure', path: '/arts_images/pdf/application/brochure.pdf' },
-    { name: 'UG Application', path: '/arts_images/pdf/application/arts&science ug.pdf' },
-    { name: 'PG Application', path: '/arts_images/pdf/application/arts&science pg.pdf' },
-    { name: 'Transport Application', path: '/arts_images/pdf/application/transport.pdf' },
-    { name: 'Academic Calendar', path: '/arts_images/pdf/application/academic_calendar.pdf' },
-    { name: 'Scholarship Form', path: '/arts_images/pdf/application/scholarship.pdf' },
-    { name: 'Scholarship Renewal Form', path: '/arts_images/pdf/application/scholarship_renewal.pdf' },
-    { name: 'UG Regulation', path: '/arts_images/pdf/application/syllabusug.pdf' },
-    { name: 'PG Regulation', path: '/arts_images/pdf/application/syllabuspg.pdf' }
+    { name: 'Information Brochure', path: '/pdf/application/brochure.pdf' },
+    { name: 'UG Application', path: '/pdf/application/arts&science ug.pdf' },
+    { name: 'PG Application', path: '/pdf/application/arts&science pg.pdf' },
+    { name: 'Transport Application', path: '/pdf/application/transport.pdf' },
+    { name: 'Academic Calendar', path: '/pdf/application/academic_calendar.pdf' },
+    { name: 'Scholarship Form', path: '/pdf/application/scholarship.pdf' },
+    { name: 'Scholarship Renewal Form', path: '/pdf/application/scholarship_renewal.pdf' },
+    { name: 'UG Regulation', path: '/pdf/application/syllabusug.pdf' },
+    { name: 'PG Regulation', path: '/pdf/application/syllabuspg.pdf' }
 ];
 
 export default function ApplicationDownloads() {

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const Laboratory = () => {
   const labs = [
@@ -8,37 +8,37 @@ const Laboratory = () => {
       name: "Computer Lab",
       description: `Our modern Computer Lab is equipped with high-end systems, internet connectivity, and software tools to support learning, coding, and research projects.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab1.jpg`,
-        `${BASE}/arts_images/images/amenities/lab2.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab1.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab2.jpg`,
       ],
     },
     {
       name: "Physics Lab",
       description: `Physics Lab provides practical exposure to concepts learned in classrooms with state-of-the-art instruments and experimental setups.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab3.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab3.jpg`,
       ],
     },
     {
       name: "Chemistry Lab",
       description: `Chemistry Lab includes separate sections for organic, inorganic, and physical chemistry with proper safety measures.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab5.jpg`,
-        `${BASE}/arts_images/images/amenities/lab6.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab5.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab6.jpg`,
       ],
     },
     {
       name: "Biochemistry Lab",
       description: `Biochemistry Lab supports practical learning in enzyme studies, molecular biology, and chemical reactions relevant to life sciences.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab7.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab7.jpg`,
       ],
     },
     {
       name: "Microbiology Lab",
       description: `Microbiology Lab is equipped for culture studies, microscopy, and other microbiological techniques.`,
       images: [
-        `${BASE}/arts_images/images/amenities/lab8.jpg`,
+        `${import.meta.env.BASE_URL}/images/images/amenities/lab8.jpg`,
       ],
     },
   ];

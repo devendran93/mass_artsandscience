@@ -7,7 +7,7 @@ import { Menu, X, ChevronDown, ChevronRight } from 'lucide-react';
 import { FaHome } from "react-icons/fa";
 import { Link, useLocation } from 'react-router-dom';
 
-const BASE = "/mass_artsandscience";
+ 
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -45,7 +45,7 @@ export default function Navbar() {
 
 {/*      <Link to="/" className="mx-4 md:flex-shrink-0 md:self-center">
         <img
-          src={`${BASE}/arts_images/images/logo.jpg`} // Replace with the correct path to your logo image
+          src={`${import.meta.env.BASE_URL}/images/images/logo.jpg`} // Replace with the correct path to your logo image
           alt="Mass College Logo"
           className="md:h-14 h-10 hidden sm:block rounded-lg" // Adjust the size of your logo
         />
@@ -163,8 +163,9 @@ export default function Navbar() {
             Colleges <ChevronDown size={18} className="transition-transform duration-300 group-hover:rotate-180" />
           </button>
             <div className="absolute left-0 bg-fuchsia-600 text-white rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 p-2 min-w-[160px] z-20">
-              <Link to="https://masscollege.in" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Polytechnic</Link>
-              <Link to="https://masscollege.in" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Education</Link>
+              <Link to="https://masscollege.in/mass_polytechnic" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Polytechnic</Link>
+              <Link to="https://masscollege.in/mass_engineering" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Engineering</Link>
+              <Link to="https://masscollege.in/mass_education" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Education</Link>
               <Link to="https://masscollege.in/bscbed" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
             </div>
           </div>
@@ -355,8 +356,9 @@ export default function Navbar() {
                       className="overflow-hidden text-sm text-black pl-2"
                     >
 
-                      <Link to="https://masscollege.in" className="block bg-[#B8E3E9] px-2 py-2">Polytechnic</Link>
-                      <Link to="https://masscollege.in" className="block bg-[#B8E3E9] px-2 py-2">Education</Link>
+                      <Link to="https://masscollege.in/mass_polytechnic" className="block bg-[#B8E3E9] px-2 py-2">Polytechnic</Link>
+                      <Link to="https://masscollege.in/mass_engineering" className="block bg-[#B8E3E9] px-2 py-2">Engineering</Link>
+                      <Link to="https://masscollege.in/mass_education" className="block bg-[#B8E3E9] px-2 py-2">Education</Link>
                       <Link to="https://masscollege.in/bscbed" className="block bg-[#B8E3E9] px-2 py-2">B.Sc., B.Ed.,</Link>
                     </Motion.div>
                   )}

@@ -15,7 +15,7 @@ export default function AboutUs() {
           className="w-full"
         >
           <img
-            src="../mass_artsandscience/arts_images/images/clg.jpg"
+            src={`${import.meta.env.BASE_URL}/images/images/clg.jpg`}
             alt="College"
             className="w-full h-auto rounded-lg border shadow-lg"
           />

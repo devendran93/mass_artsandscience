@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience";
+ 
 
 // COMMITTE DETAILS
 const committees = [
@@ -400,7 +400,7 @@ const Committee = () => {
             transition={{ duration: 0.1 }}
           >
             <img
-              src={`${BASE}/arts_images/images/committee.jpg`}
+              src={`${import.meta.env.BASE_URL}/images/images/committee.jpg`}
               alt={committee.name}
               className="w-24 h-24 rounded-full mx-auto mb-4"
             />

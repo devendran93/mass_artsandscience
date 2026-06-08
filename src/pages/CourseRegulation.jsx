@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const BASE = "/mass_artsandscience";
+ 
 
 export default function CourseRegulation() {
     const [activeTab, setActiveTab] = useState('UG');
@@ -15,8 +15,8 @@ export default function CourseRegulation() {
     }, []);
 
     const pdfPath = activeTab === 'UG' 
-        ? `${BASE}/arts_images/pdf/CourseRegulation/syllabusug.pdf`
-        : `${BASE}/arts_images/pdf/CourseRegulation/syllabuspg.pdf`;
+        ? `${import.meta.env.BASE_URL}/pdf/CourseRegulation/syllabusug.pdf`
+        : `${import.meta.env.BASE_URL}/pdf/CourseRegulation/syllabuspg.pdf`;
 
     const handleMobileView = () => {
         if (isMobile) {

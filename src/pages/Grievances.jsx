@@ -18,7 +18,7 @@ const App = () => {
   const handleSubmit = async e => {
     e.preventDefault();
     try {
-      const res = await fetch('https://masscollege.in/mass_artsandscience/backend/submit_grievance.php', {
+      const res = await fetch('https://masscollege.inbackend/submit_grievance.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
@@ -44,7 +44,7 @@ const App = () => {
       setAdminLoggedIn(true);
 
       try {
-        const res = await fetch('https://masscollege.in/mass_artsandscience/backend/get_grievances.php');
+        const res = await fetch('https://masscollege.inbackend/get_grievances.php');
         const data = await res.json();
         if (data.success) {
           setGrievances(data.grievances.map(g => ({

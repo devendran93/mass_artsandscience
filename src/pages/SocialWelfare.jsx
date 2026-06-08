@@ -19,7 +19,7 @@ const SocialWelfare = () => {
       >
         <h2 className="text-2xl font-semibold mb-4 text-blue-800">National Service Scheme (NSS)</h2>
         <div className="mb-4">
-          <img src={`${BASE}/arts_images/images/nss.jpg`} alt="National Service Scheme" className="w-full h-auto rounded-lg shadow-md" />
+          <img src={`${import.meta.env.BASE_URL}/images/images/nss.jpg`} alt="National Service Scheme" className="w-full h-auto rounded-lg shadow-md" />
         </div>
         <p className="text-md font-medium mb-4">
           Formed in 1969, the ultimate goal of the National Service Scheme is to foster national integration and social harmony. 
@@ -62,7 +62,7 @@ const SocialWelfare = () => {
       >
         <h2 className="text-2xl font-semibold mb-4 text-red-600">Red Ribbon Club</h2>
         <div className="mb-4">
-          <img src={`${BASE}/arts_images/images/red.jpg`} alt="Red Ribbon Club" className="w-full h-auto rounded-lg shadow-md" />
+          <img src={`${import.meta.env.BASE_URL}/images/images/red.jpg`} alt="Red Ribbon Club" className="w-full h-auto rounded-lg shadow-md" />
         </div>
         <p className="text-md mb-4 font-medium">
            The red ribbon is a symbol for drunk driving prevention, drug prevention, and for the fight against AIDS. The Red Ribbon Foundation and Mothers Against Drunk Driving (MADD) are examples of organizations that utilize the red ribbon symbol. MADD is an organization founded in 1980 whose mission is to stop drunk driving, support the victims of this violent crime and prevent underage drinking. Red Ribbon International is an organization founded in 1993 whose main purpose is the education about prevention of the Human Immunodeficiency Virus or HIV, Acquired Immune Deficiency Syndrome Related Complex, ARC and AIDS.

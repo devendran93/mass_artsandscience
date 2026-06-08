@@ -1,4 +1,6 @@
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 // Amenities Card Component
 const AmenitiesCard = ({ title, description, image }) => {
   return (
@@ -35,22 +37,22 @@ const Amenities = () => {
     {
       title: "Library",
       description: "A comfortable atmosphere for students to sit and concentrate.",
-      image: "../mass_artsandscience/arts_images/images/amenities/library.jpg",
+      image: `${BASE_URL}/images/images/amenities/library.jpg`,
     },
     {
       title: "Auditorium",
       description: "Our college provides hi-tech auditorium facilities.",
-      image: "../mass_artsandscience/arts_images/images/amenities/auditorium.jpg",
+      image: `${BASE_URL}/images/images/amenities/auditorium.jpg`,
     },
     {
       title: "Transportation",
       description: "Reliable transport ensures students reach on time.",
-      image: "../mass_artsandscience/arts_images/images/amenities/bus.jpg",
+      image: `${BASE_URL}/images/images/amenities/bus.jpg`,
     },
     {
       title: "Canteen",
       description: "A variety of hygienic food and snacks are available.",
-      image: "../mass_artsandscience/arts_images/images/amenities/canteen.jpg",
+      image: `${BASE_URL}/images/images/amenities/canteen.jpg`,
     },
   ];
 

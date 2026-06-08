@@ -1,15 +1,15 @@
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience";
+const BASE = import.meta.env.BASE_URL; 
 
 const companies = [
-  { imgSrc: "/arts_images/images/recruiters/tata.png" },
-  { imgSrc: "/arts_images/images/recruiters/wipro.png" },
-  { imgSrc: "/arts_images/images/recruiters/sify.png" },
-  { imgSrc: "/arts_images/images/recruiters/niven.png" },
-  { imgSrc: "/arts_images/images/recruiters/sbi.png" },
-  { imgSrc: "/arts_images/images/recruiters/zoho.png" },
-  { imgSrc: "/arts_images/images/recruiters/tcs.png" },
+  { imgSrc: "/images/images/recruiters/tata.png" },
+  { imgSrc: "/images/images/recruiters/wipro.png" },
+  { imgSrc: "/images/images/recruiters/sify.png" },
+  { imgSrc: "/images/images/recruiters/niven.png" },
+  { imgSrc: "/images/images/recruiters/sbi.png" },
+  { imgSrc: "/images/images/recruiters/zoho.png" },
+  { imgSrc: "/images/images/recruiters/tcs.png" },
 ];
 
 

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
+import DepartmentEventPage from './DepartmentEventPage'
 import {
   UserGroupIcon,
   BookOpenIcon,
@@ -9,7 +10,7 @@ import {
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
@@ -136,102 +137,7 @@ const ComputerApplication = () => {
 
       case "events":
         return (
-          <>
-            <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/networksecurity1.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Network Security</h3>
-                  <p className="text-gray-600 text-sm mt-1">4 March 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    Department of Computer Application has organized one day Seminar on "Network Security" and successfully conducted the event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/careercarnival1.jpg`} alt="Event 2" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Career Carnival: A Festival of Future</h3>
-                  <p className="text-gray-600 text-sm mt-1">01 March 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    17 students from Department of Computer Science participated in the competition and did their best. And we are glad to announce that I. AJAY from II BCA won the First prize in Macro photography.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/techno1.jpg`} alt="Event 3" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Techno Exhibit 2K24</h3>
-                  <p className="text-gray-600 text-sm mt-1">02 September 2024 - 03 September 2024</p>
-                  <p className="text-gray-700 mt-2">
-                    PG DEPARTMENTNOF COMPUTER APPLICATION organize the programme on the title ‘TECHNO EXHIBITS 2K24’.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/intercollege1.jpg`} alt="Event 4" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Intercollege Event</h3>
-                  <p className="text-gray-600 text-sm mt-1">21 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event .
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/conference1.jpg`} alt="Event 5" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">4th International Conference</h3>
-                  <p className="text-gray-600 text-sm mt-1">18 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/tamil1.jpg`} alt="Event 6" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Tamil University</h3>
-                  <p className="text-gray-600 text-sm mt-1">27 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department students are participated and won the medals, received certificate from Inter-College Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/scienceday1.jpg`} alt="Event 7" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">National Science Day</h3>
-                  <p className="text-gray-600 text-sm mt-1">28 February 2025</p>
-                  <p className="text-gray-700 mt-2">
-                    Our Department Students Participated in our College event on ‘National Science Day’ Event.
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-          </div>
-          </>
+           <DepartmentEventPage departmentName="B.Com CA" /> 
         );
 
       case "mission":

@@ -1,14 +1,14 @@
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience";
+ const BASE = import.meta.env.BASE_URL;
 
 const sportsData = [
-  { name: "Cricket", img: `/arts_images/images/sports/cricket.jpeg` },
-  { name: "Football", img: `/arts_images/images/sports/football.jpg` },
-  { name: "Volleyball", img: `/arts_images/images/sports/volleyball.jpg` },
-  { name: "Kabaddi", img: `/arts_images/images/sports/kabaddi.jpg` },
-  { name: "Badminton", img: `/arts_images/images/sports/badminton.jpg` },
-  { name: "Chess", img: `/arts_images/images/sports/chess.jpg` },
+  { name: "Cricket", img: `/images/images/sports/cricket.jpeg` },
+  { name: "Football", img: `/images/images/sports/football.jpg` },
+  { name: "Volleyball", img: `/images/images/sports/volleyball.jpg` },
+  { name: "Kabaddi", img: `/images/images/sports/kabaddi.jpg` },
+  { name: "Badminton", img: `/images/images/sports/badminton.jpg` },
+  { name: "Chess", img: `/images/images/sports/chess.jpg` },
 ];
 
 const Sports = () => {

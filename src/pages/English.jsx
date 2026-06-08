@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
+import DepartmentEventPage from './DepartmentEventPage'
 import {
   UserGroupIcon,
   BookOpenIcon,
@@ -9,7 +10,7 @@ import {
   LightBulbIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
@@ -159,48 +160,10 @@ const English = () => {
           </>
         );
 
-        case "events":
-          return (
-            <>
-              <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-  
-              <Link to="/events">
-                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                  <img src={`${BASE}/arts_images/events/litwit1.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
-                  <div className="p-4">
-                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-1</h3>
-                    <p className="text-gray-600 text-sm mt-1">08 June 2020</p>
-                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
-                  </div>
-                </div>
-              </Link>
-
-              <Link to="/events">
-                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                  <img src={`${BASE}/arts_images/events/litwit2.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
-                  <div className="p-4">
-                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-2</h3>
-                    <p className="text-gray-600 text-sm mt-1">09 June 2020</p>
-                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
-                   </div>
-                </div>
-              </Link>
-
-              <Link to="/events">
-                <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                  <img src={`${BASE}/arts_images/events/litwit3.jpg`} alt="International Conference – Idhaya College for Women" className="w-full h-48 object-cover" />
-                  <div className="p-4">
-                    <h3 className="text-lg font-semibold text-gray-800">LIT-WIT 2020 Day-3</h3>
-                    <p className="text-gray-600 text-sm mt-1">10 June 2020</p>
-                    <p className="text-gray-700 mt-2">It is an interactive competition designed to celebrate creativity, communication, and critical thinking. This unique platform brings together young minds to showcase their literary brilliance, wit, and presentation skills in a vibrant online setting.</p>
-                   </div>
-                </div>
-              </Link>
-
-            </div>
-            </>
-          );
+      case "events":
+        return (
+           <DepartmentEventPage departmentName="English" /> 
+        );
 
       case "mission":
         return (

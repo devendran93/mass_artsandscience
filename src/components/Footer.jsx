@@ -32,7 +32,7 @@ const Footer = () => {
         {/* Column 1: Logo & Vision */}
         <div className="space-y-4">
           <img
-            src="/mass_artsandscience/arts_images/images/logo.jpg"
+            src={`${import.meta.env.BASE_URL}/images/images/logo.jpg`}
             alt="College Logo"
             className="h-16"
           />

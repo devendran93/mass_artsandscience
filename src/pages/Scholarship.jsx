@@ -1,12 +1,12 @@
 import React from "react";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const Scholarship = () => {
   // Function to handle form download
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = `${BASE}arts_images/pdf/scholarship.pdf`; // Path to the scholarship form
+    link.href = `${import.meta.env.BASE_URL}/pdf/scholarship.pdf`; // Path to the scholarship form
     link.download = "Scholarship_Application_Form.pdf";
     document.body.appendChild(link);
     link.click();

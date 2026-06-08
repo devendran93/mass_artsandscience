@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"
+import DepartmentEventPage from './DepartmentEventPage'
 import {
   UserGroupIcon,
   BookOpenIcon,
@@ -9,7 +10,7 @@ import {
   BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },
@@ -126,38 +127,9 @@ const BCOMCA = () => {
 
       case "events":
         return (
-          <>
-            <h2 className="text-3xl text-center font-bold text-sky-700 mb-4">Our Events</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/freshersday1.jpg`} alt="Event 1" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Fresher's Day</h3>
-                  <p className="text-gray-600 text-sm mt-1"></p>
-                  <p className="text-gray-700 mt-2">
-                   
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-            <Link to="/events">
-              <div className="bg-white rounded-lg overflow-hidden shadow hover:shadow-lg transition">
-                <img src={`${BASE}/arts_images/events/meet1.jpg`} alt="Event 2" className="w-full h-48 object-cover" />
-                <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-800">Management Meet</h3>
-                  <p className="text-gray-600 text-sm mt-1"></p>
-                  <p className="text-gray-700 mt-2">
-                    
-                  </p>
-                </div>
-              </div>
-            </Link>
-
-          </div>
-          </>
+           <DepartmentEventPage departmentName="B.Com CA" /> 
         );
+
 
       case "mission":
         return (

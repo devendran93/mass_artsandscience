@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const Library = () => {
   const [showModal, setShowModal] = useState(false);
@@ -89,7 +89,7 @@ const Library = () => {
           {[1, 2, 3, 4].map((i) => (
             <img
               key={i}
-              src={`${BASE}/arts_images/images/amenities/lib${i}.jpg`}
+              src={`${import.meta.env.BASE_URL}/images/images/amenities/lib${i}.jpg`}
               alt={`Library ${i}`}
               className="w-full h-48 object-cover rounded-lg shadow-md"
             />

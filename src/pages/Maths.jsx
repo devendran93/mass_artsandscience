@@ -8,7 +8,7 @@ import {
   BuildingOfficeIcon,
 } from "@heroicons/react/24/outline";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const tabs = [
   { id: "courses", label: "Courses", icon: BookOpenIcon },

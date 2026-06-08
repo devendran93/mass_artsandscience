@@ -1,14 +1,16 @@
 import { useState } from "react";
 import { motion as Motion } from "framer-motion";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const recruiters = [
-  { name: "TCS", logo: "../mass_artsandscience/arts_images/images/recruiters/tcs.png" },
-  { name: "TATA", logo: "../mass_artsandscience/arts_images/images/recruiters/tata.png" },
-  { name: "WIPRO", logo: "../mass_artsandscience/arts_images/images/recruiters/wipro.png" },
-  { name: "NIVEN", logo: "../mass_artsandscience/arts_images/images/recruiters/niven.png" },
-  { name: "SBI", logo: "../mass_artsandscience/arts_images/images/recruiters/sbi.png" },
-  { name: "SIFY", logo: "../mass_artsandscience/arts_images/images/recruiters/sify.png" },
-  { name: "ZOHO", logo: "../mass_artsandscience/arts_images/images/recruiters/zoho.png" },
+  { name: "TCS", logo: `${BASE_URL}/images/images/recruiters/tcs.png` },
+  { name: "TATA", logo: `${BASE_URL}/images/images/recruiters/tata.png` },
+  { name: "WIPRO", logo: `${BASE_URL}/images/images/recruiters/wipro.png` },
+  { name: "NIVEN", logo: `${BASE_URL}/images/images/recruiters/niven.png` },
+  { name: "SBI", logo: `${BASE_URL}/images/images/recruiters/sbi.png` },
+  { name: "SIFY", logo: `${BASE_URL}/images/images/recruiters/sify.png` },
+  { name: "ZOHO", logo: `${BASE_URL}/images/images/recruiters/zoho.png` },
 ];
 
 const Recruiters = () => {

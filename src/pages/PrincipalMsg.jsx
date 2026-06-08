@@ -1,6 +1,6 @@
 import { motion as Motion } from "framer-motion";
 
-const BASE = "/mass_artsandscience";
+ 
 
 const PrincipalMsg = () => {
   return (
@@ -24,7 +24,7 @@ const PrincipalMsg = () => {
           className="flex justify-center mb-6"
         >
           <img
-            src= {`${BASE}/arts_images/staff/Saravanan_K.jpg`}
+            src= {`${import.meta.env.BASE_URL}/images/staff/Saravanan_K.jpg`}
             alt="Principal"
             className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-cover rounded-full border-4 border-blue-500 shadow-lg"
           />
