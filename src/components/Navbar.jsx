@@ -166,7 +166,7 @@ export default function Navbar() {
               <Link to="https://masscollege.in/mass_polytechnic" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Polytechnic</Link>
               <Link to="https://masscollege.in/mass_engineering" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Engineering</Link>
               <Link to="https://masscollege.in/mass_education" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">Education</Link>
-              <Link to="https://masscollege.in/bscbed" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
+              <Link to="https://masscollege.in/mass_bscbed/" className="block px-4 py-2 border-2 hover:text-black border-fuchsia-950 hover:bg-[#B8E3E9]">B.Sc., B.Ed.,</Link>
             </div>
           </div>
 
@@ -359,7 +359,7 @@ export default function Navbar() {
                       <Link to="https://masscollege.in/mass_polytechnic" className="block bg-[#B8E3E9] px-2 py-2">Polytechnic</Link>
                       <Link to="https://masscollege.in/mass_engineering" className="block bg-[#B8E3E9] px-2 py-2">Engineering</Link>
                       <Link to="https://masscollege.in/mass_education" className="block bg-[#B8E3E9] px-2 py-2">Education</Link>
-                      <Link to="https://masscollege.in/bscbed" className="block bg-[#B8E3E9] px-2 py-2">B.Sc., B.Ed.,</Link>
+                      <Link to="https://masscollege.in/mass_bscbed/" className="block bg-[#B8E3E9] px-2 py-2">B.Sc., B.Ed.,</Link>
                     </Motion.div>
                   )}
                 </AnimatePresence>  
